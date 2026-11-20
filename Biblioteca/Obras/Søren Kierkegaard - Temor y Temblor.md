@@ -2,7 +2,6 @@
 tipo: obra
 titulo: "Temor y Temblor"
 autor: "[[Søren Kierkegaard]]"
-ala: "exoterica"
 tradiciones: ["[[Existencialismo y Fenomenología]]"]
 dominio_publico: "sin-verificar"
 lectura: "sin-leer"
@@ -14,9 +13,8 @@ lectura: "sin-leer"
 
 | | |
 |---|---|
-| Ala | Exotérica |
 | Tradiciones | [Existencialismo y Fenomenología](../Tradiciones/Existencialismo%20y%20Fenomenolog%C3%ADa.md) |
-| Cruces con la otra ala | — |
+| Cruces | — |
 | Etiquetas | — |
 | Estado | Sin destilar |
 

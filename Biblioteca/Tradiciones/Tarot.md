@@ -1,11 +1,10 @@
 ---
 tipo: tradicion
-ala: "esoterica"
 ---
 
 # Tarot
 
-Ala Esotérica · Esoterismo
+Área: Esoterismo
 
 ## Autores
 

@@ -1,7 +1,6 @@
 ---
 tipo: autor
 nombre: "Maimónides"
-ala: "exoterica"
 tradiciones: ["[[Filosofía Medieval y Renacentista]]"]
 nacimiento: 1138
 muerte: 1204
@@ -17,9 +16,8 @@ datos_verificados: false
 
 | | |
 |---|---|
-| Ala | Exotérica |
 | Tradiciones | [Filosofía Medieval y Renacentista](../Tradiciones/Filosof%C3%ADa%20Medieval%20y%20Renacentista.md) |
-| Cruces con la otra ala | — |
+| Cruces | — |
 | Etiquetas | — |
 
 ## Obras en la biblioteca

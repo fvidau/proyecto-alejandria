@@ -1,11 +1,10 @@
 ---
 tipo: tradicion
-ala: "exoterica"
 ---
 
 # Literatura de los Siglos XVII–XVIII
 
-Ala Exotérica · Literatura
+Área: Literatura
 
 ## Autores
 

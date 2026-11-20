@@ -1,7 +1,6 @@
 ---
 tipo: autor
 nombre: "Christian Knorr von Rosenroth"
-ala: "esoterica"
 tradiciones: ["[[Cábala]]"]
 nacimiento: 1636
 muerte: 1689
@@ -17,9 +16,8 @@ datos_verificados: false
 
 | | |
 |---|---|
-| Ala | Esotérica |
 | Tradiciones | [Cábala](../Tradiciones/C%C3%A1bala.md) |
-| Cruces con la otra ala | — |
+| Cruces | — |
 | Etiquetas | — |
 
 ## Obras en la biblioteca

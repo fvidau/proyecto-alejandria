@@ -1,7 +1,6 @@
 ---
 tipo: autor
 nombre: "Alfonso María de Ligorio"
-ala: "esoterica"
 tradiciones: ["[[Gnosticismo y Mística Cristiana]]"]
 nacimiento: 1696
 muerte: 1787
@@ -17,9 +16,8 @@ datos_verificados: false
 
 | | |
 |---|---|
-| Ala | Esotérica |
 | Tradiciones | [Gnosticismo y Mística Cristiana](../Tradiciones/Gnosticismo%20y%20M%C3%ADstica%20Cristiana.md) |
-| Cruces con la otra ala | — |
+| Cruces | — |
 | Etiquetas | — |
 
 ## Obras en la biblioteca

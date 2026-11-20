@@ -2,7 +2,6 @@
 tipo: obra
 titulo: "Ramayana"
 autor: "[[Valmiki]]"
-ala: "exoterica"
 tradiciones: ["[[Textos Sagrados]]", "[[Literatura Oriental]]"]
 dominio_publico: "sin-verificar"
 lectura: "sin-leer"
@@ -14,9 +13,8 @@ lectura: "sin-leer"
 
 | | |
 |---|---|
-| Ala | Exotérica |
 | Tradiciones | [Textos Sagrados](../Tradiciones/Textos%20Sagrados.md), [Literatura Oriental](../Tradiciones/Literatura%20Oriental.md) |
-| Cruces con la otra ala | — |
+| Cruces | — |
 | Etiquetas | — |
 | Estado | Sin destilar |
 

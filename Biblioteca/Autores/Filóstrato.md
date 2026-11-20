@@ -1,7 +1,6 @@
 ---
 tipo: autor
 nombre: "Filóstrato"
-ala: "esoterica"
 tradiciones: ["[[Pitagorismo]]"]
 nacimiento: 170
 muerte: 247
@@ -17,9 +16,8 @@ datos_verificados: false
 
 | | |
 |---|---|
-| Ala | Esotérica |
 | Tradiciones | [Pitagorismo](../Tradiciones/Pitagorismo.md) |
-| Cruces con la otra ala | — |
+| Cruces | — |
 | Etiquetas | — |
 
 ## Obras en la biblioteca

@@ -1,7 +1,6 @@
 ---
 tipo: autor
 nombre: "Esteban Echeverría"
-ala: "exoterica"
 tradiciones: ["[[Historia Argentina]]", "[[Literatura Argentina]]"]
 nacimiento: 1805
 muerte: 1851
@@ -17,9 +16,8 @@ datos_verificados: false
 
 | | |
 |---|---|
-| Ala | Exotérica |
 | Tradiciones | [Historia Argentina](../Tradiciones/Historia%20Argentina.md), [Literatura Argentina](../Tradiciones/Literatura%20Argentina.md) |
-| Cruces con la otra ala | — |
+| Cruces | — |
 | Etiquetas | — |
 
 ## Obras en la biblioteca

@@ -1,7 +1,6 @@
 ---
 tipo: autor
 nombre: "Richard H. Wilkinson"
-ala: "puente"
 tradiciones: ["[[Mitología y Simbolismo]]"]
 origen: "Estados Unidos"
 datos_verificados: false
@@ -15,9 +14,8 @@ datos_verificados: false
 
 | | |
 |---|---|
-| Ala | Puente |
 | Tradiciones | [Mitología y Simbolismo](../Tradiciones/Mitolog%C3%ADa%20y%20Simbolismo.md) |
-| Cruces con la otra ala | — |
+| Cruces | — |
 | Etiquetas | — |
 
 ## Obras en la biblioteca

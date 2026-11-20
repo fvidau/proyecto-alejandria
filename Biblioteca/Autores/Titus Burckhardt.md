@@ -1,7 +1,6 @@
 ---
 tipo: autor
 nombre: "Titus Burckhardt"
-ala: "esoterica"
 tradiciones: ["[[Islam Esotérico]]"]
 etiquetas: ["perennialismo"]
 nacimiento: 1908
@@ -18,9 +17,8 @@ datos_verificados: false
 
 | | |
 |---|---|
-| Ala | Esotérica |
 | Tradiciones | [Islam Esotérico](../Tradiciones/Islam%20Esot%C3%A9rico.md) |
-| Cruces con la otra ala | — |
+| Cruces | — |
 | Etiquetas | perennialismo |
 
 ## Obras en la biblioteca

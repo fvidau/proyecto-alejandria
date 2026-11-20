@@ -2,7 +2,6 @@
 tipo: curso
 estado: idea
 recorrido: 
-ala: 
 tradiciones: []
 ---
 

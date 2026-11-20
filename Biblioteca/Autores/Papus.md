@@ -1,7 +1,6 @@
 ---
 tipo: autor
 nombre: "Papus"
-ala: "esoterica"
 tradiciones: ["[[Tarot]]", "[[Magia Ceremonial]]"]
 nacimiento: 1865
 muerte: 1916
@@ -17,9 +16,8 @@ datos_verificados: false
 
 | | |
 |---|---|
-| Ala | Esotérica |
 | Tradiciones | [Tarot](../Tradiciones/Tarot.md), [Magia Ceremonial](../Tradiciones/Magia%20Ceremonial.md) |
-| Cruces con la otra ala | — |
+| Cruces | — |
 | Etiquetas | — |
 
 ## Obras en la biblioteca

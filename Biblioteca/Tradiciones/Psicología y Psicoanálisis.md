@@ -1,11 +1,10 @@
 ---
 tipo: tradicion
-ala: "exoterica"
 ---
 
 # Psicología y Psicoanálisis
 
-Ala Exotérica · Ciencia
+Área: Ciencia
 
 ## Autores
 

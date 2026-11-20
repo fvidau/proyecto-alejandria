@@ -1,11 +1,10 @@
 ---
 tipo: tradicion
-ala: "exoterica"
 ---
 
 # Economía Política
 
-Ala Exotérica · Filosofía
+Área: Filosofía
 
 ## Autores
 

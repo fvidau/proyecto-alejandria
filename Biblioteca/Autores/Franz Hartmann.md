@@ -1,7 +1,6 @@
 ---
 tipo: autor
 nombre: "Franz Hartmann"
-ala: "esoterica"
 tradiciones: ["[[Teosofía]]"]
 nacimiento: 1838
 muerte: 1912
@@ -17,9 +16,8 @@ datos_verificados: false
 
 | | |
 |---|---|
-| Ala | Esotérica |
 | Tradiciones | [Teosofía](../Tradiciones/Teosof%C3%ADa.md) |
-| Cruces con la otra ala | — |
+| Cruces | — |
 | Etiquetas | — |
 
 ## Obras en la biblioteca

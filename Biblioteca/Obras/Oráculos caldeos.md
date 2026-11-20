@@ -1,7 +1,6 @@
 ---
 tipo: obra
 titulo: "Oráculos caldeos"
-ala: "exoterica"
 tradiciones: ["[[Filosofía Antigua]]"]
 puente_con: ["[[Hermetismo y Alquimia]]"]
 etiquetas: ["neoplatonismo"]
@@ -15,9 +14,8 @@ lectura: "sin-leer"
 
 | | |
 |---|---|
-| Ala | Exotérica |
 | Tradiciones | [Filosofía Antigua](../Tradiciones/Filosof%C3%ADa%20Antigua.md) |
-| Cruces con la otra ala | [Hermetismo y Alquimia](../Tradiciones/Hermetismo%20y%20Alquimia.md) |
+| Cruces | [Hermetismo y Alquimia](../Tradiciones/Hermetismo%20y%20Alquimia.md) |
 | Etiquetas | neoplatonismo |
 | Estado | Sin destilar |
 

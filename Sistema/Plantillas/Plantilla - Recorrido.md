@@ -1,6 +1,5 @@
 ---
 tipo: recorrido
-ala: 
 tradiciones: []
 nivel: inicial
 estado: borrador
@@ -16,4 +15,8 @@ estado: borrador
 1. 
 
 ## Preguntas que acompañan la lectura
-- 
+-
+
+## Documento de estudio
+<!-- El desarrollo largo del recorrido, con [[Plantilla - Documento de estudio]] -->
+- [[ ]]

@@ -1,11 +1,10 @@
 ---
 tipo: tradicion
-ala: "exoterica"
 ---
 
 # Literatura del Antiguo Oriente
 
-Ala Exotérica · Literatura
+Área: Literatura
 
 ## Autores
 

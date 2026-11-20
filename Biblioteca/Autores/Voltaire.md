@@ -1,7 +1,6 @@
 ---
 tipo: autor
 nombre: "Voltaire"
-ala: "exoterica"
 tradiciones: ["[[Filosofía Moderna]]", "[[Literatura de los Siglos XVII–XVIII]]"]
 nacimiento: 1694
 muerte: 1778
@@ -17,9 +16,8 @@ datos_verificados: false
 
 | | |
 |---|---|
-| Ala | Exotérica |
 | Tradiciones | [Filosofía Moderna](../Tradiciones/Filosof%C3%ADa%20Moderna.md), [Literatura de los Siglos XVII–XVIII](../Tradiciones/Literatura%20de%20los%20Siglos%20XVII%E2%80%93XVIII.md) |
-| Cruces con la otra ala | — |
+| Cruces | — |
 | Etiquetas | — |
 
 ## Obras en la biblioteca

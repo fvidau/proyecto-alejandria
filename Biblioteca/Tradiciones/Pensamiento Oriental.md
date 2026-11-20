@@ -1,11 +1,10 @@
 ---
 tipo: tradicion
-ala: "exoterica"
 ---
 
 # Pensamiento Oriental
 
-Ala Exotérica · Filosofía
+Área: Filosofía
 
 ## Autores
 

@@ -1,7 +1,6 @@
 ---
 tipo: autor
 nombre: "Ovidio"
-ala: "exoterica"
 tradiciones: ["[[Literatura Grecolatina]]"]
 nacimiento: -43
 muerte: 17
@@ -17,9 +16,8 @@ datos_verificados: false
 
 | | |
 |---|---|
-| Ala | Exotérica |
 | Tradiciones | [Literatura Grecolatina](../Tradiciones/Literatura%20Grecolatina.md) |
-| Cruces con la otra ala | — |
+| Cruces | — |
 | Etiquetas | — |
 
 ## Obras en la biblioteca

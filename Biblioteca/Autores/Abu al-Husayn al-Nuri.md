@@ -1,7 +1,6 @@
 ---
 tipo: autor
 nombre: "Abu al-Husayn al-Nuri"
-ala: "esoterica"
 tradiciones: ["[[Islam Esotérico]]"]
 etiquetas: ["sufismo"]
 nacimiento: 840
@@ -18,9 +17,8 @@ datos_verificados: false
 
 | | |
 |---|---|
-| Ala | Esotérica |
 | Tradiciones | [Islam Esotérico](../Tradiciones/Islam%20Esot%C3%A9rico.md) |
-| Cruces con la otra ala | — |
+| Cruces | — |
 | Etiquetas | sufismo |
 
 ## Obras en la biblioteca

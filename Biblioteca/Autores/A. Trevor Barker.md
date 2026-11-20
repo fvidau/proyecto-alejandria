@@ -1,7 +1,6 @@
 ---
 tipo: autor
 nombre: "A. Trevor Barker"
-ala: "esoterica"
 tradiciones: ["[[Teosofía]]"]
 nacimiento: 1893
 muerte: 1941
@@ -17,9 +16,8 @@ datos_verificados: false
 
 | | |
 |---|---|
-| Ala | Esotérica |
 | Tradiciones | [Teosofía](../Tradiciones/Teosof%C3%ADa.md) |
-| Cruces con la otra ala | — |
+| Cruces | — |
 | Etiquetas | — |
 
 ## Obras en la biblioteca

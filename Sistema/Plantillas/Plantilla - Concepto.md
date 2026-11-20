@@ -1,6 +1,5 @@
 ---
 tipo: concepto
-alas: []
 etiquetas: []
 ---
 
@@ -9,9 +8,9 @@ etiquetas: []
 ## Definición
 <!-- Con palabras propias, en 2 o 3 líneas -->
 
-## Cómo lo entiende cada ala
-- **Exotérica:** 
-- **Esotérica:** 
+## Cómo lo leen las distintas tradiciones
+- **Desde la filosofía y las ciencias:** 
+- **Desde las tradiciones espirituales:** 
 
 ## Dónde aparece
 

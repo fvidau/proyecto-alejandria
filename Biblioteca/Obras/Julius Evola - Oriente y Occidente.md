@@ -2,7 +2,6 @@
 tipo: obra
 titulo: "Oriente y Occidente"
 autor: "[[Julius Evola]]"
-ala: "esoterica"
 tradiciones: ["[[Tradicionalismo]]"]
 dominio_publico: "sin-verificar"
 lectura: "sin-leer"
@@ -14,9 +13,8 @@ lectura: "sin-leer"
 
 | | |
 |---|---|
-| Ala | Esotérica |
 | Tradiciones | [Tradicionalismo](../Tradiciones/Tradicionalismo.md) |
-| Cruces con la otra ala | — |
+| Cruces | — |
 | Etiquetas | — |
 | Estado | Sin destilar |
 

@@ -2,7 +2,6 @@
 tipo: obra
 titulo: "Doña Flor y sus dos maridos"
 autor: "[[Jorge Amado]]"
-ala: "exoterica"
 tradiciones: ["[[Literatura Latinoamericana]]"]
 dominio_publico: "sin-verificar"
 lectura: "sin-leer"
@@ -14,9 +13,8 @@ lectura: "sin-leer"
 
 | | |
 |---|---|
-| Ala | Exotérica |
 | Tradiciones | [Literatura Latinoamericana](../Tradiciones/Literatura%20Latinoamericana.md) |
-| Cruces con la otra ala | — |
+| Cruces | — |
 | Etiquetas | — |
 | Estado | Sin destilar |
 

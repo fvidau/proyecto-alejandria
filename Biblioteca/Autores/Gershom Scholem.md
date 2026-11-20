@@ -1,7 +1,6 @@
 ---
 tipo: autor
 nombre: "Gershom Scholem"
-ala: "esoterica"
 tradiciones: ["[[Cábala]]"]
 etiquetas: ["estudio-academico"]
 nacimiento: 1897
@@ -18,9 +17,8 @@ datos_verificados: false
 
 | | |
 |---|---|
-| Ala | Esotérica |
 | Tradiciones | [Cábala](../Tradiciones/C%C3%A1bala.md) |
-| Cruces con la otra ala | — |
+| Cruces | — |
 | Etiquetas | estudio-academico |
 
 ## Obras en la biblioteca

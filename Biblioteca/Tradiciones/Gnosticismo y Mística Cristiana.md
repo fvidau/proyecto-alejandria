@@ -1,11 +1,10 @@
 ---
 tipo: tradicion
-ala: "esoterica"
 ---
 
 # Gnosticismo y Mística Cristiana
 
-Ala Esotérica · Esoterismo
+Área: Esoterismo
 
 ## Autores
 

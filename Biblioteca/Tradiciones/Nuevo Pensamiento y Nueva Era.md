@@ -1,11 +1,10 @@
 ---
 tipo: tradicion
-ala: "esoterica"
 ---
 
 # Nuevo Pensamiento y Nueva Era
 
-Ala Esotérica · Esoterismo
+Área: Esoterismo
 
 ## Autores
 
@@ -13,8 +12,8 @@ Ala Esotérica · Esoterismo
 |---|---|---|
 | [William Walker Atkinson](../Autores/William%20Walker%20Atkinson.md) | 1862 – 1932 | Estados Unidos |
 | [Guy Ballard](../Autores/Guy%20Ballard.md) | 1878 – 1939 | Estados Unidos |
-| [Méndez](../Autores/M%C3%A9ndez.md) | — | — |
 | [Conde de Saint Germain](../Autores/Conde%20de%20Saint%20Germain.md) | ? – 1784 | Europa |
+| [Méndez](../Autores/M%C3%A9ndez.md) | — | — |
 
 ## Obras
 

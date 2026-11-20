@@ -2,7 +2,6 @@
 tipo: autor
 nombre: "{{title}}"
 alias: []
-ala: 
 tradiciones: []
 puente_con: []
 etiquetas: []
@@ -19,7 +18,7 @@ estado: semilla
 <!-- 3 a 5 líneas: época, lugar, vida, obra principal -->
 
 ## Por qué importa para Alejandría
-<!-- Qué aporta al proyecto. ¿Qué pregunta responde? ¿Con qué otra ala dialoga? -->
+<!-- Qué aporta al proyecto. ¿Qué pregunta responde? ¿Con qué otras tradiciones dialoga? -->
 
 ## Obras en la biblioteca
 

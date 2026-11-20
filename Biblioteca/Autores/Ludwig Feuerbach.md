@@ -1,7 +1,6 @@
 ---
 tipo: autor
 nombre: "Ludwig Feuerbach"
-ala: "exoterica"
 tradiciones: ["[[Filosofía del Siglo XIX]]"]
 nacimiento: 1804
 muerte: 1872
@@ -17,9 +16,8 @@ datos_verificados: false
 
 | | |
 |---|---|
-| Ala | Exotérica |
 | Tradiciones | [Filosofía del Siglo XIX](../Tradiciones/Filosof%C3%ADa%20del%20Siglo%20XIX.md) |
-| Cruces con la otra ala | — |
+| Cruces | — |
 | Etiquetas | — |
 
 ## Obras en la biblioteca

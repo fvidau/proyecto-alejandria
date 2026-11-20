@@ -2,7 +2,6 @@
 tipo: obra
 titulo: "Verso Azul"
 autor: "[[Rubén Darío]]"
-ala: "exoterica"
 tradiciones: ["[[Poesía]]"]
 dominio_publico: "sin-verificar"
 lectura: "sin-leer"
@@ -14,9 +13,8 @@ lectura: "sin-leer"
 
 | | |
 |---|---|
-| Ala | Exotérica |
 | Tradiciones | [Poesía](../Tradiciones/Poes%C3%ADa.md) |
-| Cruces con la otra ala | — |
+| Cruces | — |
 | Etiquetas | — |
 | Estado | Sin destilar |
 

@@ -1,11 +1,10 @@
 ---
 tipo: tradicion
-ala: "exoterica"
 ---
 
 # Historia Contemporánea
 
-Ala Exotérica · Historia
+Área: Historia
 
 ## Autores
 

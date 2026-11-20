@@ -1,7 +1,6 @@
 ---
 tipo: autor
 nombre: "Leopoldo Marechal"
-ala: "exoterica"
 tradiciones: ["[[Literatura Argentina]]"]
 nacimiento: 1900
 muerte: 1970
@@ -17,9 +16,8 @@ datos_verificados: false
 
 | | |
 |---|---|
-| Ala | Exotérica |
 | Tradiciones | [Literatura Argentina](../Tradiciones/Literatura%20Argentina.md) |
-| Cruces con la otra ala | — |
+| Cruces | — |
 | Etiquetas | — |
 
 ## Obras en la biblioteca

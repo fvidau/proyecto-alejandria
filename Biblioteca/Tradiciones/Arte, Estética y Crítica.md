@@ -1,11 +1,10 @@
 ---
 tipo: tradicion
-ala: "exoterica"
 ---
 
 # Arte, Estética y Crítica
 
-Ala Exotérica · Arte
+Área: Arte
 
 ## Autores
 

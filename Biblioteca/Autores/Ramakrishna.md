@@ -1,7 +1,6 @@
 ---
 tipo: autor
 nombre: "Ramakrishna"
-ala: "esoterica"
 tradiciones: ["[[Yoga, Vedanta y Misticismo Oriental]]"]
 nacimiento: 1836
 muerte: 1886
@@ -17,9 +16,8 @@ datos_verificados: false
 
 | | |
 |---|---|
-| Ala | Esotérica |
 | Tradiciones | [Yoga, Vedanta y Misticismo Oriental](../Tradiciones/Yoga%2C%20Vedanta%20y%20Misticismo%20Oriental.md) |
-| Cruces con la otra ala | — |
+| Cruces | — |
 | Etiquetas | — |
 
 ## Obras en la biblioteca

@@ -1,7 +1,6 @@
 ---
 tipo: autor
 nombre: "P. D. Ouspensky"
-ala: "esoterica"
 tradiciones: ["[[Cuarto Camino]]"]
 nacimiento: 1878
 muerte: 1947
@@ -17,9 +16,8 @@ datos_verificados: false
 
 | | |
 |---|---|
-| Ala | Esotérica |
 | Tradiciones | [Cuarto Camino](../Tradiciones/Cuarto%20Camino.md) |
-| Cruces con la otra ala | — |
+| Cruces | — |
 | Etiquetas | — |
 
 ## Obras en la biblioteca

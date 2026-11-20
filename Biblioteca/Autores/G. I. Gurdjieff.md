@@ -1,7 +1,6 @@
 ---
 tipo: autor
 nombre: "G. I. Gurdjieff"
-ala: "esoterica"
 tradiciones: ["[[Cuarto Camino]]"]
 nacimiento: 1866
 muerte: 1949
@@ -17,9 +16,8 @@ datos_verificados: false
 
 | | |
 |---|---|
-| Ala | Esotérica |
 | Tradiciones | [Cuarto Camino](../Tradiciones/Cuarto%20Camino.md) |
-| Cruces con la otra ala | — |
+| Cruces | — |
 | Etiquetas | — |
 
 ## Obras en la biblioteca

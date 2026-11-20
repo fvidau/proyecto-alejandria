@@ -1,7 +1,6 @@
 ---
 tipo: autor
 nombre: "Aleister Crowley"
-ala: "esoterica"
 tradiciones: ["[[Poesía]]", "[[Magia Ceremonial]]"]
 nacimiento: 1875
 muerte: 1947
@@ -17,9 +16,8 @@ datos_verificados: false
 
 | | |
 |---|---|
-| Ala | Esotérica |
 | Tradiciones | [Poesía](../Tradiciones/Poes%C3%ADa.md), [Magia Ceremonial](../Tradiciones/Magia%20Ceremonial.md) |
-| Cruces con la otra ala | — |
+| Cruces | — |
 | Etiquetas | — |
 
 ## Obras en la biblioteca

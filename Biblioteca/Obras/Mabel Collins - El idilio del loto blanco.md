@@ -2,7 +2,6 @@
 tipo: obra
 titulo: "El idilio del loto blanco"
 autor: "[[Mabel Collins]]"
-ala: "esoterica"
 tradiciones: ["[[Teosofía]]"]
 etiquetas: ["literatura-ocultista"]
 dominio_publico: "sin-verificar"
@@ -15,9 +14,8 @@ lectura: "sin-leer"
 
 | | |
 |---|---|
-| Ala | Esotérica |
 | Tradiciones | [Teosofía](../Tradiciones/Teosof%C3%ADa.md) |
-| Cruces con la otra ala | — |
+| Cruces | — |
 | Etiquetas | literatura-ocultista |
 | Estado | Sin destilar |
 

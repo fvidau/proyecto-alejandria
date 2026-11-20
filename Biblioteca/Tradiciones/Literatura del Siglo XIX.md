@@ -1,11 +1,10 @@
 ---
 tipo: tradicion
-ala: "exoterica"
 ---
 
 # Literatura del Siglo XIX
 
-Ala Exotérica · Literatura
+Área: Literatura
 
 ## Autores
 
@@ -18,8 +17,8 @@ Ala Exotérica · Literatura
 | [Victor Hugo](../Autores/Victor%20Hugo.md) | 1802 – 1885 | Francia |
 | [Edward Bulwer-Lytton](../Autores/Edward%20Bulwer-Lytton.md) | 1803 – 1873 | Inglaterra |
 | [Nathaniel Hawthorne](../Autores/Nathaniel%20Hawthorne.md) | 1804 – 1864 | Estados Unidos |
-| [Nikolái Gógol](../Autores/Nikol%C3%A1i%20G%C3%B3gol.md) | 1809 – 1852 | Rusia |
 | [Edgar Allan Poe](../Autores/Edgar%20Allan%20Poe.md) | 1809 – 1849 | Estados Unidos |
+| [Nikolái Gógol](../Autores/Nikol%C3%A1i%20G%C3%B3gol.md) | 1809 – 1852 | Rusia |
 | [Théophile Gautier](../Autores/Th%C3%A9ophile%20Gautier.md) | 1811 – 1872 | Francia |
 | [Herman Melville](../Autores/Herman%20Melville.md) | 1819 – 1891 | Estados Unidos |
 | [Fiódor Dostoievski](../Autores/Fi%C3%B3dor%20Dostoievski.md) | 1821 – 1881 | Rusia |
@@ -27,8 +26,8 @@ Ala Exotérica · Literatura
 | [Mark Twain](../Autores/Mark%20Twain.md) | 1835 – 1910 | Estados Unidos |
 | [Henry James](../Autores/Henry%20James.md) | 1843 – 1916 | Estados Unidos |
 | [Léon Bloy](../Autores/L%C3%A9on%20Bloy.md) | 1846 – 1917 | Francia |
-| [Robert Louis Stevenson](../Autores/Robert%20Louis%20Stevenson.md) | 1850 – 1894 | Escocia |
 | [Guy de Maupassant](../Autores/Guy%20de%20Maupassant.md) | 1850 – 1893 | Francia |
+| [Robert Louis Stevenson](../Autores/Robert%20Louis%20Stevenson.md) | 1850 – 1894 | Escocia |
 | [Oscar Wilde](../Autores/Oscar%20Wilde.md) | 1854 – 1900 | Irlanda |
 | [Antón Chéjov](../Autores/Ant%C3%B3n%20Ch%C3%A9jov.md) | 1860 – 1904 | Rusia |
 | [W. W. Jacobs](../Autores/W.%20W.%20Jacobs.md) | 1863 – 1943 | Inglaterra |

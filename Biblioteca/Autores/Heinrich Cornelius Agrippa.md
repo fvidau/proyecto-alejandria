@@ -1,7 +1,6 @@
 ---
 tipo: autor
 nombre: "Heinrich Cornelius Agrippa"
-ala: "esoterica"
 tradiciones: ["[[Hermetismo y Alquimia]]"]
 nacimiento: 1486
 muerte: 1535
@@ -17,9 +16,8 @@ datos_verificados: false
 
 | | |
 |---|---|
-| Ala | Esotérica |
 | Tradiciones | [Hermetismo y Alquimia](../Tradiciones/Hermetismo%20y%20Alquimia.md) |
-| Cruces con la otra ala | — |
+| Cruces | — |
 | Etiquetas | — |
 
 ## Obras en la biblioteca

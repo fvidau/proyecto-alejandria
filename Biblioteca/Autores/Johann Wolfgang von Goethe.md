@@ -1,7 +1,6 @@
 ---
 tipo: autor
 nombre: "Johann Wolfgang von Goethe"
-ala: "exoterica"
 tradiciones: ["[[Literatura del Siglo XIX]]", "[[Literatura de los Siglos XVII–XVIII]]"]
 nacimiento: 1749
 muerte: 1832
@@ -17,9 +16,8 @@ datos_verificados: false
 
 | | |
 |---|---|
-| Ala | Exotérica |
 | Tradiciones | [Literatura del Siglo XIX](../Tradiciones/Literatura%20del%20Siglo%20XIX.md), [Literatura de los Siglos XVII–XVIII](../Tradiciones/Literatura%20de%20los%20Siglos%20XVII%E2%80%93XVIII.md) |
-| Cruces con la otra ala | — |
+| Cruces | — |
 | Etiquetas | — |
 
 ## Obras en la biblioteca

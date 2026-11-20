@@ -1,7 +1,6 @@
 ---
 tipo: autor
 nombre: "Antoine Fabre d'Olivet"
-ala: "esoterica"
 tradiciones: ["[[Pitagorismo]]"]
 nacimiento: 1767
 muerte: 1825
@@ -17,9 +16,8 @@ datos_verificados: false
 
 | | |
 |---|---|
-| Ala | Esotérica |
 | Tradiciones | [Pitagorismo](../Tradiciones/Pitagorismo.md) |
-| Cruces con la otra ala | — |
+| Cruces | — |
 | Etiquetas | — |
 
 ## Obras en la biblioteca

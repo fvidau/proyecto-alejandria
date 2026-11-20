@@ -1,7 +1,6 @@
 ---
 tipo: autor
 nombre: "Paulo Freire"
-ala: "exoterica"
 tradiciones: ["[[Educación]]"]
 nacimiento: 1921
 muerte: 1997
@@ -17,9 +16,8 @@ datos_verificados: false
 
 | | |
 |---|---|
-| Ala | Exotérica |
 | Tradiciones | [Educación](../Tradiciones/Educaci%C3%B3n.md) |
-| Cruces con la otra ala | — |
+| Cruces | — |
 | Etiquetas | — |
 
 ## Obras en la biblioteca

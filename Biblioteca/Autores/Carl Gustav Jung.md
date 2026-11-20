@@ -1,7 +1,6 @@
 ---
 tipo: autor
 nombre: "Carl Gustav Jung"
-ala: "exoterica"
 tradiciones: ["[[Psicología y Psicoanálisis]]", "[[Yoga, Vedanta y Misticismo Oriental]]"]
 puente_con: ["[[Hermetismo y Alquimia]]", "[[Mitología y Simbolismo]]"]
 nacimiento: 1875
@@ -18,9 +17,8 @@ datos_verificados: false
 
 | | |
 |---|---|
-| Ala | Exotérica |
 | Tradiciones | [Psicología y Psicoanálisis](../Tradiciones/Psicolog%C3%ADa%20y%20Psicoan%C3%A1lisis.md), [Yoga, Vedanta y Misticismo Oriental](../Tradiciones/Yoga%2C%20Vedanta%20y%20Misticismo%20Oriental.md) |
-| Cruces con la otra ala | [Hermetismo y Alquimia](../Tradiciones/Hermetismo%20y%20Alquimia.md), [Mitología y Simbolismo](../Tradiciones/Mitolog%C3%ADa%20y%20Simbolismo.md) |
+| Cruces | [Hermetismo y Alquimia](../Tradiciones/Hermetismo%20y%20Alquimia.md), [Mitología y Simbolismo](../Tradiciones/Mitolog%C3%ADa%20y%20Simbolismo.md) |
 | Etiquetas | — |
 
 ## Obras en la biblioteca

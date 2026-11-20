@@ -1,7 +1,6 @@
 ---
 tipo: autor
 nombre: "Julius Evola"
-ala: "esoterica"
 tradiciones: ["[[Tradicionalismo]]", "[[Budismo]]"]
 nacimiento: 1898
 muerte: 1974
@@ -17,9 +16,8 @@ datos_verificados: false
 
 | | |
 |---|---|
-| Ala | Esotérica |
 | Tradiciones | [Tradicionalismo](../Tradiciones/Tradicionalismo.md), [Budismo](../Tradiciones/Budismo.md) |
-| Cruces con la otra ala | — |
+| Cruces | — |
 | Etiquetas | — |
 
 ## Obras en la biblioteca

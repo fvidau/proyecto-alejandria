@@ -1,7 +1,6 @@
 ---
 tipo: autor
 nombre: "Israel Kirzner"
-ala: "exoterica"
 tradiciones: ["[[Economía Política]]"]
 nacimiento: 1930
 origen: "Inglaterra / Estados Unidos"
@@ -16,9 +15,8 @@ datos_verificados: false
 
 | | |
 |---|---|
-| Ala | Exotérica |
 | Tradiciones | [Economía Política](../Tradiciones/Econom%C3%ADa%20Pol%C3%ADtica.md) |
-| Cruces con la otra ala | — |
+| Cruces | — |
 | Etiquetas | — |
 
 ## Obras en la biblioteca

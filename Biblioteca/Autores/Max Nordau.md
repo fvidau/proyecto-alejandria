@@ -1,7 +1,6 @@
 ---
 tipo: autor
 nombre: "Max Nordau"
-ala: "exoterica"
 tradiciones: ["[[Historia de las Ideas]]"]
 nacimiento: 1849
 muerte: 1923
@@ -17,9 +16,8 @@ datos_verificados: false
 
 | | |
 |---|---|
-| Ala | Exotérica |
 | Tradiciones | [Historia de las Ideas](../Tradiciones/Historia%20de%20las%20Ideas.md) |
-| Cruces con la otra ala | — |
+| Cruces | — |
 | Etiquetas | — |
 
 ## Obras en la biblioteca

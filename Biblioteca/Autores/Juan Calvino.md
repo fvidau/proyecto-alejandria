@@ -1,7 +1,6 @@
 ---
 tipo: autor
 nombre: "Juan Calvino"
-ala: "exoterica"
 tradiciones: ["[[Religión y Teología]]"]
 nacimiento: 1509
 muerte: 1564
@@ -17,9 +16,8 @@ datos_verificados: false
 
 | | |
 |---|---|
-| Ala | Exotérica |
 | Tradiciones | [Religión y Teología](../Tradiciones/Religi%C3%B3n%20y%20Teolog%C3%ADa.md) |
-| Cruces con la otra ala | — |
+| Cruces | — |
 | Etiquetas | — |
 
 ## Obras en la biblioteca

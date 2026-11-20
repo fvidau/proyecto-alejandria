@@ -2,7 +2,6 @@
 tipo: obra
 titulo: "El Libro Negro de La Nueva izquierda"
 autor: ["[[Nicolás Márquez]]", "[[Agustín Laje]]"]
-ala: "exoterica"
 tradiciones: ["[[Historia Contemporánea]]"]
 dominio_publico: "sin-verificar"
 lectura: "sin-leer"
@@ -14,9 +13,8 @@ lectura: "sin-leer"
 
 | | |
 |---|---|
-| Ala | Exotérica |
 | Tradiciones | [Historia Contemporánea](../Tradiciones/Historia%20Contempor%C3%A1nea.md) |
-| Cruces con la otra ala | — |
+| Cruces | — |
 | Etiquetas | — |
 | Estado | Sin destilar |
 

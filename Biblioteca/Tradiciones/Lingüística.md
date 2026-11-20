@@ -1,11 +1,10 @@
 ---
 tipo: tradicion
-ala: "exoterica"
 ---
 
 # Lingüística
 
-Ala Exotérica · Ciencia
+Área: Ciencia
 
 ## Autores
 

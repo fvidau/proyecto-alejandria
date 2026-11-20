@@ -1,7 +1,6 @@
 ---
 tipo: autor
 nombre: "Tito Livio"
-ala: "exoterica"
 tradiciones: ["[[Historia Antigua]]"]
 nacimiento: -59
 muerte: 17
@@ -17,9 +16,8 @@ datos_verificados: false
 
 | | |
 |---|---|
-| Ala | Exotérica |
 | Tradiciones | [Historia Antigua](../Tradiciones/Historia%20Antigua.md) |
-| Cruces con la otra ala | — |
+| Cruces | — |
 | Etiquetas | — |
 
 ## Obras en la biblioteca

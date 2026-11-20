@@ -1,11 +1,10 @@
 ---
 tipo: tradicion
-ala: "exoterica"
 ---
 
 # Historia de las Religiones
 
-Ala Exotérica · Historia
+Área: Historia
 
 ## Autores
 
@@ -17,5 +16,5 @@ Ala Exotérica · Historia
 ## Obras
 
 - [El Heroe de las mil caras](../Obras/Joseph%20Campbell%20-%20El%20Heroe%20de%20las%20mil%20caras.md)
-- [Lo Profano Y Lo Sagrado](../Obras/Mircea%20Eliade%20-%20Lo%20Profano%20Y%20Lo%20Sagrado.md)
+- [Lo sagrado y lo profano](../Obras/Mircea%20Eliade%20-%20Lo%20Profano%20Y%20Lo%20Sagrado.md)
 - [Mito Y Realidad](../Obras/Mircea%20Eliade%20-%20Mito%20Y%20Realidad.md)

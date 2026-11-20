@@ -1,7 +1,6 @@
 ---
 tipo: autor
 nombre: "Sallie Nichols"
-ala: "esoterica"
 tradiciones: ["[[Tarot]]"]
 origen: "Estados Unidos"
 datos_verificados: false
@@ -15,9 +14,8 @@ datos_verificados: false
 
 | | |
 |---|---|
-| Ala | Esotérica |
 | Tradiciones | [Tarot](../Tradiciones/Tarot.md) |
-| Cruces con la otra ala | — |
+| Cruces | — |
 | Etiquetas | — |
 
 ## Obras en la biblioteca

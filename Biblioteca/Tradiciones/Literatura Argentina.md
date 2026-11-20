@@ -1,11 +1,10 @@
 ---
 tipo: tradicion
-ala: "exoterica"
 ---
 
 # Literatura Argentina
 
-Ala Exotérica · Literatura
+Área: Literatura
 
 ## Autores
 
@@ -21,18 +20,18 @@ Ala Exotérica · Literatura
 | [Jorge Luis Borges](../Autores/Jorge%20Luis%20Borges.md) | 1899 – 1986 | Argentina |
 | [Leopoldo Marechal](../Autores/Leopoldo%20Marechal.md) | 1900 – 1970 | Argentina |
 | [Roberto Arlt](../Autores/Roberto%20Arlt.md) | 1900 – 1942 | Argentina |
-| [Julio Cortázar](../Autores/Julio%20Cort%C3%A1zar.md) | 1914 – 1984 | Argentina |
 | [Adolfo Bioy Casares](../Autores/Adolfo%20Bioy%20Casares.md) | 1914 – 1999 | Argentina |
+| [Julio Cortázar](../Autores/Julio%20Cort%C3%A1zar.md) | 1914 – 1984 | Argentina |
 | [Roberto Juarroz](../Autores/Roberto%20Juarroz.md) | 1925 – 1995 | Argentina |
 | [Rodolfo Walsh](../Autores/Rodolfo%20Walsh.md) | 1927 – 1977 | Argentina |
 | [Alejandra Pizarnik](../Autores/Alejandra%20Pizarnik.md) | 1936 – 1972 | Argentina |
 | [Juan José Saer](../Autores/Juan%20Jos%C3%A9%20Saer.md) | 1937 – 2005 | Argentina |
+| [Alberto Laiseca](../Autores/Alberto%20Laiseca.md) | 1941 – 2016 | Argentina |
 | [Ricardo Piglia](../Autores/Ricardo%20Piglia.md) | 1941 – 2017 | Argentina |
 | [Rodolfo Fogwill](../Autores/Rodolfo%20Fogwill.md) | 1941 – 2010 | Argentina |
-| [Alberto Laiseca](../Autores/Alberto%20Laiseca.md) | 1941 – 2016 | Argentina |
 | [Hugo Mujica](../Autores/Hugo%20Mujica.md) | 1942 – ? | Argentina |
-| [Néstor Perlongher](../Autores/N%C3%A9stor%20Perlongher.md) | 1949 – 1992 | Argentina |
 | [César Aira](../Autores/C%C3%A9sar%20Aira.md) | 1949 – ? | Argentina |
+| [Néstor Perlongher](../Autores/N%C3%A9stor%20Perlongher.md) | 1949 – 1992 | Argentina |
 | [Marcelo Birmajer](../Autores/Marcelo%20Birmajer.md) | 1966 – ? | Argentina |
 
 ## Obras

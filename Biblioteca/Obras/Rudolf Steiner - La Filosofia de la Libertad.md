@@ -2,7 +2,6 @@
 tipo: obra
 titulo: "La Filosofia de la Libertad"
 autor: "[[Rudolf Steiner]]"
-ala: "esoterica"
 tradiciones: ["[[Antroposofía]]"]
 dominio_publico: "sin-verificar"
 lectura: "sin-leer"
@@ -14,9 +13,8 @@ lectura: "sin-leer"
 
 | | |
 |---|---|
-| Ala | Esotérica |
 | Tradiciones | [Antroposofía](../Tradiciones/Antroposof%C3%ADa.md) |
-| Cruces con la otra ala | — |
+| Cruces | — |
 | Etiquetas | — |
 | Estado | Sin destilar |
 

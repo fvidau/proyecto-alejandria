@@ -49,70 +49,68 @@ DIR_REPORTES = VAULT / "00 Sistema" / "Reportes"
 EXTENSIONES = {".pdf", ".doc", ".docx", ".odt", ".txt", ".epub"}
 EXCLUIR = {"Automate the Boring Stuff with Python"}
 
-EXO, ESO, PUENTE = "exoterica", "esoterica", "puente"
-
-# Carpeta física -> (tradición, ala, área)
+# Carpeta física -> (tradición, área)
 CARPETAS = {
-    "Ciencia/Antropología y Sociología": ("Antropología y Sociología", EXO, "Ciencia"),
-    "Ciencia/Ciencias Naturales y Física": ("Ciencias Naturales y Física", EXO, "Ciencia"),
-    "Ciencia/Educación": ("Educación", EXO, "Ciencia"),
-    "Ciencia/Otros": ("Ciencias (otras)", EXO, "Ciencia"),
-    "Ciencia/Psicología y Psicoanálisis": ("Psicología y Psicoanálisis", EXO, "Ciencia"),
-    "Filosofía": ("Filosofía Moderna", EXO, "Filosofía"),
-    "Filosofía/Existencialismo y Fenomenología": ("Existencialismo y Fenomenología", EXO, "Filosofía"),
-    "Filosofía/Filosofía Antigua": ("Filosofía Antigua", EXO, "Filosofía"),
-    "Filosofía/Filosofía Argentina": ("Filosofía Argentina", EXO, "Filosofía"),
-    "Filosofía/Filosofía Contemporánea": ("Filosofía Contemporánea", EXO, "Filosofía"),
-    "Filosofía/Filosofía Medieval y Renacentista": ("Filosofía Medieval y Renacentista", EXO, "Filosofía"),
-    "Filosofía/Filosofía Moderna": ("Filosofía Moderna", EXO, "Filosofía"),
-    "Filosofía/Filosofía Política": ("Filosofía Política", EXO, "Filosofía"),
-    "Filosofía/Idealismo y Romanticismo": ("Filosofía del Siglo XIX", EXO, "Filosofía"),
-    "Historia/Historia Antigua": ("Historia Antigua", EXO, "Historia"),
-    "Historia/Historia Argentina": ("Historia Argentina", EXO, "Historia"),
-    "Historia/Historia Contemporánea": ("Historia Contemporánea", EXO, "Historia"),
-    "Historia/Historia de las Ideas": ("Historia de las Ideas", EXO, "Historia"),
-    "Historia/Historia Medieval y Moderna": ("Historia Medieval y Moderna", EXO, "Historia"),
-    "Literatura/Literatura Argentina": ("Literatura Argentina", EXO, "Literatura"),
-    "Literatura/Literatura del Siglo XIX": ("Literatura del Siglo XIX", EXO, "Literatura"),
-    "Literatura/Literatura del Siglo XX": ("Literatura del Siglo XX", EXO, "Literatura"),
-    "Literatura/Literatura Grecolatina": ("Literatura Grecolatina", EXO, "Literatura"),
-    "Literatura/Literatura Latinoamericana": ("Literatura Latinoamericana", EXO, "Literatura"),
-    "Literatura/Literatura Medieval y Renacentista": ("Literatura Medieval y Renacentista", EXO, "Literatura"),
-    "Literatura/Literatura Oriental": ("Literatura Oriental", EXO, "Literatura"),
-    "Literatura/Poesía": ("Poesía", EXO, "Literatura"),
-    "Ocultismo y Esoterismo/Antroposofía": ("Antroposofía", ESO, "Esoterismo"),
-    "Ocultismo y Esoterismo/Cábala": ("Cábala", ESO, "Esoterismo"),
-    "Ocultismo y Esoterismo/Chamanismo y Nagualismo": ("Chamanismo y Nagualismo", ESO, "Esoterismo"),
-    "Ocultismo y Esoterismo/Cuarto Camino": ("Cuarto Camino", ESO, "Esoterismo"),
-    "Ocultismo y Esoterismo/Gnosticismo y Mística Cristiana": ("Gnosticismo y Mística Cristiana", ESO, "Esoterismo"),
-    "Ocultismo y Esoterismo/Hermetismo y Alquimia": ("Hermetismo y Alquimia", ESO, "Esoterismo"),
-    "Ocultismo y Esoterismo/Islam Esotérico": ("Islam Esotérico", ESO, "Esoterismo"),
-    "Ocultismo y Esoterismo/Magia Ceremonial": ("Magia Ceremonial", ESO, "Esoterismo"),
-    "Ocultismo y Esoterismo/Mitología y Simbolismo": ("Mitología y Simbolismo", PUENTE, "Puente"),
-    "Ocultismo y Esoterismo/Teosofía": ("Teosofía", ESO, "Esoterismo"),
-    "Ocultismo y Esoterismo/Yoga, Vedanta y Misticismo Oriental": ("Yoga, Vedanta y Misticismo Oriental", ESO, "Esoterismo"),
-    "Textos Sagrados": ("Textos Sagrados", PUENTE, "Puente"),
+    "Ciencia/Antropología y Sociología": ("Antropología y Sociología", "Ciencia"),
+    "Ciencia/Ciencias Naturales y Física": ("Ciencias Naturales y Física", "Ciencia"),
+    "Ciencia/Educación": ("Educación", "Ciencia"),
+    "Ciencia/Otros": ("Ciencias (otras)", "Ciencia"),
+    "Ciencia/Psicología y Psicoanálisis": ("Psicología y Psicoanálisis", "Ciencia"),
+    "Filosofía": ("Filosofía Moderna", "Filosofía"),
+    "Filosofía/Existencialismo y Fenomenología": ("Existencialismo y Fenomenología", "Filosofía"),
+    "Filosofía/Filosofía Antigua": ("Filosofía Antigua", "Filosofía"),
+    "Filosofía/Filosofía Argentina": ("Filosofía Argentina", "Filosofía"),
+    "Filosofía/Filosofía Contemporánea": ("Filosofía Contemporánea", "Filosofía"),
+    "Filosofía/Filosofía Medieval y Renacentista": ("Filosofía Medieval y Renacentista", "Filosofía"),
+    "Filosofía/Filosofía Moderna": ("Filosofía Moderna", "Filosofía"),
+    "Filosofía/Filosofía Política": ("Filosofía Política", "Filosofía"),
+    "Filosofía/Idealismo y Romanticismo": ("Filosofía del Siglo XIX", "Filosofía"),
+    "Historia/Historia Antigua": ("Historia Antigua", "Historia"),
+    "Historia/Historia Argentina": ("Historia Argentina", "Historia"),
+    "Historia/Historia Contemporánea": ("Historia Contemporánea", "Historia"),
+    "Historia/Historia de las Ideas": ("Historia de las Ideas", "Historia"),
+    "Historia/Historia Medieval y Moderna": ("Historia Medieval y Moderna", "Historia"),
+    "Literatura/Literatura Argentina": ("Literatura Argentina", "Literatura"),
+    "Literatura/Literatura del Siglo XIX": ("Literatura del Siglo XIX", "Literatura"),
+    "Literatura/Literatura del Siglo XX": ("Literatura del Siglo XX", "Literatura"),
+    "Literatura/Literatura Grecolatina": ("Literatura Grecolatina", "Literatura"),
+    "Literatura/Literatura Latinoamericana": ("Literatura Latinoamericana", "Literatura"),
+    "Literatura/Literatura Medieval y Renacentista": ("Literatura Medieval y Renacentista", "Literatura"),
+    "Literatura/Literatura Oriental": ("Literatura Oriental", "Literatura"),
+    "Literatura/Poesía": ("Poesía", "Literatura"),
+    "Ocultismo y Esoterismo/Antroposofía": ("Antroposofía", "Esoterismo"),
+    "Ocultismo y Esoterismo/Cábala": ("Cábala", "Esoterismo"),
+    "Ocultismo y Esoterismo/Chamanismo y Nagualismo": ("Chamanismo y Nagualismo", "Esoterismo"),
+    "Ocultismo y Esoterismo/Cuarto Camino": ("Cuarto Camino", "Esoterismo"),
+    "Ocultismo y Esoterismo/Gnosticismo y Mística Cristiana": ("Gnosticismo y Mística Cristiana", "Esoterismo"),
+    "Ocultismo y Esoterismo/Hermetismo y Alquimia": ("Hermetismo y Alquimia", "Esoterismo"),
+    "Ocultismo y Esoterismo/Islam Esotérico": ("Islam Esotérico", "Esoterismo"),
+    "Ocultismo y Esoterismo/Magia Ceremonial": ("Magia Ceremonial", "Esoterismo"),
+    "Ocultismo y Esoterismo/Mitología y Simbolismo": ("Mitología y Simbolismo", "Textos Sagrados y Mitología"),
+    "Ocultismo y Esoterismo/Teosofía": ("Teosofía", "Esoterismo"),
+    "Ocultismo y Esoterismo/Yoga, Vedanta y Misticismo Oriental": ("Yoga, Vedanta y Misticismo Oriental", "Esoterismo"),
+    "Textos Sagrados": ("Textos Sagrados", "Textos Sagrados y Mitología"),
 }
 
-# Tradiciones nuevas (no existen como carpeta) -> (ala, área)
+# Tradiciones nuevas (no existen como carpeta) -> área
 TRADICIONES_NUEVAS = {
-    "Economía Política": (EXO, "Filosofía"),
-    "Arte, Estética y Crítica": (EXO, "Arte"),
-    "Pensamiento Oriental": (EXO, "Filosofía"),
-    "Religión y Teología": (EXO, "Historia"),
-    "Historia de las Religiones": (EXO, "Historia"),
-    "Lingüística": (EXO, "Ciencia"),
-    "Literatura de los Siglos XVII–XVIII": (EXO, "Literatura"),
-    "Literatura del Antiguo Oriente": (EXO, "Literatura"),
-    "Biografía y Memorias": (EXO, "Literatura"),
-    "Tradicionalismo": (ESO, "Esoterismo"),
-    "Rosacrucismo": (ESO, "Esoterismo"),
-    "Masonería": (ESO, "Esoterismo"),
-    "Tarot": (ESO, "Esoterismo"),
-    "Nuevo Pensamiento y Nueva Era": (ESO, "Esoterismo"),
-    "Budismo": (ESO, "Esoterismo"),
-    "Martinismo": (ESO, "Esoterismo"),
-    "Pitagorismo": (ESO, "Esoterismo"),
+    "Economía Política": "Filosofía",
+    "Arte, Estética y Crítica": "Arte",
+    "Pensamiento Oriental": "Filosofía",
+    "Religión y Teología": "Historia",
+    "Historia de las Religiones": "Historia",
+    "Lingüística": "Ciencia",
+    "Literatura de los Siglos XVII–XVIII": "Literatura",
+    "Literatura del Antiguo Oriente": "Literatura",
+    "Biografía y Memorias": "Literatura",
+    "Tradicionalismo": "Esoterismo",
+    "Rosacrucismo": "Esoterismo",
+    "Masonería": "Esoterismo",
+    "Tarot": "Esoterismo",
+    "Nuevo Pensamiento y Nueva Era": "Esoterismo",
+    "Budismo": "Esoterismo",
+    "Martinismo": "Esoterismo",
+    "Pitagorismo": "Esoterismo",
 }
 
 # Archivos sin "Autor - Título" o con autor mal puesto: base -> (autor crudo o None, título)
@@ -485,9 +483,9 @@ def cargar_autores():
 
 
 def tradicion_info(nombre):
-    for (t, ala, area) in CARPETAS.values():
+    for (t, area) in CARPETAS.values():
         if t == nombre:
-            return ala, area
+            return area
     if nombre in TRADICIONES_NUEVAS:
         return TRADICIONES_NUEVAS[nombre]
     raise KeyError(f"Tradición desconocida: {nombre}")
@@ -533,7 +531,7 @@ def main():
         # clasificación por carpeta
         carpeta = "/".join(rel.parts[:-1])
         if carpeta in CARPETAS:
-            trad, ala, _ = CARPETAS[carpeta]
+            trad, _ = CARPETAS[carpeta]
             trads = [trad]
         elif carpeta == "Ocultismo y Esoterismo":
             trads = [RAIZ_OCULTISMO_POR_AUTOR.get(nombres[0] if nombres else "", "")]
@@ -551,8 +549,6 @@ def main():
         trads = [t for t in trads if t]
         if not trads:
             avisos["Obras sin tradición (revisar)"].append(str(rel))
-        alas = [tradicion_info(t)[0] for t in trads]
-        ala = next((a for a in alas if a != PUENTE), alas[0] if alas else "")
 
         clave = (tuple(nombres), clave_titulo(titulo))
         archivo = rel.as_posix()
@@ -562,31 +558,27 @@ def main():
             actual_raiz = "/" not in o["archivo"]
             if actual_raiz and "/" in archivo:
                 o["duplicados"].append(o["archivo"])
-                o.update(archivo=archivo, tradiciones=trads, ala=ala, puente_con=pc, etiquetas=etq, propia=propia)
+                o.update(archivo=archivo, tradiciones=trads, puente_con=pc, etiquetas=etq, propia=propia)
             else:
                 o["duplicados"].append(archivo)
             continue
         obras[clave] = dict(
             personas=personas, titulo=titulo, archivo=archivo, formato=f.suffix.lower().lstrip("."),
-            tradiciones=trads, ala=ala, puente_con=pc, etiquetas=etq, propia=propia, duplicados=[],
+            tradiciones=trads, puente_con=pc, etiquetas=etq, propia=propia, duplicados=[],
         )
 
     # 2. Autores: unir clasificación de sus obras
     autores = {}
     for o in obras.values():
         for pers in o["personas"]:
-            a = autores.setdefault(pers["nombre"], dict(datos=pers, obras=[], alas=Counter(), trads=[]))
+            a = autores.setdefault(pers["nombre"], dict(datos=pers, obras=[], trads=[]))
             a["obras"].append(o)
             if not o["propia"]:
-                if o["ala"]:
-                    a["alas"][o["ala"]] += 1
                 a["trads"] = unir(a["trads"], o["tradiciones"])
     for nombre, a in autores.items():
         extra = AUTOR_EXTRA.get(nombre, {})
         a["puente_con"] = list(extra.get("pc", []))
         a["etiquetas"] = list(extra.get("e", []))
-        no_puente = [(n, al) for al, n in a["alas"].items() if al != PUENTE]
-        a["ala"] = max(no_puente)[1] if no_puente else (PUENTE if a["alas"] else "")
         # las obras heredan cruces y etiquetas del autor
         for o in a["obras"]:
             if not o["propia"]:
@@ -598,10 +590,8 @@ def main():
     for o in obras.values():
         usadas.update(o["tradiciones"])
         usadas.update(o["puente_con"])
-    mapa = {EXO: "Ala Exotérica", ESO: "Ala Esotérica", PUENTE: "Puentes"}
     for t in sorted(usadas):
-        ala, area = tradicion_info(t)
-        campos = dict(tipo="tradicion", ala=ala, area=area, padre=link(mapa[ala]))
+        campos = dict(tipo="tradicion", area=tradicion_info(t))
         escribir(DIR_TRADICIONES / f"{nombre_archivo(t)}.md", campos,
                  cuerpo_plantilla("Plantilla - Tradición.md", t), simular, stats, "Tradiciones")
 
@@ -609,7 +599,7 @@ def main():
     for nombre, a in sorted(autores.items()):
         d = a["datos"]
         campos = dict(
-            tipo="autor", nombre=nombre, alias=[], ala=a["ala"],
+            tipo="autor", nombre=nombre, alias=[],
             tradiciones=[link(t) for t in a["trads"]],
             puente_con=[link(t) for t in a["puente_con"]],
             etiquetas=a["etiquetas"],
@@ -639,7 +629,7 @@ def main():
         autor_campo = link(nombres[0]) if len(nombres) == 1 else [link(n) for n in nombres]
         campos = dict(
             tipo="obra", titulo=o["titulo"], autor=autor_campo if nombres else "",
-            ala=o["ala"], tradiciones=[link(t) for t in o["tradiciones"]],
+            tradiciones=[link(t) for t in o["tradiciones"]],
             puente_con=[link(t) for t in o["puente_con"]], etiquetas=o["etiquetas"],
             clasificacion_propia=o["propia"], archivo=o["archivo"], formato=o["formato"],
             traductor="", dominio_publico="sin-verificar", lectura="sin-leer", prioridad="media",

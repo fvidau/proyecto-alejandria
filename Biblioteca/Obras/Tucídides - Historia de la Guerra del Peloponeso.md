@@ -2,7 +2,6 @@
 tipo: obra
 titulo: "Historia de la Guerra del Peloponeso"
 autor: "[[Tucídides]]"
-ala: "exoterica"
 tradiciones: ["[[Historia Antigua]]"]
 dominio_publico: "sin-verificar"
 lectura: "sin-leer"
@@ -14,9 +13,8 @@ lectura: "sin-leer"
 
 | | |
 |---|---|
-| Ala | Exotérica |
 | Tradiciones | [Historia Antigua](../Tradiciones/Historia%20Antigua.md) |
-| Cruces con la otra ala | — |
+| Cruces | — |
 | Etiquetas | — |
 | Estado | Sin destilar |
 

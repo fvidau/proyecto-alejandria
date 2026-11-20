@@ -2,7 +2,6 @@
 tipo: obra
 titulo: "Vida de Apolonio de Tiana"
 autor: "[[Filóstrato]]"
-ala: "esoterica"
 tradiciones: ["[[Pitagorismo]]"]
 dominio_publico: "sin-verificar"
 lectura: "sin-leer"
@@ -14,9 +13,8 @@ lectura: "sin-leer"
 
 | | |
 |---|---|
-| Ala | Esotérica |
 | Tradiciones | [Pitagorismo](../Tradiciones/Pitagorismo.md) |
-| Cruces con la otra ala | — |
+| Cruces | — |
 | Etiquetas | — |
 | Estado | Sin destilar |
 

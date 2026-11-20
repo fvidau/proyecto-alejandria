@@ -1,7 +1,5 @@
 ---
 tipo: tradicion
-ala: 
-padre: 
 ---
 
 # {{title}}

@@ -2,7 +2,6 @@
 tipo: obra
 titulo: "Anatomy of a Phenomenon (not OCR)"
 autor: "[[Jacques Vallée]]"
-ala: "exoterica"
 tradiciones: ["[[Ciencias (otras)]]"]
 etiquetas: ["fenomenos-anomalos"]
 dominio_publico: "sin-verificar"
@@ -15,9 +14,8 @@ lectura: "sin-leer"
 
 | | |
 |---|---|
-| Ala | Exotérica |
 | Tradiciones | [Ciencias (otras)](../Tradiciones/Ciencias%20%28otras%29.md) |
-| Cruces con la otra ala | — |
+| Cruces | — |
 | Etiquetas | fenomenos-anomalos |
 | Estado | Sin destilar |
 

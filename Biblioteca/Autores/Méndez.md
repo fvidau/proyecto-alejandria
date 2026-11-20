@@ -1,7 +1,6 @@
 ---
 tipo: autor
 nombre: "Méndez"
-ala: "esoterica"
 tradiciones: ["[[Nuevo Pensamiento y Nueva Era]]"]
 datos_verificados: false
 ---
@@ -14,9 +13,8 @@ datos_verificados: false
 
 | | |
 |---|---|
-| Ala | Esotérica |
 | Tradiciones | [Nuevo Pensamiento y Nueva Era](../Tradiciones/Nuevo%20Pensamiento%20y%20Nueva%20Era.md) |
-| Cruces con la otra ala | — |
+| Cruces | — |
 | Etiquetas | — |
 
 ## Obras en la biblioteca

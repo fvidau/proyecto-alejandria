@@ -1,7 +1,6 @@
 ---
 tipo: autor
 nombre: "Filón de Alejandría"
-ala: "exoterica"
 tradiciones: ["[[Filosofía Antigua]]"]
 puente_con: ["[[Hermetismo y Alquimia]]", "[[Cábala]]"]
 nacimiento: -20
@@ -18,9 +17,8 @@ datos_verificados: false
 
 | | |
 |---|---|
-| Ala | Exotérica |
 | Tradiciones | [Filosofía Antigua](../Tradiciones/Filosof%C3%ADa%20Antigua.md) |
-| Cruces con la otra ala | [Hermetismo y Alquimia](../Tradiciones/Hermetismo%20y%20Alquimia.md), [Cábala](../Tradiciones/C%C3%A1bala.md) |
+| Cruces | [Hermetismo y Alquimia](../Tradiciones/Hermetismo%20y%20Alquimia.md), [Cábala](../Tradiciones/C%C3%A1bala.md) |
 | Etiquetas | — |
 
 ## Obras en la biblioteca

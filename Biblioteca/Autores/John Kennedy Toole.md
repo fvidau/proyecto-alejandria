@@ -1,7 +1,6 @@
 ---
 tipo: autor
 nombre: "John Kennedy Toole"
-ala: "exoterica"
 tradiciones: ["[[Literatura del Siglo XX]]"]
 nacimiento: 1937
 muerte: 1969
@@ -17,9 +16,8 @@ datos_verificados: false
 
 | | |
 |---|---|
-| Ala | Exotérica |
 | Tradiciones | [Literatura del Siglo XX](../Tradiciones/Literatura%20del%20Siglo%20XX.md) |
-| Cruces con la otra ala | — |
+| Cruces | — |
 | Etiquetas | — |
 
 ## Obras en la biblioteca

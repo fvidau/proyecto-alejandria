@@ -1,7 +1,6 @@
 ---
 tipo: autor
 nombre: "Louis Kuhne"
-ala: "exoterica"
 tradiciones: ["[[Ciencias (otras)]]"]
 nacimiento: 1835
 muerte: 1901
@@ -17,9 +16,8 @@ datos_verificados: false
 
 | | |
 |---|---|
-| Ala | Exotérica |
 | Tradiciones | [Ciencias (otras)](../Tradiciones/Ciencias%20%28otras%29.md) |
-| Cruces con la otra ala | — |
+| Cruces | — |
 | Etiquetas | — |
 
 ## Obras en la biblioteca

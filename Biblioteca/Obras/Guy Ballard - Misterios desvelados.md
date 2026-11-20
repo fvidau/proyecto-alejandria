@@ -2,7 +2,6 @@
 tipo: obra
 titulo: "Misterios desvelados"
 autor: "[[Guy Ballard]]"
-ala: "esoterica"
 tradiciones: ["[[Nuevo Pensamiento y Nueva Era]]"]
 dominio_publico: "sin-verificar"
 lectura: "sin-leer"
@@ -14,9 +13,8 @@ lectura: "sin-leer"
 
 | | |
 |---|---|
-| Ala | Esotérica |
 | Tradiciones | [Nuevo Pensamiento y Nueva Era](../Tradiciones/Nuevo%20Pensamiento%20y%20Nueva%20Era.md) |
-| Cruces con la otra ala | — |
+| Cruces | — |
 | Etiquetas | — |
 | Estado | Sin destilar |
 

@@ -1,11 +1,10 @@
 ---
 tipo: tradicion
-ala: "esoterica"
 ---
 
 # Rosacrucismo
 
-Ala Esotérica · Esoterismo
+Área: Esoterismo
 
 ## Autores
 

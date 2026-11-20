@@ -2,7 +2,6 @@
 tipo: obra
 titulo: "John Silence investigador de lo Oculto"
 autor: "[[Algernon Blackwood]]"
-ala: "exoterica"
 tradiciones: ["[[Literatura del Siglo XX]]"]
 etiquetas: ["literatura-ocultista"]
 dominio_publico: "sin-verificar"
@@ -15,9 +14,8 @@ lectura: "sin-leer"
 
 | | |
 |---|---|
-| Ala | Exotérica |
 | Tradiciones | [Literatura del Siglo XX](../Tradiciones/Literatura%20del%20Siglo%20XX.md) |
-| Cruces con la otra ala | — |
+| Cruces | — |
 | Etiquetas | literatura-ocultista |
 | Estado | Sin destilar |
 

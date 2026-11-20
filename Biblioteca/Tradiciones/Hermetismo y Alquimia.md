@@ -1,11 +1,10 @@
 ---
 tipo: tradicion
-ala: "esoterica"
 ---
 
 # Hermetismo y Alquimia
 
-Ala Esotérica · Esoterismo
+Área: Esoterismo
 
 ## Autores
 
@@ -25,10 +24,10 @@ Ala Esotérica · Esoterismo
 | [Gustav Meyrink](../Autores/Gustav%20Meyrink.md) | 1868 – 1932 | Austria |
 | [Carl Gustav Jung](../Autores/Carl%20Gustav%20Jung.md) | 1875 – 1961 | Suiza |
 | [René Guénon](../Autores/Ren%C3%A9%20Gu%C3%A9non.md) | 1886 – 1951 | Francia |
+| [Basilio Valentín](../Autores/Basilio%20Valent%C3%ADn.md) | — | Alemania |
+| [Conde de Saint Germain](../Autores/Conde%20de%20Saint%20Germain.md) | ? – 1784 | Europa |
 | [Fulcanelli](../Autores/Fulcanelli.md) | — | Francia |
 | [Hermes Trismegisto](../Autores/Hermes%20Trismegisto.md) | — | Egipto helenístico |
-| [Conde de Saint Germain](../Autores/Conde%20de%20Saint%20Germain.md) | ? – 1784 | Europa |
-| [Basilio Valentín](../Autores/Basilio%20Valent%C3%ADn.md) | — | Alemania |
 
 ## Obras
 

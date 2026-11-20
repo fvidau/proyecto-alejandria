@@ -1,7 +1,6 @@
 ---
 tipo: obra
 titulo: "mentalidad de la edad de bronce"
-ala: "exoterica"
 tradiciones: ["[[Historia Antigua]]"]
 etiquetas: ["revisar"]
 dominio_publico: "sin-verificar"
@@ -14,9 +13,8 @@ lectura: "sin-leer"
 
 | | |
 |---|---|
-| Ala | Exotérica |
 | Tradiciones | [Historia Antigua](../Tradiciones/Historia%20Antigua.md) |
-| Cruces con la otra ala | — |
+| Cruces | — |
 | Etiquetas | revisar |
 | Estado | Sin destilar |
 

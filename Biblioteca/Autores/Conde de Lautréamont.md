@@ -1,7 +1,6 @@
 ---
 tipo: autor
 nombre: "Conde de Lautréamont"
-ala: "exoterica"
 tradiciones: ["[[Poesía]]"]
 nacimiento: 1846
 muerte: 1870
@@ -17,9 +16,8 @@ datos_verificados: false
 
 | | |
 |---|---|
-| Ala | Exotérica |
 | Tradiciones | [Poesía](../Tradiciones/Poes%C3%ADa.md) |
-| Cruces con la otra ala | — |
+| Cruces | — |
 | Etiquetas | — |
 
 ## Obras en la biblioteca

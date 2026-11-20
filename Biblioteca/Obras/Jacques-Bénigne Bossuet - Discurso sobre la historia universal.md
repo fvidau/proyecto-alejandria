@@ -2,7 +2,6 @@
 tipo: obra
 titulo: "Discurso sobre la historia universal"
 autor: "[[Jacques-Bénigne Bossuet]]"
-ala: "exoterica"
 tradiciones: ["[[Historia Medieval y Moderna]]"]
 dominio_publico: "sin-verificar"
 lectura: "sin-leer"
@@ -14,9 +13,8 @@ lectura: "sin-leer"
 
 | | |
 |---|---|
-| Ala | Exotérica |
 | Tradiciones | [Historia Medieval y Moderna](../Tradiciones/Historia%20Medieval%20y%20Moderna.md) |
-| Cruces con la otra ala | — |
+| Cruces | — |
 | Etiquetas | — |
 | Estado | Sin destilar |
 

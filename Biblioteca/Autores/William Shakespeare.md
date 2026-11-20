@@ -1,7 +1,6 @@
 ---
 tipo: autor
 nombre: "William Shakespeare"
-ala: "exoterica"
 tradiciones: ["[[Literatura Medieval y Renacentista]]", "[[Poesía]]"]
 nacimiento: 1564
 muerte: 1616
@@ -17,9 +16,8 @@ datos_verificados: false
 
 | | |
 |---|---|
-| Ala | Exotérica |
 | Tradiciones | [Literatura Medieval y Renacentista](../Tradiciones/Literatura%20Medieval%20y%20Renacentista.md), [Poesía](../Tradiciones/Poes%C3%ADa.md) |
-| Cruces con la otra ala | — |
+| Cruces | — |
 | Etiquetas | — |
 
 ## Obras en la biblioteca

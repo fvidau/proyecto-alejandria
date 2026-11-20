@@ -1,11 +1,10 @@
 ---
 tipo: tradicion
-ala: "exoterica"
 ---
 
 # Filosofía Política
 
-Ala Exotérica · Filosofía
+Área: Filosofía
 
 ## Autores
 
@@ -27,8 +26,8 @@ Ala Exotérica · Filosofía
 | [Mijaíl Bakunin](../Autores/Mija%C3%ADl%20Bakunin.md) | 1814 – 1876 | Rusia |
 | [Henry David Thoreau](../Autores/Henry%20David%20Thoreau.md) | 1817 – 1862 | Estados Unidos |
 | [Karl Marx](../Autores/Karl%20Marx.md) | 1818 – 1883 | Alemania |
-| [Herbert Spencer](../Autores/Herbert%20Spencer.md) | 1820 – 1903 | Inglaterra |
 | [Friedrich Engels](../Autores/Friedrich%20Engels.md) | 1820 – 1895 | Alemania |
+| [Herbert Spencer](../Autores/Herbert%20Spencer.md) | 1820 – 1903 | Inglaterra |
 | [Piotr Kropotkin](../Autores/Piotr%20Kropotkin.md) | 1842 – 1921 | Rusia |
 | [Eduard Bernstein](../Autores/Eduard%20Bernstein.md) | 1850 – 1932 | Alemania |
 | [Oscar Wilde](../Autores/Oscar%20Wilde.md) | 1854 – 1900 | Irlanda |

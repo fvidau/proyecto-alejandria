@@ -2,7 +2,6 @@
 tipo: obra
 titulo: "El tarot de los bohemios"
 autor: "[[Papus]]"
-ala: "esoterica"
 tradiciones: ["[[Tarot]]"]
 dominio_publico: "sin-verificar"
 lectura: "sin-leer"
@@ -14,9 +13,8 @@ lectura: "sin-leer"
 
 | | |
 |---|---|
-| Ala | Esotérica |
 | Tradiciones | [Tarot](../Tradiciones/Tarot.md) |
-| Cruces con la otra ala | — |
+| Cruces | — |
 | Etiquetas | — |
 | Estado | Sin destilar |
 

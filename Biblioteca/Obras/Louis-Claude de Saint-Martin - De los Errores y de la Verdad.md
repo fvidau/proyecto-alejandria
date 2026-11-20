@@ -2,7 +2,6 @@
 tipo: obra
 titulo: "De los Errores y de la Verdad"
 autor: "[[Louis-Claude de Saint-Martin]]"
-ala: "esoterica"
 tradiciones: ["[[Martinismo]]"]
 dominio_publico: "sin-verificar"
 lectura: "sin-leer"
@@ -14,9 +13,8 @@ lectura: "sin-leer"
 
 | | |
 |---|---|
-| Ala | Esotérica |
 | Tradiciones | [Martinismo](../Tradiciones/Martinismo.md) |
-| Cruces con la otra ala | — |
+| Cruces | — |
 | Etiquetas | — |
 | Estado | Sin destilar |
 

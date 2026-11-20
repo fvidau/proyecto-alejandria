@@ -1,7 +1,6 @@
 ---
 tipo: autor
 nombre: "Étienne de La Boétie"
-ala: "exoterica"
 tradiciones: ["[[Filosofía Política]]"]
 nacimiento: 1530
 muerte: 1563
@@ -17,9 +16,8 @@ datos_verificados: false
 
 | | |
 |---|---|
-| Ala | Exotérica |
 | Tradiciones | [Filosofía Política](../Tradiciones/Filosof%C3%ADa%20Pol%C3%ADtica.md) |
-| Cruces con la otra ala | — |
+| Cruces | — |
 | Etiquetas | — |
 
 ## Obras en la biblioteca

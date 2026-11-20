@@ -2,7 +2,6 @@
 tipo: obra
 titulo: "La Doctrina del Despertar"
 autor: "[[Julius Evola]]"
-ala: "esoterica"
 tradiciones: ["[[Tradicionalismo]]", "[[Budismo]]"]
 dominio_publico: "sin-verificar"
 lectura: "sin-leer"
@@ -14,9 +13,8 @@ lectura: "sin-leer"
 
 | | |
 |---|---|
-| Ala | Esotérica |
 | Tradiciones | [Tradicionalismo](../Tradiciones/Tradicionalismo.md), [Budismo](../Tradiciones/Budismo.md) |
-| Cruces con la otra ala | — |
+| Cruces | — |
 | Etiquetas | — |
 | Estado | Sin destilar |
 

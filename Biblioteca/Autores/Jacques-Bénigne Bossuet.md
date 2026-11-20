@@ -1,7 +1,6 @@
 ---
 tipo: autor
 nombre: "Jacques-Bénigne Bossuet"
-ala: "exoterica"
 tradiciones: ["[[Historia Medieval y Moderna]]"]
 nacimiento: 1627
 muerte: 1704
@@ -17,9 +16,8 @@ datos_verificados: false
 
 | | |
 |---|---|
-| Ala | Exotérica |
 | Tradiciones | [Historia Medieval y Moderna](../Tradiciones/Historia%20Medieval%20y%20Moderna.md) |
-| Cruces con la otra ala | — |
+| Cruces | — |
 | Etiquetas | — |
 
 ## Obras en la biblioteca

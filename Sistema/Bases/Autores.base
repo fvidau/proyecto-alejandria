@@ -3,10 +3,7 @@ filters:
     - tipo == "autor"
 views:
   - type: table
-    name: Por ala
-    groupBy:
-      property: ala
-      direction: ASC
+    name: Todos
     order:
       - file.name
       - tradiciones
@@ -27,11 +24,11 @@ views:
       - muerte
       - origen
   - type: table
-    name: Puentes
+    name: Cruces
     filters:
       and:
         - "!puente_con.isEmpty()"
     order:
       - file.name
-      - ala
+      - tradiciones
       - puente_con

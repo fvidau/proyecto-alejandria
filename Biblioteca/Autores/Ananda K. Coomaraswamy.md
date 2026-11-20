@@ -1,7 +1,6 @@
 ---
 tipo: autor
 nombre: "Ananda K. Coomaraswamy"
-ala: "esoterica"
 tradiciones: ["[[Tradicionalismo]]"]
 etiquetas: ["perennialismo"]
 nacimiento: 1877
@@ -18,9 +17,8 @@ datos_verificados: false
 
 | | |
 |---|---|
-| Ala | Esotérica |
 | Tradiciones | [Tradicionalismo](../Tradiciones/Tradicionalismo.md) |
-| Cruces con la otra ala | — |
+| Cruces | — |
 | Etiquetas | perennialismo |
 
 ## Obras en la biblioteca

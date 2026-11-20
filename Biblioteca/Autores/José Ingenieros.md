@@ -1,7 +1,6 @@
 ---
 tipo: autor
 nombre: "José Ingenieros"
-ala: "exoterica"
 tradiciones: ["[[Ciencias Naturales y Física]]", "[[Psicología y Psicoanálisis]]", "[[Filosofía Argentina]]", "[[Historia Argentina]]", "[[Historia de las Ideas]]"]
 nacimiento: 1877
 muerte: 1925
@@ -17,9 +16,8 @@ datos_verificados: false
 
 | | |
 |---|---|
-| Ala | Exotérica |
 | Tradiciones | [Ciencias Naturales y Física](../Tradiciones/Ciencias%20Naturales%20y%20F%C3%ADsica.md), [Psicología y Psicoanálisis](../Tradiciones/Psicolog%C3%ADa%20y%20Psicoan%C3%A1lisis.md), [Filosofía Argentina](../Tradiciones/Filosof%C3%ADa%20Argentina.md), [Historia Argentina](../Tradiciones/Historia%20Argentina.md), [Historia de las Ideas](../Tradiciones/Historia%20de%20las%20Ideas.md) |
-| Cruces con la otra ala | — |
+| Cruces | — |
 | Etiquetas | — |
 
 ## Obras en la biblioteca

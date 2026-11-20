@@ -1,7 +1,6 @@
 ---
 tipo: autor
 nombre: "Alexis de Tocqueville"
-ala: "exoterica"
 tradiciones: ["[[Historia Contemporánea]]"]
 nacimiento: 1805
 muerte: 1859
@@ -17,9 +16,8 @@ datos_verificados: false
 
 | | |
 |---|---|
-| Ala | Exotérica |
 | Tradiciones | [Historia Contemporánea](../Tradiciones/Historia%20Contempor%C3%A1nea.md) |
-| Cruces con la otra ala | — |
+| Cruces | — |
 | Etiquetas | — |
 
 ## Obras en la biblioteca

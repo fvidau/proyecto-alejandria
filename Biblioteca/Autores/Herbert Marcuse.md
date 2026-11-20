@@ -1,7 +1,6 @@
 ---
 tipo: autor
 nombre: "Herbert Marcuse"
-ala: "exoterica"
 tradiciones: ["[[Filosofía Contemporánea]]"]
 nacimiento: 1898
 muerte: 1979
@@ -17,9 +16,8 @@ datos_verificados: false
 
 | | |
 |---|---|
-| Ala | Exotérica |
 | Tradiciones | [Filosofía Contemporánea](../Tradiciones/Filosof%C3%ADa%20Contempor%C3%A1nea.md) |
-| Cruces con la otra ala | — |
+| Cruces | — |
 | Etiquetas | — |
 
 ## Obras en la biblioteca

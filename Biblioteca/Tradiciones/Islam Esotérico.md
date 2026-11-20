@@ -1,11 +1,10 @@
 ---
 tipo: tradicion
-ala: "esoterica"
 ---
 
 # Islam Esotérico
 
-Ala Esotérica · Esoterismo
+Área: Esoterismo
 
 ## Autores
 

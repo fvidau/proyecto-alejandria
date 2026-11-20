@@ -1,7 +1,6 @@
 ---
 tipo: autor
 nombre: "Louis Aragon"
-ala: "esoterica"
 tradiciones: ["[[Masonería]]"]
 nacimiento: 1897
 muerte: 1982
@@ -17,9 +16,8 @@ datos_verificados: false
 
 | | |
 |---|---|
-| Ala | Esotérica |
 | Tradiciones | [Masonería](../Tradiciones/Masoner%C3%ADa.md) |
-| Cruces con la otra ala | — |
+| Cruces | — |
 | Etiquetas | — |
 
 ## Obras en la biblioteca

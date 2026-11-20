@@ -11,15 +11,12 @@ proyecto de divulgación y educación.
 | Obras | 848 |
 | Autores | 381 |
 | Tradiciones | 55 |
-| Ala exotérica | 628 obras |
-| Ala esotérica | 203 obras |
-| Ala puente (textos sagrados y mitología) | 17 obras |
 
 👉 **[Ver el catálogo completo](Biblioteca/Cat%C3%A1logo.md)**
 
-La biblioteca tiene dos alas: la **exotérica** (filosofía, literatura, historia, ciencias) y la
-**esotérica** (ocultismo, mística, tradiciones espirituales). Los cruces entre ambas se marcan
-explícitamente: son la veta más distintiva del proyecto.
+La biblioteca reúne filosofía, literatura, historia y ciencias junto a mística, ocultismo y
+tradiciones espirituales. Los cruces entre tradiciones se marcan explícitamente: son la veta
+más distintiva del proyecto.
 
 ## Cómo funciona
 
@@ -29,7 +26,7 @@ Biblioteca (PDF)  →  Vault de Obsidian  →  Contenido (Instagram, web, newsle
 ```
 
 - **La clasificación vive en metadatos, no en carpetas.** Cada obra y cada autor lleva
-  `ala`, `tradiciones`, `puente_con` y `etiquetas` en su frontmatter. Las vistas se arman
+  `tradiciones`, `puente_con` y `etiquetas` en su frontmatter. Las vistas se arman
   con el plugin Bases de Obsidian, así una obra puede pertenecer a varias tradiciones a la vez.
 - **Herencia.** Las obras heredan la clasificación de su autor salvo que tengan clasificación propia.
 - **Destilar una vez.** Cada obra se lee una sola vez para escribir su ficha de lectura;

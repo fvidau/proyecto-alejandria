@@ -2,7 +2,6 @@
 tipo: obra
 titulo: "Versos dorados de Pitagoras"
 autor: "[[Antoine Fabre d'Olivet]]"
-ala: "esoterica"
 tradiciones: ["[[Pitagorismo]]"]
 dominio_publico: "sin-verificar"
 lectura: "sin-leer"
@@ -14,9 +13,8 @@ lectura: "sin-leer"
 
 | | |
 |---|---|
-| Ala | Esotérica |
 | Tradiciones | [Pitagorismo](../Tradiciones/Pitagorismo.md) |
-| Cruces con la otra ala | — |
+| Cruces | — |
 | Etiquetas | — |
 | Estado | Sin destilar |
 

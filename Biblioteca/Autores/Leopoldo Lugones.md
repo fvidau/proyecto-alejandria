@@ -1,7 +1,6 @@
 ---
 tipo: autor
 nombre: "Leopoldo Lugones"
-ala: "exoterica"
 tradiciones: ["[[Historia Argentina]]", "[[Literatura Argentina]]"]
 nacimiento: 1874
 muerte: 1938
@@ -17,9 +16,8 @@ datos_verificados: false
 
 | | |
 |---|---|
-| Ala | Exotérica |
 | Tradiciones | [Historia Argentina](../Tradiciones/Historia%20Argentina.md), [Literatura Argentina](../Tradiciones/Literatura%20Argentina.md) |
-| Cruces con la otra ala | — |
+| Cruces | — |
 | Etiquetas | — |
 
 ## Obras en la biblioteca

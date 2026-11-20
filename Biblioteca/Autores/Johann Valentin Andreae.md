@@ -1,7 +1,6 @@
 ---
 tipo: autor
 nombre: "Johann Valentin Andreae"
-ala: "esoterica"
 tradiciones: ["[[Rosacrucismo]]"]
 nacimiento: 1586
 muerte: 1654
@@ -17,9 +16,8 @@ datos_verificados: false
 
 | | |
 |---|---|
-| Ala | Esotérica |
 | Tradiciones | [Rosacrucismo](../Tradiciones/Rosacrucismo.md) |
-| Cruces con la otra ala | — |
+| Cruces | — |
 | Etiquetas | — |
 
 ## Obras en la biblioteca

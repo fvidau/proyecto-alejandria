@@ -1,7 +1,6 @@
 ---
 tipo: autor
 nombre: "Marco Aurelio"
-ala: "exoterica"
 tradiciones: ["[[Filosofía Antigua]]"]
 nacimiento: 121
 muerte: 180
@@ -17,9 +16,8 @@ datos_verificados: false
 
 | | |
 |---|---|
-| Ala | Exotérica |
 | Tradiciones | [Filosofía Antigua](../Tradiciones/Filosof%C3%ADa%20Antigua.md) |
-| Cruces con la otra ala | — |
+| Cruces | — |
 | Etiquetas | — |
 
 ## Obras en la biblioteca

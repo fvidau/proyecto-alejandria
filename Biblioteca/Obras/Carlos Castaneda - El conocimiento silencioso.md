@@ -2,7 +2,6 @@
 tipo: obra
 titulo: "El conocimiento silencioso"
 autor: "[[Carlos Castaneda]]"
-ala: "esoterica"
 tradiciones: ["[[Chamanismo y Nagualismo]]"]
 dominio_publico: "sin-verificar"
 lectura: "sin-leer"
@@ -14,9 +13,8 @@ lectura: "sin-leer"
 
 | | |
 |---|---|
-| Ala | Esotérica |
 | Tradiciones | [Chamanismo y Nagualismo](../Tradiciones/Chamanismo%20y%20Nagualismo.md) |
-| Cruces con la otra ala | — |
+| Cruces | — |
 | Etiquetas | — |
 | Estado | Sin destilar |
 

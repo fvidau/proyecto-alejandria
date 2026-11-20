@@ -1,11 +1,10 @@
 ---
 tipo: tradicion
-ala: "exoterica"
 ---
 
 # Filosofía del Siglo XIX
 
-Ala Exotérica · Filosofía
+Área: Filosofía
 
 ## Autores
 

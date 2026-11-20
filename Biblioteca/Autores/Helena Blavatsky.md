@@ -1,7 +1,6 @@
 ---
 tipo: autor
 nombre: "Helena Blavatsky"
-ala: "esoterica"
 tradiciones: ["[[Teosofía]]"]
 nacimiento: 1831
 muerte: 1891
@@ -17,9 +16,8 @@ datos_verificados: false
 
 | | |
 |---|---|
-| Ala | Esotérica |
 | Tradiciones | [Teosofía](../Tradiciones/Teosof%C3%ADa.md) |
-| Cruces con la otra ala | — |
+| Cruces | — |
 | Etiquetas | — |
 
 ## Obras en la biblioteca

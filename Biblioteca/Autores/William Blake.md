@@ -1,7 +1,6 @@
 ---
 tipo: autor
 nombre: "William Blake"
-ala: "exoterica"
 tradiciones: ["[[Poesía]]"]
 puente_con: ["[[Hermetismo y Alquimia]]"]
 nacimiento: 1757
@@ -18,9 +17,8 @@ datos_verificados: false
 
 | | |
 |---|---|
-| Ala | Exotérica |
 | Tradiciones | [Poesía](../Tradiciones/Poes%C3%ADa.md) |
-| Cruces con la otra ala | [Hermetismo y Alquimia](../Tradiciones/Hermetismo%20y%20Alquimia.md) |
+| Cruces | [Hermetismo y Alquimia](../Tradiciones/Hermetismo%20y%20Alquimia.md) |
 | Etiquetas | — |
 
 ## Obras en la biblioteca

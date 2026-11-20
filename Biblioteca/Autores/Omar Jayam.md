@@ -1,7 +1,6 @@
 ---
 tipo: autor
 nombre: "Omar Jayam"
-ala: "exoterica"
 tradiciones: ["[[Literatura Oriental]]"]
 nacimiento: 1048
 muerte: 1131
@@ -17,9 +16,8 @@ datos_verificados: false
 
 | | |
 |---|---|
-| Ala | Exotérica |
 | Tradiciones | [Literatura Oriental](../Tradiciones/Literatura%20Oriental.md) |
-| Cruces con la otra ala | — |
+| Cruces | — |
 | Etiquetas | — |
 
 ## Obras en la biblioteca

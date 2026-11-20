@@ -1,7 +1,6 @@
 ---
 tipo: autor
 nombre: "Régis Debray"
-ala: "exoterica"
 tradiciones: ["[[Antropología y Sociología]]"]
 nacimiento: 1940
 origen: "Francia"
@@ -16,9 +15,8 @@ datos_verificados: false
 
 | | |
 |---|---|
-| Ala | Exotérica |
 | Tradiciones | [Antropología y Sociología](../Tradiciones/Antropolog%C3%ADa%20y%20Sociolog%C3%ADa.md) |
-| Cruces con la otra ala | — |
+| Cruces | — |
 | Etiquetas | — |
 
 ## Obras en la biblioteca

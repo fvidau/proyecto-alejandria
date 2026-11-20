@@ -1,11 +1,10 @@
 ---
 tipo: tradicion
-ala: "esoterica"
 ---
 
 # Pitagorismo
 
-Ala Esotérica · Esoterismo
+Área: Esoterismo
 
 ## Autores
 

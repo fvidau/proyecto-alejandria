@@ -1,7 +1,6 @@
 ---
 tipo: autor
 nombre: "Sun Tzu"
-ala: "exoterica"
 tradiciones: ["[[Pensamiento Oriental]]"]
 nacimiento: -544
 muerte: -496
@@ -17,9 +16,8 @@ datos_verificados: false
 
 | | |
 |---|---|
-| Ala | Exotérica |
 | Tradiciones | [Pensamiento Oriental](../Tradiciones/Pensamiento%20Oriental.md) |
-| Cruces con la otra ala | — |
+| Cruces | — |
 | Etiquetas | — |
 
 ## Obras en la biblioteca

@@ -1,7 +1,6 @@
 ---
 tipo: autor
 nombre: "Fustel de Coulanges"
-ala: "exoterica"
 tradiciones: ["[[Historia Antigua]]"]
 nacimiento: 1830
 muerte: 1889
@@ -17,9 +16,8 @@ datos_verificados: false
 
 | | |
 |---|---|
-| Ala | Exotérica |
 | Tradiciones | [Historia Antigua](../Tradiciones/Historia%20Antigua.md) |
-| Cruces con la otra ala | — |
+| Cruces | — |
 | Etiquetas | — |
 
 ## Obras en la biblioteca

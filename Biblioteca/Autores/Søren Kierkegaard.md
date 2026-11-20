@@ -1,7 +1,6 @@
 ---
 tipo: autor
 nombre: "Søren Kierkegaard"
-ala: "exoterica"
 tradiciones: ["[[Existencialismo y Fenomenología]]"]
 nacimiento: 1813
 muerte: 1855
@@ -17,9 +16,8 @@ datos_verificados: false
 
 | | |
 |---|---|
-| Ala | Exotérica |
 | Tradiciones | [Existencialismo y Fenomenología](../Tradiciones/Existencialismo%20y%20Fenomenolog%C3%ADa.md) |
-| Cruces con la otra ala | — |
+| Cruces | — |
 | Etiquetas | — |
 
 ## Obras en la biblioteca

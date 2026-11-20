@@ -1,7 +1,6 @@
 ---
 tipo: autor
 nombre: "Nikolái Gógol"
-ala: "exoterica"
 tradiciones: ["[[Literatura del Siglo XIX]]"]
 nacimiento: 1809
 muerte: 1852
@@ -17,9 +16,8 @@ datos_verificados: false
 
 | | |
 |---|---|
-| Ala | Exotérica |
 | Tradiciones | [Literatura del Siglo XIX](../Tradiciones/Literatura%20del%20Siglo%20XIX.md) |
-| Cruces con la otra ala | — |
+| Cruces | — |
 | Etiquetas | — |
 
 ## Obras en la biblioteca

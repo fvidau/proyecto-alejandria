@@ -1,7 +1,6 @@
 ---
 tipo: autor
 nombre: "Gottfried Wilhelm Leibniz"
-ala: "exoterica"
 tradiciones: ["[[Filosofía Moderna]]"]
 nacimiento: 1646
 muerte: 1716
@@ -17,9 +16,8 @@ datos_verificados: false
 
 | | |
 |---|---|
-| Ala | Exotérica |
 | Tradiciones | [Filosofía Moderna](../Tradiciones/Filosof%C3%ADa%20Moderna.md) |
-| Cruces con la otra ala | — |
+| Cruces | — |
 | Etiquetas | — |
 
 ## Obras en la biblioteca

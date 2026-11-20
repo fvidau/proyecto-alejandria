@@ -1,7 +1,6 @@
 ---
 tipo: autor
 nombre: "Augusto Roa Bastos"
-ala: "exoterica"
 tradiciones: ["[[Literatura Latinoamericana]]"]
 nacimiento: 1917
 muerte: 2005
@@ -17,9 +16,8 @@ datos_verificados: false
 
 | | |
 |---|---|
-| Ala | Exotérica |
 | Tradiciones | [Literatura Latinoamericana](../Tradiciones/Literatura%20Latinoamericana.md) |
-| Cruces con la otra ala | — |
+| Cruces | — |
 | Etiquetas | — |
 
 ## Obras en la biblioteca

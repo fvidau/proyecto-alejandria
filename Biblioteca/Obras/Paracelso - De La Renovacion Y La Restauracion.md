@@ -2,7 +2,6 @@
 tipo: obra
 titulo: "De La Renovacion Y La Restauracion"
 autor: "[[Paracelso]]"
-ala: "esoterica"
 tradiciones: ["[[Hermetismo y Alquimia]]"]
 dominio_publico: "sin-verificar"
 lectura: "sin-leer"
@@ -14,9 +13,8 @@ lectura: "sin-leer"
 
 | | |
 |---|---|
-| Ala | Esotérica |
 | Tradiciones | [Hermetismo y Alquimia](../Tradiciones/Hermetismo%20y%20Alquimia.md) |
-| Cruces con la otra ala | — |
+| Cruces | — |
 | Etiquetas | — |
 | Estado | Sin destilar |
 

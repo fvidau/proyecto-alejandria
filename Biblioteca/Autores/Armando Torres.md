@@ -1,7 +1,6 @@
 ---
 tipo: autor
 nombre: "Armando Torres"
-ala: "esoterica"
 tradiciones: ["[[Chamanismo y Nagualismo]]"]
 origen: "México"
 datos_verificados: false
@@ -15,9 +14,8 @@ datos_verificados: false
 
 | | |
 |---|---|
-| Ala | Esotérica |
 | Tradiciones | [Chamanismo y Nagualismo](../Tradiciones/Chamanismo%20y%20Nagualismo.md) |
-| Cruces con la otra ala | — |
+| Cruces | — |
 | Etiquetas | — |
 
 ## Obras en la biblioteca

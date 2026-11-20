@@ -1,7 +1,6 @@
 ---
 tipo: autor
 nombre: "Homero"
-ala: "exoterica"
 tradiciones: ["[[Literatura Grecolatina]]"]
 origen: "Grecia"
 datos_verificados: false
@@ -15,9 +14,8 @@ datos_verificados: false
 
 | | |
 |---|---|
-| Ala | Exotérica |
 | Tradiciones | [Literatura Grecolatina](../Tradiciones/Literatura%20Grecolatina.md) |
-| Cruces con la otra ala | — |
+| Cruces | — |
 | Etiquetas | — |
 
 ## Obras en la biblioteca

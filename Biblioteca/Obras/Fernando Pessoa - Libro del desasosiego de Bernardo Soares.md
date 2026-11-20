@@ -2,7 +2,6 @@
 tipo: obra
 titulo: "Libro del desasosiego de Bernardo Soares"
 autor: "[[Fernando Pessoa]]"
-ala: "exoterica"
 tradiciones: ["[[Literatura del Siglo XX]]"]
 puente_con: ["[[Rosacrucismo]]"]
 etiquetas: ["literatura-ocultista"]
@@ -16,9 +15,8 @@ lectura: "sin-leer"
 
 | | |
 |---|---|
-| Ala | Exotérica |
 | Tradiciones | [Literatura del Siglo XX](../Tradiciones/Literatura%20del%20Siglo%20XX.md) |
-| Cruces con la otra ala | [Rosacrucismo](../Tradiciones/Rosacrucismo.md) |
+| Cruces | [Rosacrucismo](../Tradiciones/Rosacrucismo.md) |
 | Etiquetas | literatura-ocultista |
 | Estado | Sin destilar |
 

@@ -1,11 +1,10 @@
 ---
 tipo: tradicion
-ala: "esoterica"
 ---
 
 # Cábala
 
-Ala Esotérica · Esoterismo
+Área: Esoterismo
 
 ## Autores
 

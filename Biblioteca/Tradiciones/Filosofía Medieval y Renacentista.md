@@ -1,11 +1,10 @@
 ---
 tipo: tradicion
-ala: "exoterica"
 ---
 
 # Filosofía Medieval y Renacentista
 
-Ala Exotérica · Filosofía
+Área: Filosofía
 
 ## Autores
 

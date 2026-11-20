@@ -1,7 +1,6 @@
 ---
 tipo: autor
 nombre: "Nicolás Flamel"
-ala: "esoterica"
 tradiciones: ["[[Hermetismo y Alquimia]]"]
 nacimiento: 1330
 muerte: 1418
@@ -17,9 +16,8 @@ datos_verificados: false
 
 | | |
 |---|---|
-| Ala | Esotérica |
 | Tradiciones | [Hermetismo y Alquimia](../Tradiciones/Hermetismo%20y%20Alquimia.md) |
-| Cruces con la otra ala | — |
+| Cruces | — |
 | Etiquetas | — |
 
 ## Obras en la biblioteca

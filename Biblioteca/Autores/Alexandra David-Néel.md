@@ -1,7 +1,6 @@
 ---
 tipo: autor
 nombre: "Alexandra David-Néel"
-ala: "esoterica"
 tradiciones: ["[[Budismo]]"]
 nacimiento: 1868
 muerte: 1969
@@ -17,9 +16,8 @@ datos_verificados: false
 
 | | |
 |---|---|
-| Ala | Esotérica |
 | Tradiciones | [Budismo](../Tradiciones/Budismo.md) |
-| Cruces con la otra ala | — |
+| Cruces | — |
 | Etiquetas | — |
 
 ## Obras en la biblioteca

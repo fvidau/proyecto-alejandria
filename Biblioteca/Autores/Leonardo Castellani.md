@@ -1,7 +1,6 @@
 ---
 tipo: autor
 nombre: "Leonardo Castellani"
-ala: "exoterica"
 tradiciones: ["[[Filosofía Argentina]]", "[[Religión y Teología]]"]
 nacimiento: 1899
 muerte: 1981
@@ -17,9 +16,8 @@ datos_verificados: false
 
 | | |
 |---|---|
-| Ala | Exotérica |
 | Tradiciones | [Filosofía Argentina](../Tradiciones/Filosof%C3%ADa%20Argentina.md), [Religión y Teología](../Tradiciones/Religi%C3%B3n%20y%20Teolog%C3%ADa.md) |
-| Cruces con la otra ala | — |
+| Cruces | — |
 | Etiquetas | — |
 
 ## Obras en la biblioteca

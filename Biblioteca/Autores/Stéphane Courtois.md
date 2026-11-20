@@ -1,7 +1,6 @@
 ---
 tipo: autor
 nombre: "Stéphane Courtois"
-ala: "exoterica"
 tradiciones: ["[[Historia Contemporánea]]"]
 nacimiento: 1947
 origen: "Francia"
@@ -16,9 +15,8 @@ datos_verificados: false
 
 | | |
 |---|---|
-| Ala | Exotérica |
 | Tradiciones | [Historia Contemporánea](../Tradiciones/Historia%20Contempor%C3%A1nea.md) |
-| Cruces con la otra ala | — |
+| Cruces | — |
 | Etiquetas | — |
 
 ## Obras en la biblioteca

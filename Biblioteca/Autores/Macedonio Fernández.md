@@ -1,7 +1,6 @@
 ---
 tipo: autor
 nombre: "Macedonio Fernández"
-ala: "exoterica"
 tradiciones: ["[[Filosofía Argentina]]", "[[Literatura Argentina]]"]
 nacimiento: 1874
 muerte: 1952
@@ -17,9 +16,8 @@ datos_verificados: false
 
 | | |
 |---|---|
-| Ala | Exotérica |
 | Tradiciones | [Filosofía Argentina](../Tradiciones/Filosof%C3%ADa%20Argentina.md), [Literatura Argentina](../Tradiciones/Literatura%20Argentina.md) |
-| Cruces con la otra ala | — |
+| Cruces | — |
 | Etiquetas | — |
 
 ## Obras en la biblioteca

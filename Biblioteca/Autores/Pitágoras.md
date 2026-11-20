@@ -1,7 +1,6 @@
 ---
 tipo: autor
 nombre: "Pitágoras"
-ala: "exoterica"
 tradiciones: ["[[Filosofía Antigua]]"]
 puente_con: ["[[Pitagorismo]]"]
 nacimiento: -570
@@ -18,9 +17,8 @@ datos_verificados: false
 
 | | |
 |---|---|
-| Ala | Exotérica |
 | Tradiciones | [Filosofía Antigua](../Tradiciones/Filosof%C3%ADa%20Antigua.md) |
-| Cruces con la otra ala | [Pitagorismo](../Tradiciones/Pitagorismo.md) |
+| Cruces | [Pitagorismo](../Tradiciones/Pitagorismo.md) |
 | Etiquetas | — |
 
 ## Obras en la biblioteca

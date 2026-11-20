@@ -1,11 +1,10 @@
 ---
 tipo: tradicion
-ala: "exoterica"
 ---
 
 # Poesía
 
-Ala Exotérica · Literatura
+Área: Literatura
 
 ## Autores
 

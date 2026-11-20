@@ -1,11 +1,10 @@
 ---
 tipo: tradicion
-ala: "puente"
 ---
 
 # Mitología y Simbolismo
 
-Ala Puente · Puente
+Área: Textos Sagrados y Mitología
 
 ## Autores
 
@@ -32,7 +31,7 @@ Ala Puente · Puente
 - [Respuesta a Job](../Obras/Carl%20Gustav%20Jung%20-%20Respuesta%20a%20Job.md)
 - [Sobre el amor](../Obras/Carl%20Gustav%20Jung%20-%20Sobre%20el%20amor.md)
 - [El Heroe de las mil caras](../Obras/Joseph%20Campbell%20-%20El%20Heroe%20de%20las%20mil%20caras.md)
-- [Lo Profano Y Lo Sagrado](../Obras/Mircea%20Eliade%20-%20Lo%20Profano%20Y%20Lo%20Sagrado.md)
+- [Lo sagrado y lo profano](../Obras/Mircea%20Eliade%20-%20Lo%20Profano%20Y%20Lo%20Sagrado.md)
 - [Mito Y Realidad](../Obras/Mircea%20Eliade%20-%20Mito%20Y%20Realidad.md)
 - [De Isis y Osiris](../Obras/Plutarco%20-%20De%20Isis%20y%20Osiris.md)
 - [Moralia - Isis y Osiris - Dialogos Piticos](../Obras/Plutarco%20-%20Moralia%20-%20Isis%20y%20Osiris%20-%20Dialogos%20Piticos.md)

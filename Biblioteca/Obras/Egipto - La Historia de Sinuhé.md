@@ -1,7 +1,6 @@
 ---
 tipo: obra
 titulo: "Egipto - La Historia de Sinuhé"
-ala: "exoterica"
 tradiciones: ["[[Literatura del Antiguo Oriente]]"]
 dominio_publico: "sin-verificar"
 lectura: "sin-leer"
@@ -13,9 +12,8 @@ lectura: "sin-leer"
 
 | | |
 |---|---|
-| Ala | Exotérica |
 | Tradiciones | [Literatura del Antiguo Oriente](../Tradiciones/Literatura%20del%20Antiguo%20Oriente.md) |
-| Cruces con la otra ala | — |
+| Cruces | — |
 | Etiquetas | — |
 | Estado | Sin destilar |
 

@@ -1,11 +1,10 @@
 ---
 tipo: tradicion
-ala: "exoterica"
 ---
 
 # Religión y Teología
 
-Ala Exotérica · Historia
+Área: Historia
 
 ## Autores
 

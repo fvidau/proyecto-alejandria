@@ -1,7 +1,6 @@
 ---
 tipo: autor
 nombre: "Mario Roso de Luna"
-ala: "esoterica"
 tradiciones: ["[[Teosofía]]"]
 nacimiento: 1872
 muerte: 1931
@@ -17,9 +16,8 @@ datos_verificados: false
 
 | | |
 |---|---|
-| Ala | Esotérica |
 | Tradiciones | [Teosofía](../Tradiciones/Teosof%C3%ADa.md) |
-| Cruces con la otra ala | — |
+| Cruces | — |
 | Etiquetas | — |
 
 ## Obras en la biblioteca
@@ -28,7 +26,7 @@ datos_verificados: false
 - [De Sevilla al Yucatan](../Obras/Mario%20Roso%20de%20Luna%20-%20De%20Sevilla%20al%20Yucatan.md)
 - [De gentes del otro mundo](../Obras/Mario%20Roso%20de%20Luna%20-%20De%20gentes%20del%20otro%20mundo.md)
 - [El Tesoro de los Lagos de Somiedo](../Obras/Mario%20Roso%20de%20Luna%20-%20El%20Tesoro%20de%20los%20Lagos%20de%20Somiedo.md)
-- [El velo de Isis](../Obras/Mario%20Roso%20de%20Luna%20-%20El%20velo%20de%20Isis.md)
+- [El velo de Isis. Las mil y una noches ocultistas](../Obras/Mario%20Roso%20de%20Luna%20-%20El%20velo%20de%20Isis.md)
 - [La Esfinge](../Obras/Mario%20Roso%20de%20Luna%20-%20La%20Esfinge.md)
 - [Libro que mata la muerte](../Obras/Mario%20Roso%20de%20Luna%20-%20Libro%20que%20mata%20la%20muerte.md)
 - [Simbologia Arcaica](../Obras/Mario%20Roso%20de%20Luna%20-%20Simbologia%20Arcaica.md)

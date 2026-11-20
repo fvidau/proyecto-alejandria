@@ -1,7 +1,6 @@
 ---
 tipo: obra
 titulo: "Sutra del Diamante"
-ala: "esoterica"
 tradiciones: ["[[Textos Sagrados]]", "[[Budismo]]"]
 dominio_publico: "sin-verificar"
 lectura: "sin-leer"
@@ -13,9 +12,8 @@ lectura: "sin-leer"
 
 | | |
 |---|---|
-| Ala | Esotérica |
 | Tradiciones | [Textos Sagrados](../Tradiciones/Textos%20Sagrados.md), [Budismo](../Tradiciones/Budismo.md) |
-| Cruces con la otra ala | — |
+| Cruces | — |
 | Etiquetas | — |
 | Estado | Sin destilar |
 

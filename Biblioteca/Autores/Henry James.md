@@ -1,7 +1,6 @@
 ---
 tipo: autor
 nombre: "Henry James"
-ala: "exoterica"
 tradiciones: ["[[Literatura del Siglo XIX]]", "[[Literatura del Siglo XX]]"]
 nacimiento: 1843
 muerte: 1916
@@ -17,9 +16,8 @@ datos_verificados: false
 
 | | |
 |---|---|
-| Ala | Exotérica |
 | Tradiciones | [Literatura del Siglo XIX](../Tradiciones/Literatura%20del%20Siglo%20XIX.md), [Literatura del Siglo XX](../Tradiciones/Literatura%20del%20Siglo%20XX.md) |
-| Cruces con la otra ala | — |
+| Cruces | — |
 | Etiquetas | — |
 
 ## Obras en la biblioteca

@@ -1,7 +1,6 @@
 ---
 tipo: autor
 nombre: "Confucio"
-ala: "exoterica"
 tradiciones: ["[[Pensamiento Oriental]]"]
 nacimiento: -551
 muerte: -479
@@ -17,9 +16,8 @@ datos_verificados: false
 
 | | |
 |---|---|
-| Ala | Exotérica |
 | Tradiciones | [Pensamiento Oriental](../Tradiciones/Pensamiento%20Oriental.md) |
-| Cruces con la otra ala | — |
+| Cruces | — |
 | Etiquetas | — |
 
 ## Obras en la biblioteca

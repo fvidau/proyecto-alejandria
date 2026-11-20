@@ -1,7 +1,6 @@
 ---
 tipo: autor
 nombre: "Albert Pike"
-ala: "esoterica"
 tradiciones: ["[[Masonería]]"]
 nacimiento: 1809
 muerte: 1891
@@ -17,9 +16,8 @@ datos_verificados: false
 
 | | |
 |---|---|
-| Ala | Esotérica |
 | Tradiciones | [Masonería](../Tradiciones/Masoner%C3%ADa.md) |
-| Cruces con la otra ala | — |
+| Cruces | — |
 | Etiquetas | — |
 
 ## Obras en la biblioteca

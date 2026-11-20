@@ -1,11 +1,10 @@
 ---
 tipo: tradicion
-ala: "esoterica"
 ---
 
 # Masonería
 
-Ala Esotérica · Esoterismo
+Área: Esoterismo
 
 ## Autores
 

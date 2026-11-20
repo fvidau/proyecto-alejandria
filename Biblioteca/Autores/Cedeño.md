@@ -1,7 +1,6 @@
 ---
 tipo: autor
 nombre: "Cedeño"
-ala: "exoterica"
 tradiciones: ["[[Filosofía Contemporánea]]"]
 datos_verificados: false
 ---
@@ -14,9 +13,8 @@ datos_verificados: false
 
 | | |
 |---|---|
-| Ala | Exotérica |
 | Tradiciones | [Filosofía Contemporánea](../Tradiciones/Filosof%C3%ADa%20Contempor%C3%A1nea.md) |
-| Cruces con la otra ala | — |
+| Cruces | — |
 | Etiquetas | — |
 
 ## Obras en la biblioteca

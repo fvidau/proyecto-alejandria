@@ -1,7 +1,6 @@
 ---
 tipo: autor
 nombre: "Nicolás Márquez"
-ala: "exoterica"
 tradiciones: ["[[Historia Contemporánea]]"]
 origen: "Argentina"
 datos_verificados: false
@@ -15,9 +14,8 @@ datos_verificados: false
 
 | | |
 |---|---|
-| Ala | Exotérica |
 | Tradiciones | [Historia Contemporánea](../Tradiciones/Historia%20Contempor%C3%A1nea.md) |
-| Cruces con la otra ala | — |
+| Cruces | — |
 | Etiquetas | — |
 
 ## Obras en la biblioteca

@@ -1,7 +1,6 @@
 ---
 tipo: autor
 nombre: "Samuel Taylor Coleridge"
-ala: "exoterica"
 tradiciones: ["[[Poesía]]"]
 nacimiento: 1772
 muerte: 1834
@@ -17,9 +16,8 @@ datos_verificados: false
 
 | | |
 |---|---|
-| Ala | Exotérica |
 | Tradiciones | [Poesía](../Tradiciones/Poes%C3%ADa.md) |
-| Cruces con la otra ala | — |
+| Cruces | — |
 | Etiquetas | — |
 
 ## Obras en la biblioteca

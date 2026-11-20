@@ -1,7 +1,6 @@
 ---
 tipo: autor
 nombre: "Guillaume Apollinaire"
-ala: "exoterica"
 tradiciones: ["[[Poesía]]"]
 nacimiento: 1880
 muerte: 1918
@@ -17,9 +16,8 @@ datos_verificados: false
 
 | | |
 |---|---|
-| Ala | Exotérica |
 | Tradiciones | [Poesía](../Tradiciones/Poes%C3%ADa.md) |
-| Cruces con la otra ala | — |
+| Cruces | — |
 | Etiquetas | — |
 
 ## Obras en la biblioteca

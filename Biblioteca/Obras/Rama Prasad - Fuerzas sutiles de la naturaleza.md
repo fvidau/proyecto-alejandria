@@ -2,7 +2,6 @@
 tipo: obra
 titulo: "Fuerzas sutiles de la naturaleza"
 autor: "[[Rama Prasad]]"
-ala: "esoterica"
 tradiciones: ["[[Teosofía]]"]
 dominio_publico: "sin-verificar"
 lectura: "sin-leer"
@@ -14,9 +13,8 @@ lectura: "sin-leer"
 
 | | |
 |---|---|
-| Ala | Esotérica |
 | Tradiciones | [Teosofía](../Tradiciones/Teosof%C3%ADa.md) |
-| Cruces con la otra ala | — |
+| Cruces | — |
 | Etiquetas | — |
 | Estado | Sin destilar |
 

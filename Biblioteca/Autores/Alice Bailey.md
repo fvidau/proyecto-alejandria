@@ -1,7 +1,6 @@
 ---
 tipo: autor
 nombre: "Alice Bailey"
-ala: "esoterica"
 tradiciones: ["[[Teosofía]]"]
 nacimiento: 1880
 muerte: 1949
@@ -17,9 +16,8 @@ datos_verificados: false
 
 | | |
 |---|---|
-| Ala | Esotérica |
 | Tradiciones | [Teosofía](../Tradiciones/Teosof%C3%ADa.md) |
-| Cruces con la otra ala | — |
+| Cruces | — |
 | Etiquetas | — |
 
 ## Obras en la biblioteca

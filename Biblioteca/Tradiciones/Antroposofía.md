@@ -1,11 +1,10 @@
 ---
 tipo: tradicion
-ala: "esoterica"
 ---
 
 # Antroposofía
 
-Ala Esotérica · Esoterismo
+Área: Esoterismo
 
 ## Autores
 

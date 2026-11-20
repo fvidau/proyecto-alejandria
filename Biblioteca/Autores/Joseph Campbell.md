@@ -1,7 +1,6 @@
 ---
 tipo: autor
 nombre: "Joseph Campbell"
-ala: "exoterica"
 tradiciones: ["[[Historia de las Religiones]]"]
 nacimiento: 1904
 muerte: 1987
@@ -17,9 +16,8 @@ datos_verificados: false
 
 | | |
 |---|---|
-| Ala | Exotérica |
 | Tradiciones | [Historia de las Religiones](../Tradiciones/Historia%20de%20las%20Religiones.md) |
-| Cruces con la otra ala | — |
+| Cruces | — |
 | Etiquetas | — |
 
 ## Obras en la biblioteca

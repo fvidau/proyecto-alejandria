@@ -1,11 +1,10 @@
 ---
 tipo: tradicion
-ala: "exoterica"
 ---
 
 # Biografía y Memorias
 
-Ala Exotérica · Literatura
+Área: Literatura
 
 ## Autores
 

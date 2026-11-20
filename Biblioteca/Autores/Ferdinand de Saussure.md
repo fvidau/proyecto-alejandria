@@ -1,7 +1,6 @@
 ---
 tipo: autor
 nombre: "Ferdinand de Saussure"
-ala: "exoterica"
 tradiciones: ["[[Lingüística]]"]
 nacimiento: 1857
 muerte: 1913
@@ -17,9 +16,8 @@ datos_verificados: false
 
 | | |
 |---|---|
-| Ala | Exotérica |
 | Tradiciones | [Lingüística](../Tradiciones/Ling%C3%BC%C3%ADstica.md) |
-| Cruces con la otra ala | — |
+| Cruces | — |
 | Etiquetas | — |
 
 ## Obras en la biblioteca

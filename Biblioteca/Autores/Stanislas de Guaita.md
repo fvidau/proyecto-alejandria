@@ -1,7 +1,6 @@
 ---
 tipo: autor
 nombre: "Stanislas de Guaita"
-ala: "esoterica"
 tradiciones: ["[[Martinismo]]"]
 nacimiento: 1861
 muerte: 1897
@@ -17,9 +16,8 @@ datos_verificados: false
 
 | | |
 |---|---|
-| Ala | Esotérica |
 | Tradiciones | [Martinismo](../Tradiciones/Martinismo.md) |
-| Cruces con la otra ala | — |
+| Cruces | — |
 | Etiquetas | — |
 
 ## Obras en la biblioteca

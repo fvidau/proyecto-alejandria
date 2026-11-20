@@ -1,7 +1,6 @@
 ---
 tipo: autor
 nombre: "Hargrave Jennings"
-ala: "esoterica"
 tradiciones: ["[[Rosacrucismo]]"]
 nacimiento: 1817
 muerte: 1890
@@ -17,9 +16,8 @@ datos_verificados: false
 
 | | |
 |---|---|
-| Ala | Esotérica |
 | Tradiciones | [Rosacrucismo](../Tradiciones/Rosacrucismo.md) |
-| Cruces con la otra ala | — |
+| Cruces | — |
 | Etiquetas | — |
 
 ## Obras en la biblioteca

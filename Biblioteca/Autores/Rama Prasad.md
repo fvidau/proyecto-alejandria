@@ -1,7 +1,6 @@
 ---
 tipo: autor
 nombre: "Rama Prasad"
-ala: "esoterica"
 tradiciones: ["[[Teosofía]]"]
 origen: "India"
 datos_verificados: false
@@ -15,9 +14,8 @@ datos_verificados: false
 
 | | |
 |---|---|
-| Ala | Esotérica |
 | Tradiciones | [Teosofía](../Tradiciones/Teosof%C3%ADa.md) |
-| Cruces con la otra ala | — |
+| Cruces | — |
 | Etiquetas | — |
 
 ## Obras en la biblioteca

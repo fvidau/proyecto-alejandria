@@ -1,7 +1,6 @@
 ---
 tipo: autor
 nombre: "Parise"
-ala: "esoterica"
 tradiciones: ["[[Magia Ceremonial]]"]
 datos_verificados: false
 ---
@@ -14,9 +13,8 @@ datos_verificados: false
 
 | | |
 |---|---|
-| Ala | Esotérica |
 | Tradiciones | [Magia Ceremonial](../Tradiciones/Magia%20Ceremonial.md) |
-| Cruces con la otra ala | — |
+| Cruces | — |
 | Etiquetas | — |
 
 ## Obras en la biblioteca

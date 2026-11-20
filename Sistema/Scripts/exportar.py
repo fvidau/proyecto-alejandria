@@ -6,7 +6,7 @@ Uso (desde la carpeta del vault):
     python "00 Sistema/Scripts/exportar.py" --simular  # solo muestra qué haría
 
 Qué se publica:
-- Autores: metadatos (fechas, origen, ala, tradiciones, cruces) y sus secciones
+- Autores: metadatos (fechas, origen, tradiciones, cruces) y sus secciones
   de texto cuando estén escritas.
 - Obras: solo catálogo (título, autor, clasificación). Nunca la ruta del archivo,
   los duplicados ni el contenido destilado (resumen, ideas, citas).
@@ -31,13 +31,15 @@ SISTEMA = VAULT / "00 Sistema"
 BIB = VAULT / "10 Biblioteca"
 
 # Campos que se publican por tipo de nota (todo lo demás queda privado)
-CAMPOS_AUTOR = ["nombre", "alias", "ala", "tradiciones", "puente_con", "etiquetas",
+CAMPOS_AUTOR = ["nombre", "alias", "tradiciones", "puente_con", "etiquetas",
                 "nacimiento", "muerte", "origen", "datos_verificados"]
-CAMPOS_OBRA = ["titulo", "autor", "ala", "tradiciones", "puente_con", "etiquetas",
+CAMPOS_OBRA = ["titulo", "autor", "tradiciones", "puente_con", "etiquetas",
                "dominio_publico", "lectura"]
 SECCIONES_AUTOR = ["Quién fue", "Por qué importa para Alejandría", "Conexiones"]
 SECCIONES_TRADICION = ["Qué es", "Por dónde empezar"]
 SECCIONES_OBRA = []  # el contenido destilado de las obras no se publica
+# Compatibilidad: notas viejas con el área "Puente" se publican con su nombre temático.
+AREA_PUBLICA = {"Puente": "Textos Sagrados y Mitología"}
 
 # Archivos de sistema que se copian (relativos a "00 Sistema")
 SISTEMA_PUBLICO = ["CLAUDE.md", "Diseño del vault.md", "Plantillas", "Bases",
@@ -45,7 +47,6 @@ SISTEMA_PUBLICO = ["CLAUDE.md", "Diseño del vault.md", "Plantillas", "Bases",
                    "Scripts/config.ejemplo.json"]
 
 MARCA = ".alejandria-export"
-ALAS = {"exoterica": "Exotérica", "esoterica": "Esotérica", "puente": "Puente"}
 LECTURA = {"sin-leer": "Sin destilar", "destilada": "Destilada", "en-curso": "En curso"}
 
 
@@ -176,6 +177,11 @@ class Exportador:
             return "?"
         return f"{-v} a. C." if v < 0 else str(v)
 
+    @staticmethod
+    def area(meta):
+        area = meta.get("area") or "Otras"
+        return AREA_PUBLICA.get(area, area)
+
     def vida(self, meta):
         if meta.get("nacimiento") is None and meta.get("muerte") is None:
             return "—"
@@ -200,9 +206,8 @@ class Exportador:
             p.append("")
             p.append("*Fechas y origen en revisión.*")
         p += ["", "| | |", "|---|---|",
-              f"| Ala | {ALAS.get(meta.get('ala'), '—')} |",
               f"| Tradiciones | {self.links(meta.get('tradiciones'), 'sub')} |",
-              f"| Cruces con la otra ala | {self.links(meta.get('puente_con'), 'sub')} |",
+              f"| Cruces | {self.links(meta.get('puente_con'), 'sub')} |",
               f"| Etiquetas | {', '.join(lista(meta.get('etiquetas'))) or '—'} |", ""]
         for titulo, texto in secciones(cuerpo, SECCIONES_AUTOR).items():
             p += [f"## {titulo}", "", texto, ""]
@@ -216,9 +221,8 @@ class Exportador:
         autores = self.links(meta.get("autor"), "sub") if meta.get("autor") else "Anónimo o tradicional"
         p = [self.frontmatter(meta, CAMPOS_OBRA, "obra"), "", f"# {titulo}", "",
              f"**{autores}**", "", "| | |", "|---|---|",
-             f"| Ala | {ALAS.get(meta.get('ala'), '—')} |",
              f"| Tradiciones | {self.links(meta.get('tradiciones'), 'sub')} |",
-             f"| Cruces con la otra ala | {self.links(meta.get('puente_con'), 'sub')} |",
+             f"| Cruces | {self.links(meta.get('puente_con'), 'sub')} |",
              f"| Etiquetas | {', '.join(lista(meta.get('etiquetas'))) or '—'} |",
              f"| Estado | {LECTURA.get(meta.get('lectura'), meta.get('lectura') or '—')} |", ""]
         for t, texto in secciones(cuerpo, SECCIONES_OBRA).items():
@@ -226,13 +230,13 @@ class Exportador:
         return "\n".join(p) + "\n"
 
     def pagina_tradicion(self, nombre, meta, cuerpo):
-        p = ["---", "tipo: tradicion", f"ala: {json.dumps(meta.get('ala'))}", "---", "",
-             f"# {nombre}", "", f"Ala {ALAS.get(meta.get('ala'), '—')} · {meta.get('area') or ''}", ""]
+        p = ["---", "tipo: tradicion", "---", "",
+             f"# {nombre}", "", f"Área: {self.area(meta)}", ""]
         for titulo, texto in secciones(cuerpo, SECCIONES_TRADICION).items():
             p += [f"## {titulo}", "", texto, ""]
         autores = sorted(self.autores_de_trad.get(nombre, []),
                          key=lambda a: (self.autores[a][0].get("nacimiento") is None,
-                                        self.autores[a][0].get("nacimiento") or 0))
+                                        self.autores[a][0].get("nacimiento") or 0, a))
         p += ["## Autores", "", "| Autor | Vida | Origen |", "|---|---|---|"]
         for a in autores:
             m = self.autores[a][0]
@@ -245,32 +249,26 @@ class Exportador:
         p = ["# Catálogo de la Biblioteca", "",
              f"{len(self.obras)} obras · {len(self.autores)} autores · {len(self.tradiciones)} tradiciones", "",
              "Las fechas y el origen de los autores están en revisión.", ""]
-        por_ala = defaultdict(lambda: defaultdict(list))
+        por_area = defaultdict(list)
         for nombre, (meta, _) in self.tradiciones.items():
-            por_ala[meta.get("ala")][meta.get("area") or "Otras"].append(nombre)
-        for ala in ("exoterica", "esoterica", "puente"):
-            if ala not in por_ala:
-                continue
-            p += [f"## Ala {ALAS[ala]}", ""]
-            for area in sorted(por_ala[ala]):
-                p += [f"### {area}", "", "| Tradición | Autores | Obras |", "|---|---|---|"]
-                for t in sorted(por_ala[ala][area]):
-                    link = f"[{t}]({quote('Tradiciones/' + t + '.md')})"
-                    p.append(f"| {link} | {len(self.autores_de_trad.get(t, []))} | "
-                             f"{len(set(self.obras_de_trad.get(t, [])))} |")
-                p.append("")
-        p += ["## Autores", "", "| Autor | Vida | Origen | Ala | Obras |", "|---|---|---|---|---|"]
+            por_area[self.area(meta)].append(nombre)
+        p += ["## Tradiciones", ""]
+        for area in sorted(por_area):
+            p += [f"### {area}", "", "| Tradición | Autores | Obras |", "|---|---|---|"]
+            for t in sorted(por_area[area]):
+                link = f"[{t}]({quote('Tradiciones/' + t + '.md')})"
+                p.append(f"| {link} | {len(self.autores_de_trad.get(t, []))} | "
+                         f"{len(set(self.obras_de_trad.get(t, [])))} |")
+            p.append("")
+        p += ["## Autores", "", "| Autor | Vida | Origen | Obras |", "|---|---|---|---|"]
         for a in sorted(self.autores, key=str.casefold):
             m = self.autores[a][0]
             p.append(f"| [{a}]({quote('Autores/' + a + '.md')}) | {self.vida(m)} | "
-                     f"{m.get('origen') or '—'} | {ALAS.get(m.get('ala'), '—')} | "
+                     f"{m.get('origen') or '—'} | "
                      f"{len(self.obras_de_autor.get(a, []))} |")
         return "\n".join(p) + "\n"
 
     def readme(self):
-        alas = defaultdict(int)
-        for meta, _ in self.obras.values():
-            alas[meta.get("ala")] += 1
         return f"""# Proyecto Alejandría
 
 Sistema de curaduría cultural construido sobre **Obsidian** y **Claude**, que convierte una
@@ -284,15 +282,12 @@ proyecto de divulgación y educación.
 | Obras | {len(self.obras)} |
 | Autores | {len(self.autores)} |
 | Tradiciones | {len(self.tradiciones)} |
-| Ala exotérica | {alas['exoterica']} obras |
-| Ala esotérica | {alas['esoterica']} obras |
-| Ala puente (textos sagrados y mitología) | {alas['puente']} obras |
 
 👉 **[Ver el catálogo completo](Biblioteca/{quote('Catálogo.md')})**
 
-La biblioteca tiene dos alas: la **exotérica** (filosofía, literatura, historia, ciencias) y la
-**esotérica** (ocultismo, mística, tradiciones espirituales). Los cruces entre ambas se marcan
-explícitamente: son la veta más distintiva del proyecto.
+La biblioteca reúne filosofía, literatura, historia y ciencias junto a mística, ocultismo y
+tradiciones espirituales. Los cruces entre tradiciones se marcan explícitamente: son la veta
+más distintiva del proyecto.
 
 ## Cómo funciona
 
@@ -302,7 +297,7 @@ Biblioteca (PDF)  →  Vault de Obsidian  →  Contenido (Instagram, web, newsle
 ```
 
 - **La clasificación vive en metadatos, no en carpetas.** Cada obra y cada autor lleva
-  `ala`, `tradiciones`, `puente_con` y `etiquetas` en su frontmatter. Las vistas se arman
+  `tradiciones`, `puente_con` y `etiquetas` en su frontmatter. Las vistas se arman
   con el plugin Bases de Obsidian, así una obra puede pertenecer a varias tradiciones a la vez.
 - **Herencia.** Las obras heredan la clasificación de su autor salvo que tengan clasificación propia.
 - **Destilar una vez.** Cada obra se lee una sola vez para escribir su ficha de lectura;

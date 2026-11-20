@@ -1,7 +1,6 @@
 ---
 tipo: autor
 nombre: "Juan José Arreola"
-ala: "exoterica"
 tradiciones: ["[[Literatura Latinoamericana]]"]
 nacimiento: 1918
 muerte: 2001
@@ -17,9 +16,8 @@ datos_verificados: false
 
 | | |
 |---|---|
-| Ala | Exotérica |
 | Tradiciones | [Literatura Latinoamericana](../Tradiciones/Literatura%20Latinoamericana.md) |
-| Cruces con la otra ala | — |
+| Cruces | — |
 | Etiquetas | — |
 
 ## Obras en la biblioteca

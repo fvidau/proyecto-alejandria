@@ -1,7 +1,6 @@
 ---
 tipo: obra
 titulo: "Bhagavad Gita"
-ala: "puente"
 tradiciones: ["[[Textos Sagrados]]"]
 dominio_publico: "sin-verificar"
 lectura: "sin-leer"
@@ -13,9 +12,8 @@ lectura: "sin-leer"
 
 | | |
 |---|---|
-| Ala | Puente |
 | Tradiciones | [Textos Sagrados](../Tradiciones/Textos%20Sagrados.md) |
-| Cruces con la otra ala | — |
+| Cruces | — |
 | Etiquetas | — |
 | Estado | Sin destilar |
 

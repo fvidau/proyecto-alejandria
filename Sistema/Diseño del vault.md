@@ -20,10 +20,8 @@ El equipo somos dos: **el creador** (curador, decide, revisa y publica) y **Clau
 
 1. **Alimentar un embudo de contenido**: Instagram (atraer) → sitio web y newsletter (profundizar) → servicio educativo online (convertir).
 2. **Ser la base del servicio educativo**: los cursos se arman como recorridos curados por la biblioteca.
-3. **Ordenar y comprender la biblioteca**, con dos alas:
-   - **Exotérica**: autores clásicos de literatura, filosofía, historia y ciencias.
-   - **Esotérica**: autores ocultistas, místicos y espirituales.
-   - **Puente**: obras que pertenecen a un ala pero alimentan a la otra (neoplatonismo, Jung, mitología, sufismo, literatura ocultista, textos sagrados). Es la veta de contenido más distintiva del proyecto.
+3. **Ordenar y comprender la biblioteca** por tradición y área, marcando los **cruces**: obras que pertenecen a una tradición pero alimentan a otra (neoplatonismo, Jung, mitología, sufismo, literatura ocultista, textos sagrados). Es la veta de contenido más distintiva del proyecto.
+   *(Hasta el 2026-11-20 la biblioteca se dividía en dos alas, exotérica y esotérica, más una sala puente. Ese concepto se abandonó.)*
 
 ## 2. Objetivos, no-objetivos y anti-objetivos
 
@@ -62,10 +60,10 @@ El equipo somos dos: **el creador** (curador, decide, revisa y publica) y **Clau
 |---|---|
 | El vault es interno; alumnos y público reciben material armado | Creador |
 | Orientado a creación de contenido + servicio educativo | Creador |
-| Dos alas: exotérica y esotérica | Creador |
+| ~~Dos alas: exotérica y esotérica~~ — abandonado el 2026-11-20: clasificación por tradición y área | Creador |
 | La clasificación actual tiene errores y se revisa | Creador |
 | Filosofía Argentina agrupa autores **por origen** (son argentinos), no por tema | Creador ("sí") — *confirmar interpretación* |
-| Mitología: **puente** (pertenece a la esotérica por tradición, se etiqueta puente) | Claude — el creador no estaba seguro |
+| ~~Mitología: **puente**~~ — hoy área «Textos Sagrados y Mitología» | Claude — el creador no estaba seguro |
 | Formato educativo: a definir más adelante | Creador |
 | Nombre: Proyecto Alejandría | Tomado del índice existente |
 | Ubicación: `<carpeta del vault>` | Claude |
@@ -75,7 +73,7 @@ El equipo somos dos: **el creador** (curador, decide, revisa y publica) y **Clau
 | Usar Bases (núcleo de Obsidian) en vez de Dataview | Claude |
 | Las obras heredan la clasificación del autor, con excepción por obra (§6.1) | Claude |
 | Tras la etapa 2, **el vault es la fuente de verdad**; la tabla de revisión queda como histórico | Claude |
-| Textos Sagrados y Mitología: `ala: puente` (tercera sala) | Claude |
+| ~~Textos Sagrados y Mitología: `ala: puente`~~ — hoy un área más | Claude |
 | Dominio público se evalúa por obra (autor **y** traductor); por defecto "sin verificar" | Claude |
 | Fechas y origen de autores: los completa Claude en la etapa 2, marcados "sin verificar" | Claude |
 | En filas de la tabla con dos opciones, se toma la primera | Claude |
@@ -88,16 +86,15 @@ Proyecto Alejandria/
 ├── 00 Sistema/
 │   ├── CLAUDE.md               ← instrucciones para Claude (ver §7)
 │   ├── Plantillas/             ← una por tipo de nota
-│   ├── Bases/                  ← vistas: obras por ala, por estado, por tradición…
+│   ├── Bases/                  ← vistas: obras por estado, por tradición, cruces…
 │   └── Diseño del vault.md     ← este documento
 ├── 10 Biblioteca/
 │   ├── Autores/                ← una nota por autor
 │   ├── Obras/                  ← una nota por obra (incluye la ficha de lectura)
 │   ├── Tradiciones/            ← una nota por tradición (índice + texto curatorial)
 │   ├── Conceptos/              ← ideas que cruzan autores: Logos, Uno, Gnosis, Voluntad…
-│   ├── Ala Exotérica.md        ← mapa de entrada del ala
-│   ├── Ala Esotérica.md
-│   └── Puentes.md              ← mapa de los cruces entre alas
+│   ├── Tradiciones por área.md ← mapa de entrada
+│   └── Cruces.md               ← mapa de los cruces entre tradiciones
 ├── 20 Contenido/
 │   ├── Ideas/                  ← banco de ideas (una nota corta por idea)
 │   ├── Piezas/                 ← carruseles, posts, artículos, newsletters
@@ -114,7 +111,7 @@ Proyecto Alejandria/
 └── 90 Archivo/                 ← lo descartado, nunca se borra
 ```
 
-Las carpetas organizan **tipos de nota**. La clasificación temática (ala, tradición, época) vive en los metadatos y se muestra con Bases.
+Las carpetas organizan **tipos de nota**. La clasificación temática (tradición, área, época) vive en los metadatos y se muestra con Bases.
 
 ## 6. Tipos de nota y metadatos
 
@@ -126,9 +123,8 @@ Todos los campos en minúsculas sin tildes para que las consultas sean simples. 
 tipo: autor
 nombre: "Jakob Böhme"
 alias: ["Boehme", "Böheme"]        # variantes que aparecen en los archivos
-ala: esoterica                      # exoterica | esoterica | puente
 tradiciones: ["[[Mística cristiana]]", "[[Hermetismo y Alquimia]]"]
-puente_con: []                      # tradiciones del OTRA ala que alimenta
+puente_con: []                      # cruces: otras tradiciones que alimenta
 etiquetas: []                       # transversales: literatura-ocultista, sufismo, estudio-academico…
 nacimiento: 1575
 muerte: 1624
@@ -145,7 +141,6 @@ Cuerpo: quién fue (3–5 líneas), por qué importa para el proyecto, obras (vi
 tipo: obra
 titulo: "La llave"
 autor: "[[Jakob Böhme]]"
-ala: esoterica
 tradiciones: ["[[Mística cristiana]]"]
 puente_con: []
 etiquetas: []
@@ -162,34 +157,30 @@ usada_en: []                        # se llena al crear piezas de contenido
 
 Cuerpo = **ficha de lectura** (se completa al destilar):
 
-1. **En una frase**
-2. **Resumen** (≤ 300 palabras)
-3. **Ideas clave** (5–10 viñetas, cada una enlazable a un Concepto)
-4. **Citas** (textuales, con página, ≤ 40 palabras cada una)
-5. **Conexiones** (con otras obras y autores, especialmente cruces de ala)
-6. **Ángulos de contenido** (3–5 ideas de posts o lecciones que salen de esta obra)
+Tesis central · Datos de la fuente · Exposición · Estructura argumentativa · Conceptos fundamentales · Proposiciones clave · Ejemplos narrables · Citas (textuales, con página, ≤ 40 palabras) · Conexiones (declaradas e inferidas, destacando cruces entre tradiciones) · Problemas y tensiones · Líneas de desarrollo · Ángulos de contenido · Notas de curaduría.
+
+Modelo de nivel: [[Mario Roso de Luna - El velo de Isis]] (adoptado el 2026-11-20; reemplaza el formato anterior de seis secciones).
 
 ### 6.1 Reglas de clasificación
 
-- **Herencia**: cada obra copia `ala`, `tradiciones`, `puente_con` y `etiquetas` de su autor (Bases necesita los campos en la propia obra). Si `clasificacion_propia: true`, la obra tiene la suya.
+- **Herencia**: cada obra copia `tradiciones`, `puente_con` y `etiquetas` de su autor (Bases necesita los campos en la propia obra). Si `clasificacion_propia: true`, la obra tiene la suya.
 - **Reclasificar un autor** = editar su ficha y pedirle a Claude "propagá la clasificación de X": se actualizan sus obras que no tienen `clasificacion_propia`.
 - **Fuente de verdad**: después de la etapa 2, el vault. El script de poblado, si se vuelve a ejecutar, **solo crea notas nuevas y completa campos vacíos**; nunca pisa metadatos ni cuerpo existentes.
 - **Rutas**: `archivo` es relativo a la Biblioteca. La ruta base vive en un solo lugar (`00 Sistema/CLAUDE.md` y la configuración del script), así que si la Biblioteca se mueve (por ejemplo, a OneDrive) se cambia una línea. El enlace clicable `file:///` se arma en la plantilla a partir de esa base.
-- **Puente**: tercera sala (`ala: puente`) solo para Textos Sagrados y Mitología. El resto de los cruces se marcan con `puente_con` y aparecen en `Puentes.md`.
+- **Cruces**: se marcan con `puente_con` y aparecen en `Cruces.md`.
 
 ### Tradición (`10 Biblioteca/Tradiciones/…`)
 
 ```yaml
 tipo: tradicion
-ala: esoterica
-padre: "[[Ala Esotérica]]"
+area: "Esoterismo"
 ```
 
 Cuerpo: texto curatorial breve (qué es, por qué importa, por dónde empezar) + vista automática de autores y obras.
 
 ### Concepto, Idea, Pieza, Curso/Módulo/Lección
 
-- **Concepto**: `tipo: concepto`, `alas: [exoterica, esoterica]`, definición propia, autores que lo trabajan.
+- **Concepto**: `tipo: concepto`, definición propia, cómo la leen las distintas tradiciones, autores que lo trabajan.
 - **Idea**: `tipo: idea`, `fuentes: [[obra]]`, `formato_sugerido`, `etapa: atraer | profundizar | convertir`.
 - **Pieza**: `tipo: pieza`, `formato: carrusel | post | articulo | newsletter | iman`, `estado: borrador | revision | lista | publicada`, `canal`, `fecha`, `serie`, `fuentes: [[obras]]`, `etapa`.
 - **Curso / Módulo / Lección**: `tipo` correspondiente, `curso`, `orden`, `fuentes`, `estado`. Sin campos de formato de entrega (todavía no definido).
@@ -224,7 +215,7 @@ un Recorrido de lectura → se convierte en módulos → cada lección enlaza ob
 | 1. Esqueleto | Carpetas, plantillas, `CLAUDE.md`, Bases, notas de Marca vacías con preguntas guía | Vault abrible y navegable |
 | 2. Poblado automático | Un script lee la Biblioteca, aplica la tabla de reclasificación aprobada y la normalización de nombres, y genera notas de Autor, Obra y Tradición con metadatos (cuerpo vacío). Claude completa fechas y origen de los autores desde su conocimiento (`datos_verificados: false`); el creador revisa por muestreo | ~865 obras, ~400 autores, ~50 tradiciones |
 | 3. Limpieza física (opcional) | Borrar duplicados y archivos ajenos, previa aprobación archivo por archivo; regenerar enlaces | Biblioteca limpia |
-| 4. Piloto de destilación | 3–5 obras elegidas por el creador, idealmente "puente" | Validar formato de la ficha |
+| 4. Piloto de destilación | 3–5 obras elegidas por el creador, idealmente con cruces | Validar formato de la ficha |
 | 5. Piloto de contenido | Definir voz, 1 serie, plantilla de carrusel, 1 semana de calendario | Primeras piezas desde el vault |
 
 Al terminar cada etapa, el creador revisa antes de seguir.

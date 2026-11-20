@@ -1,11 +1,10 @@
 ---
 tipo: tradicion
-ala: "exoterica"
 ---
 
 # Literatura Medieval y Renacentista
 
-Ala Exotérica · Literatura
+Área: Literatura
 
 ## Autores
 
@@ -34,6 +33,7 @@ Ala Exotérica · Literatura
 - [Gargantua y Pantagruel](../Obras/Fran%C3%A7ois%20Rabelais%20-%20Gargantua%20y%20Pantagruel.md)
 - [Cuentos de Canterbury](../Obras/Geoffrey%20Chaucer%20-%20Cuentos%20de%20Canterbury.md)
 - [El Decameron](../Obras/Giovanni%20Boccaccio%20-%20El%20Decameron.md)
+- [El velo de Isis. Las mil y una noches ocultistas](../Obras/Mario%20Roso%20de%20Luna%20-%20El%20velo%20de%20Isis.md)
 - [Cartas](../Obras/Pedro%20Abelardo%20y%20Elo%C3%ADsa%20-%20Cartas.md)
 - [Muerte del Rey Arturo](../Obras/Thomas%20Malory%20-%20Muerte%20del%20Rey%20Arturo.md)
 - [El Rey Lear](../Obras/William%20Shakespeare%20-%20El%20Rey%20Lear.md)

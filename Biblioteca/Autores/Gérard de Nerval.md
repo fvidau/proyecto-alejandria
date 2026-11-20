@@ -15,9 +15,8 @@ datos_verificados: false
 
 | | |
 |---|---|
-| Ala | — |
 | Tradiciones | — |
-| Cruces con la otra ala | — |
+| Cruces | — |
 | Etiquetas | — |
 
 ## Obras en la biblioteca

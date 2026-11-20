@@ -1,7 +1,6 @@
 ---
 tipo: autor
 nombre: "Woody Allen"
-ala: "exoterica"
 tradiciones: ["[[Biografía y Memorias]]"]
 nacimiento: 1935
 origen: "Estados Unidos"
@@ -16,9 +15,8 @@ datos_verificados: false
 
 | | |
 |---|---|
-| Ala | Exotérica |
 | Tradiciones | [Biografía y Memorias](../Tradiciones/Biograf%C3%ADa%20y%20Memorias.md) |
-| Cruces con la otra ala | — |
+| Cruces | — |
 | Etiquetas | — |
 
 ## Obras en la biblioteca

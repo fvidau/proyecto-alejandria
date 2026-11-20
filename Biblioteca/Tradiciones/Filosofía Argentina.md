@@ -1,11 +1,10 @@
 ---
 tipo: tradicion
-ala: "exoterica"
 ---
 
 # Filosofía Argentina
 
-Ala Exotérica · Filosofía
+Área: Filosofía
 
 ## Autores
 

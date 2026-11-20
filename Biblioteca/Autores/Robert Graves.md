@@ -1,7 +1,6 @@
 ---
 tipo: autor
 nombre: "Robert Graves"
-ala: "puente"
 tradiciones: ["[[Mitología y Simbolismo]]"]
 nacimiento: 1895
 muerte: 1985
@@ -17,9 +16,8 @@ datos_verificados: false
 
 | | |
 |---|---|
-| Ala | Puente |
 | Tradiciones | [Mitología y Simbolismo](../Tradiciones/Mitolog%C3%ADa%20y%20Simbolismo.md) |
-| Cruces con la otra ala | — |
+| Cruces | — |
 | Etiquetas | — |
 
 ## Obras en la biblioteca

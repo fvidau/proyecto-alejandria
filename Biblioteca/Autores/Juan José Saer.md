@@ -1,7 +1,6 @@
 ---
 tipo: autor
 nombre: "Juan José Saer"
-ala: "exoterica"
 tradiciones: ["[[Literatura Argentina]]"]
 nacimiento: 1937
 muerte: 2005
@@ -17,9 +16,8 @@ datos_verificados: false
 
 | | |
 |---|---|
-| Ala | Exotérica |
 | Tradiciones | [Literatura Argentina](../Tradiciones/Literatura%20Argentina.md) |
-| Cruces con la otra ala | — |
+| Cruces | — |
 | Etiquetas | — |
 
 ## Obras en la biblioteca

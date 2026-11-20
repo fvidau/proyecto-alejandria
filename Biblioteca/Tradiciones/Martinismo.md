@@ -1,11 +1,10 @@
 ---
 tipo: tradicion
-ala: "esoterica"
 ---
 
 # Martinismo
 
-Ala Esotérica · Esoterismo
+Área: Esoterismo
 
 ## Autores
 

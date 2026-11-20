@@ -8,10 +8,7 @@ properties:
     displayName: Prioridad
 views:
   - type: table
-    name: Todas por ala
-    groupBy:
-      property: ala
-      direction: ASC
+    name: Todas
     order:
       - file.name
       - autor
@@ -28,7 +25,7 @@ views:
     order:
       - file.name
       - autor
-      - ala
+      - tradiciones
       - lectura
   - type: table
     name: Destiladas
@@ -40,15 +37,14 @@ views:
       - autor
       - usada_en
   - type: table
-    name: Puentes
+    name: Cruces
     filters:
-      or:
-        - ala == "puente"
+      and:
         - "!puente_con.isEmpty()"
     order:
       - file.name
       - autor
-      - ala
+      - tradiciones
       - puente_con
   - type: table
     name: Dominio público

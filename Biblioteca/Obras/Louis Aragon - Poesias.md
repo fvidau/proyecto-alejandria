@@ -2,7 +2,6 @@
 tipo: obra
 titulo: "Poesias"
 autor: "[[Louis Aragon]]"
-ala: "esoterica"
 tradiciones: ["[[Masonería]]"]
 dominio_publico: "sin-verificar"
 lectura: "sin-leer"
@@ -14,9 +13,8 @@ lectura: "sin-leer"
 
 | | |
 |---|---|
-| Ala | Esotérica |
 | Tradiciones | [Masonería](../Tradiciones/Masoner%C3%ADa.md) |
-| Cruces con la otra ala | — |
+| Cruces | — |
 | Etiquetas | — |
 | Estado | Sin destilar |
 

@@ -1,11 +1,10 @@
 ---
 tipo: tradicion
-ala: "esoterica"
 ---
 
 # Budismo
 
-Ala Esotérica · Esoterismo
+Área: Esoterismo
 
 ## Autores
 

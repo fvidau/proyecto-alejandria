@@ -1,7 +1,6 @@
 ---
 tipo: autor
 nombre: "Pier Paolo Pasolini"
-ala: "exoterica"
 tradiciones: ["[[Literatura del Siglo XX]]", "[[Poesía]]"]
 nacimiento: 1922
 muerte: 1975
@@ -17,9 +16,8 @@ datos_verificados: false
 
 | | |
 |---|---|
-| Ala | Exotérica |
 | Tradiciones | [Literatura del Siglo XX](../Tradiciones/Literatura%20del%20Siglo%20XX.md), [Poesía](../Tradiciones/Poes%C3%ADa.md) |
-| Cruces con la otra ala | — |
+| Cruces | — |
 | Etiquetas | — |
 
 ## Obras en la biblioteca

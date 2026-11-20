@@ -1,7 +1,6 @@
 ---
 tipo: autor
 nombre: "Henry Kissinger"
-ala: "exoterica"
 tradiciones: ["[[Historia Contemporánea]]"]
 nacimiento: 1923
 muerte: 2023
@@ -17,9 +16,8 @@ datos_verificados: false
 
 | | |
 |---|---|
-| Ala | Exotérica |
 | Tradiciones | [Historia Contemporánea](../Tradiciones/Historia%20Contempor%C3%A1nea.md) |
-| Cruces con la otra ala | — |
+| Cruces | — |
 | Etiquetas | — |
 
 ## Obras en la biblioteca

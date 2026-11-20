@@ -2,7 +2,6 @@
 tipo: obra
 titulo: "manual de zonceras argentinas"
 autor: "[[Arturo Jauretche]]"
-ala: "exoterica"
 tradiciones: ["[[Historia Argentina]]"]
 dominio_publico: "sin-verificar"
 lectura: "sin-leer"
@@ -14,9 +13,8 @@ lectura: "sin-leer"
 
 | | |
 |---|---|
-| Ala | Exotérica |
 | Tradiciones | [Historia Argentina](../Tradiciones/Historia%20Argentina.md) |
-| Cruces con la otra ala | — |
+| Cruces | — |
 | Etiquetas | — |
 | Estado | Sin destilar |
 

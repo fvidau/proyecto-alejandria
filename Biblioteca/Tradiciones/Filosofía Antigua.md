@@ -1,11 +1,10 @@
 ---
 tipo: tradicion
-ala: "exoterica"
 ---
 
 # Filosofía Antigua
 
-Ala Exotérica · Filosofía
+Área: Filosofía
 
 ## Autores
 
@@ -45,6 +44,7 @@ Ala Exotérica · Filosofía
 - [Vida Pitagorica - Protreptico (Gredos)](../Obras/J%C3%A1mblico%20-%20Vida%20Pitagorica%20-%20Protreptico%20%28Gredos%29.md)
 - [De rerum natura](../Obras/Lucrecio%20-%20De%20rerum%20natura.md)
 - [Meditaciones](../Obras/Marco%20Aurelio%20-%20Meditaciones.md)
+- [El velo de Isis. Las mil y una noches ocultistas](../Obras/Mario%20Roso%20de%20Luna%20-%20El%20velo%20de%20Isis.md)
 - [Oráculos caldeos](../Obras/Or%C3%A1culos%20caldeos.md)
 - [Poema doctrinal](../Obras/Parm%C3%A9nides%20-%20Poema%20doctrinal.md)
 - [Versos de Oro](../Obras/Pit%C3%A1goras%20-%20Versos%20de%20Oro.md)

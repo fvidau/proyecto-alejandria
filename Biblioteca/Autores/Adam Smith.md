@@ -1,7 +1,6 @@
 ---
 tipo: autor
 nombre: "Adam Smith"
-ala: "exoterica"
 tradiciones: ["[[Economía Política]]", "[[Filosofía Política]]"]
 nacimiento: 1723
 muerte: 1790
@@ -17,9 +16,8 @@ datos_verificados: false
 
 | | |
 |---|---|
-| Ala | Exotérica |
 | Tradiciones | [Economía Política](../Tradiciones/Econom%C3%ADa%20Pol%C3%ADtica.md), [Filosofía Política](../Tradiciones/Filosof%C3%ADa%20Pol%C3%ADtica.md) |
-| Cruces con la otra ala | — |
+| Cruces | — |
 | Etiquetas | — |
 
 ## Obras en la biblioteca

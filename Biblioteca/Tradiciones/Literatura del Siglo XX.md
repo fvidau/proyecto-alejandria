@@ -1,11 +1,10 @@
 ---
 tipo: tradicion
-ala: "exoterica"
 ---
 
 # Literatura del Siglo XX
 
-Ala Exotérica · Literatura
+Área: Literatura
 
 ## Autores
 
@@ -21,17 +20,17 @@ Ala Exotérica · Literatura
 | [W. Somerset Maugham](../Autores/W.%20Somerset%20Maugham.md) | 1874 – 1965 | Inglaterra |
 | [Robert Musil](../Autores/Robert%20Musil.md) | 1880 – 1942 | Austria |
 | [Giovanni Papini](../Autores/Giovanni%20Papini.md) | 1881 – 1956 | Italia |
-| [Virginia Woolf](../Autores/Virginia%20Woolf.md) | 1882 – 1941 | Inglaterra |
 | [James Joyce](../Autores/James%20Joyce.md) | 1882 – 1941 | Irlanda |
+| [Virginia Woolf](../Autores/Virginia%20Woolf.md) | 1882 – 1941 | Inglaterra |
 | [Franz Kafka](../Autores/Franz%20Kafka.md) | 1883 – 1924 | Bohemia |
 | [Hermann Broch](../Autores/Hermann%20Broch.md) | 1886 – 1951 | Austria |
 | [Fernando Pessoa](../Autores/Fernando%20Pessoa.md) | 1888 – 1935 | Portugal |
 | [H. P. Lovecraft](../Autores/H.%20P.%20Lovecraft.md) | 1890 – 1937 | Estados Unidos |
 | [Henry Miller](../Autores/Henry%20Miller.md) | 1891 – 1980 | Estados Unidos |
-| [George Orwell](../Autores/George%20Orwell.md) | 1903 – 1950 | Inglaterra |
 | [Anaïs Nin](../Autores/Ana%C3%AFs%20Nin.md) | 1903 – 1977 | Francia |
-| [Jean-Paul Sartre](../Autores/Jean-Paul%20Sartre.md) | 1905 – 1980 | Francia |
+| [George Orwell](../Autores/George%20Orwell.md) | 1903 – 1950 | Inglaterra |
 | [Ayn Rand](../Autores/Ayn%20Rand.md) | 1905 – 1982 | Rusia / Estados Unidos |
+| [Jean-Paul Sartre](../Autores/Jean-Paul%20Sartre.md) | 1905 – 1980 | Francia |
 | [Samuel Beckett](../Autores/Samuel%20Beckett.md) | 1906 – 1989 | Irlanda |
 | [Albert Camus](../Autores/Albert%20Camus.md) | 1913 – 1960 | Francia / Argelia |
 | [Marguerite Duras](../Autores/Marguerite%20Duras.md) | 1914 – 1996 | Francia |

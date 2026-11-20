@@ -1,7 +1,6 @@
 ---
 tipo: autor
 nombre: "Rabindranath Tagore"
-ala: "exoterica"
 tradiciones: ["[[Literatura Oriental]]"]
 nacimiento: 1861
 muerte: 1941
@@ -17,9 +16,8 @@ datos_verificados: false
 
 | | |
 |---|---|
-| Ala | Exotérica |
 | Tradiciones | [Literatura Oriental](../Tradiciones/Literatura%20Oriental.md) |
-| Cruces con la otra ala | — |
+| Cruces | — |
 | Etiquetas | — |
 
 ## Obras en la biblioteca

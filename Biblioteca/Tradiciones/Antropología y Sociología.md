@@ -1,11 +1,10 @@
 ---
 tipo: tradicion
-ala: "exoterica"
 ---
 
 # Antropología y Sociología
 
-Ala Exotérica · Ciencia
+Área: Ciencia
 
 ## Autores
 

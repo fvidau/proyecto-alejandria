@@ -1,7 +1,6 @@
 ---
 tipo: autor
 nombre: "Claude Lévi-Strauss"
-ala: "exoterica"
 tradiciones: ["[[Antropología y Sociología]]"]
 nacimiento: 1908
 muerte: 2009
@@ -17,9 +16,8 @@ datos_verificados: false
 
 | | |
 |---|---|
-| Ala | Exotérica |
 | Tradiciones | [Antropología y Sociología](../Tradiciones/Antropolog%C3%ADa%20y%20Sociolog%C3%ADa.md) |
-| Cruces con la otra ala | — |
+| Cruces | — |
 | Etiquetas | — |
 
 ## Obras en la biblioteca

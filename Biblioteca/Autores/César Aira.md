@@ -1,7 +1,6 @@
 ---
 tipo: autor
 nombre: "César Aira"
-ala: "exoterica"
 tradiciones: ["[[Literatura Argentina]]"]
 nacimiento: 1949
 origen: "Argentina"
@@ -16,9 +15,8 @@ datos_verificados: false
 
 | | |
 |---|---|
-| Ala | Exotérica |
 | Tradiciones | [Literatura Argentina](../Tradiciones/Literatura%20Argentina.md) |
-| Cruces con la otra ala | — |
+| Cruces | — |
 | Etiquetas | — |
 
 ## Obras en la biblioteca

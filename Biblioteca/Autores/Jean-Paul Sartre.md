@@ -1,7 +1,6 @@
 ---
 tipo: autor
 nombre: "Jean-Paul Sartre"
-ala: "exoterica"
 tradiciones: ["[[Existencialismo y Fenomenología]]", "[[Literatura del Siglo XX]]"]
 nacimiento: 1905
 muerte: 1980
@@ -17,9 +16,8 @@ datos_verificados: false
 
 | | |
 |---|---|
-| Ala | Exotérica |
 | Tradiciones | [Existencialismo y Fenomenología](../Tradiciones/Existencialismo%20y%20Fenomenolog%C3%ADa.md), [Literatura del Siglo XX](../Tradiciones/Literatura%20del%20Siglo%20XX.md) |
-| Cruces con la otra ala | — |
+| Cruces | — |
 | Etiquetas | — |
 
 ## Obras en la biblioteca

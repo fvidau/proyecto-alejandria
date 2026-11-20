@@ -1,7 +1,6 @@
 ---
 tipo: autor
 nombre: "Giovanni Boccaccio"
-ala: "exoterica"
 tradiciones: ["[[Literatura Medieval y Renacentista]]"]
 nacimiento: 1313
 muerte: 1375
@@ -17,9 +16,8 @@ datos_verificados: false
 
 | | |
 |---|---|
-| Ala | Exotérica |
 | Tradiciones | [Literatura Medieval y Renacentista](../Tradiciones/Literatura%20Medieval%20y%20Renacentista.md) |
-| Cruces con la otra ala | — |
+| Cruces | — |
 | Etiquetas | — |
 
 ## Obras en la biblioteca

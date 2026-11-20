@@ -1,7 +1,6 @@
 ---
 tipo: autor
 nombre: "Daniel Defoe"
-ala: "exoterica"
 tradiciones: ["[[Literatura de los Siglos XVII–XVIII]]"]
 nacimiento: 1660
 muerte: 1731
@@ -17,9 +16,8 @@ datos_verificados: false
 
 | | |
 |---|---|
-| Ala | Exotérica |
 | Tradiciones | [Literatura de los Siglos XVII–XVIII](../Tradiciones/Literatura%20de%20los%20Siglos%20XVII%E2%80%93XVIII.md) |
-| Cruces con la otra ala | — |
+| Cruces | — |
 | Etiquetas | — |
 
 ## Obras en la biblioteca

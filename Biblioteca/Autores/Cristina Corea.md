@@ -1,7 +1,6 @@
 ---
 tipo: autor
 nombre: "Cristina Corea"
-ala: "exoterica"
 tradiciones: ["[[Educación]]"]
 origen: "Argentina"
 datos_verificados: false
@@ -15,9 +14,8 @@ datos_verificados: false
 
 | | |
 |---|---|
-| Ala | Exotérica |
 | Tradiciones | [Educación](../Tradiciones/Educaci%C3%B3n.md) |
-| Cruces con la otra ala | — |
+| Cruces | — |
 | Etiquetas | — |
 
 ## Obras en la biblioteca

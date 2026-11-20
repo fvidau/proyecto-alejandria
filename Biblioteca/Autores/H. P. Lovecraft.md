@@ -1,7 +1,6 @@
 ---
 tipo: autor
 nombre: "H. P. Lovecraft"
-ala: "exoterica"
 tradiciones: ["[[Literatura del Siglo XX]]"]
 etiquetas: ["literatura-ocultista"]
 nacimiento: 1890
@@ -18,9 +17,8 @@ datos_verificados: false
 
 | | |
 |---|---|
-| Ala | Exotérica |
 | Tradiciones | [Literatura del Siglo XX](../Tradiciones/Literatura%20del%20Siglo%20XX.md) |
-| Cruces con la otra ala | — |
+| Cruces | — |
 | Etiquetas | literatura-ocultista |
 
 ## Obras en la biblioteca

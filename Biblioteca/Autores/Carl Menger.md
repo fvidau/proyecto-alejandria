@@ -1,7 +1,6 @@
 ---
 tipo: autor
 nombre: "Carl Menger"
-ala: "exoterica"
 tradiciones: ["[[Economía Política]]"]
 nacimiento: 1840
 muerte: 1921
@@ -17,9 +16,8 @@ datos_verificados: false
 
 | | |
 |---|---|
-| Ala | Exotérica |
 | Tradiciones | [Economía Política](../Tradiciones/Econom%C3%ADa%20Pol%C3%ADtica.md) |
-| Cruces con la otra ala | — |
+| Cruces | — |
 | Etiquetas | — |
 
 ## Obras en la biblioteca

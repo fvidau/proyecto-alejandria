@@ -1,7 +1,6 @@
 ---
 tipo: autor
 nombre: "Francisco de Quevedo"
-ala: "exoterica"
 tradiciones: ["[[Literatura de los Siglos XVII–XVIII]]", "[[Religión y Teología]]"]
 nacimiento: 1580
 muerte: 1645
@@ -17,9 +16,8 @@ datos_verificados: false
 
 | | |
 |---|---|
-| Ala | Exotérica |
 | Tradiciones | [Literatura de los Siglos XVII–XVIII](../Tradiciones/Literatura%20de%20los%20Siglos%20XVII%E2%80%93XVIII.md), [Religión y Teología](../Tradiciones/Religi%C3%B3n%20y%20Teolog%C3%ADa.md) |
-| Cruces con la otra ala | — |
+| Cruces | — |
 | Etiquetas | — |
 
 ## Obras en la biblioteca

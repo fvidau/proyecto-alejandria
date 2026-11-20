@@ -1,11 +1,10 @@
 ---
 tipo: tradicion
-ala: "esoterica"
 ---
 
 # Magia Ceremonial
 
-Ala Esotérica · Esoterismo
+Área: Esoterismo
 
 ## Autores
 

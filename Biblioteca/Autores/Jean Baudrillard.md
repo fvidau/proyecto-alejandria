@@ -1,7 +1,6 @@
 ---
 tipo: autor
 nombre: "Jean Baudrillard"
-ala: "exoterica"
 tradiciones: ["[[Filosofía Contemporánea]]"]
 nacimiento: 1929
 muerte: 2007
@@ -17,9 +16,8 @@ datos_verificados: false
 
 | | |
 |---|---|
-| Ala | Exotérica |
 | Tradiciones | [Filosofía Contemporánea](../Tradiciones/Filosof%C3%ADa%20Contempor%C3%A1nea.md) |
-| Cruces con la otra ala | — |
+| Cruces | — |
 | Etiquetas | — |
 
 ## Obras en la biblioteca

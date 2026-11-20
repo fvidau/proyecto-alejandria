@@ -1,7 +1,6 @@
 ---
 tipo: autor
 nombre: "René Guénon"
-ala: "esoterica"
 tradiciones: ["[[Hermetismo y Alquimia]]", "[[Tradicionalismo]]"]
 etiquetas: ["perennialismo"]
 nacimiento: 1886
@@ -18,9 +17,8 @@ datos_verificados: false
 
 | | |
 |---|---|
-| Ala | Esotérica |
 | Tradiciones | [Hermetismo y Alquimia](../Tradiciones/Hermetismo%20y%20Alquimia.md), [Tradicionalismo](../Tradiciones/Tradicionalismo.md) |
-| Cruces con la otra ala | — |
+| Cruces | — |
 | Etiquetas | perennialismo |
 
 ## Obras en la biblioteca

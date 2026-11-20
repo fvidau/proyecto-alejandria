@@ -1,11 +1,10 @@
 ---
 tipo: tradicion
-ala: "esoterica"
 ---
 
 # Tradicionalismo
 
-Ala Esotérica · Esoterismo
+Área: Esoterismo
 
 ## Autores
 

@@ -1,7 +1,6 @@
 ---
 tipo: autor
 nombre: "Conde de Saint Germain"
-ala: "esoterica"
 tradiciones: ["[[Nuevo Pensamiento y Nueva Era]]", "[[Hermetismo y Alquimia]]"]
 muerte: 1784
 origen: "Europa"
@@ -16,9 +15,8 @@ datos_verificados: false
 
 | | |
 |---|---|
-| Ala | Esotérica |
 | Tradiciones | [Nuevo Pensamiento y Nueva Era](../Tradiciones/Nuevo%20Pensamiento%20y%20Nueva%20Era.md), [Hermetismo y Alquimia](../Tradiciones/Hermetismo%20y%20Alquimia.md) |
-| Cruces con la otra ala | — |
+| Cruces | — |
 | Etiquetas | — |
 
 ## Obras en la biblioteca

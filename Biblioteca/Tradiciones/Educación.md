@@ -1,11 +1,10 @@
 ---
 tipo: tradicion
-ala: "exoterica"
 ---
 
 # Educación
 
-Ala Exotérica · Ciencia
+Área: Ciencia
 
 ## Autores
 

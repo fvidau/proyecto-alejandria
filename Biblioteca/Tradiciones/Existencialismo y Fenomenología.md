@@ -1,11 +1,10 @@
 ---
 tipo: tradicion
-ala: "exoterica"
 ---
 
 # Existencialismo y Fenomenología
 
-Ala Exotérica · Filosofía
+Área: Filosofía
 
 ## Autores
 

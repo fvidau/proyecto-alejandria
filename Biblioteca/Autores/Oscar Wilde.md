@@ -1,7 +1,6 @@
 ---
 tipo: autor
 nombre: "Oscar Wilde"
-ala: "exoterica"
 tradiciones: ["[[Filosofía Política]]", "[[Arte, Estética y Crítica]]", "[[Literatura del Siglo XIX]]", "[[Poesía]]"]
 nacimiento: 1854
 muerte: 1900
@@ -17,9 +16,8 @@ datos_verificados: false
 
 | | |
 |---|---|
-| Ala | Exotérica |
 | Tradiciones | [Filosofía Política](../Tradiciones/Filosof%C3%ADa%20Pol%C3%ADtica.md), [Arte, Estética y Crítica](../Tradiciones/Arte%2C%20Est%C3%A9tica%20y%20Cr%C3%ADtica.md), [Literatura del Siglo XIX](../Tradiciones/Literatura%20del%20Siglo%20XIX.md), [Poesía](../Tradiciones/Poes%C3%ADa.md) |
-| Cruces con la otra ala | — |
+| Cruces | — |
 | Etiquetas | — |
 
 ## Obras en la biblioteca

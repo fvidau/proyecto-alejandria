@@ -1,7 +1,6 @@
 ---
 tipo: autor
 nombre: "Jostein Gaarder"
-ala: "exoterica"
 tradiciones: ["[[Literatura del Siglo XX]]"]
 nacimiento: 1952
 origen: "Noruega"
@@ -16,9 +15,8 @@ datos_verificados: false
 
 | | |
 |---|---|
-| Ala | Exotérica |
 | Tradiciones | [Literatura del Siglo XX](../Tradiciones/Literatura%20del%20Siglo%20XX.md) |
-| Cruces con la otra ala | — |
+| Cruces | — |
 | Etiquetas | — |
 
 ## Obras en la biblioteca

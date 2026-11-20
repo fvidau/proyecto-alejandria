@@ -2,7 +2,6 @@
 tipo: obra
 titulo: "El contenido perdido y otros ensayos"
 autor: "[[Aleister Crowley]]"
-ala: "esoterica"
 tradiciones: ["[[Magia Ceremonial]]"]
 dominio_publico: "sin-verificar"
 lectura: "sin-leer"
@@ -14,9 +13,8 @@ lectura: "sin-leer"
 
 | | |
 |---|---|
-| Ala | Esotérica |
 | Tradiciones | [Magia Ceremonial](../Tradiciones/Magia%20Ceremonial.md) |
-| Cruces con la otra ala | — |
+| Cruces | — |
 | Etiquetas | — |
 | Estado | Sin destilar |
 

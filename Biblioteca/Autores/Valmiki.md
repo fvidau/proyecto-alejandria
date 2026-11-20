@@ -1,7 +1,6 @@
 ---
 tipo: autor
 nombre: "Valmiki"
-ala: "exoterica"
 tradiciones: ["[[Textos Sagrados]]", "[[Literatura Oriental]]"]
 origen: "India"
 datos_verificados: false
@@ -15,9 +14,8 @@ datos_verificados: false
 
 | | |
 |---|---|
-| Ala | Exotérica |
 | Tradiciones | [Textos Sagrados](../Tradiciones/Textos%20Sagrados.md), [Literatura Oriental](../Tradiciones/Literatura%20Oriental.md) |
-| Cruces con la otra ala | — |
+| Cruces | — |
 | Etiquetas | — |
 
 ## Obras en la biblioteca

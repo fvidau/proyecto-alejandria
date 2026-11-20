@@ -1,7 +1,6 @@
 ---
 tipo: autor
 nombre: "Ayn Rand"
-ala: "exoterica"
 tradiciones: ["[[Filosofía Política]]", "[[Arte, Estética y Crítica]]", "[[Literatura del Siglo XX]]"]
 nacimiento: 1905
 muerte: 1982
@@ -17,9 +16,8 @@ datos_verificados: false
 
 | | |
 |---|---|
-| Ala | Exotérica |
 | Tradiciones | [Filosofía Política](../Tradiciones/Filosof%C3%ADa%20Pol%C3%ADtica.md), [Arte, Estética y Crítica](../Tradiciones/Arte%2C%20Est%C3%A9tica%20y%20Cr%C3%ADtica.md), [Literatura del Siglo XX](../Tradiciones/Literatura%20del%20Siglo%20XX.md) |
-| Cruces con la otra ala | — |
+| Cruces | — |
 | Etiquetas | — |
 
 ## Obras en la biblioteca

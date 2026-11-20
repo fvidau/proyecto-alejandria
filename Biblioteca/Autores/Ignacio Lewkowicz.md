@@ -1,7 +1,6 @@
 ---
 tipo: autor
 nombre: "Ignacio Lewkowicz"
-ala: "exoterica"
 tradiciones: ["[[Educación]]", "[[Filosofía Argentina]]"]
 nacimiento: 1961
 muerte: 2004
@@ -17,9 +16,8 @@ datos_verificados: false
 
 | | |
 |---|---|
-| Ala | Exotérica |
 | Tradiciones | [Educación](../Tradiciones/Educaci%C3%B3n.md), [Filosofía Argentina](../Tradiciones/Filosof%C3%ADa%20Argentina.md) |
-| Cruces con la otra ala | — |
+| Cruces | — |
 | Etiquetas | — |
 
 ## Obras en la biblioteca

@@ -1,11 +1,10 @@
 ---
 tipo: tradicion
-ala: "esoterica"
 ---
 
 # Teosofía
 
-Ala Esotérica · Esoterismo
+Área: Esoterismo
 
 ## Autores
 
@@ -15,8 +14,8 @@ Ala Esotérica · Esoterismo
 | [Franz Hartmann](../Autores/Franz%20Hartmann.md) | 1838 – 1912 | Alemania |
 | [Alfred Percy Sinnett](../Autores/Alfred%20Percy%20Sinnett.md) | 1840 – 1921 | Inglaterra |
 | [Annie Besant](../Autores/Annie%20Besant.md) | 1847 – 1933 | Inglaterra |
-| [William Quan Judge](../Autores/William%20Quan%20Judge.md) | 1851 – 1896 | Irlanda / Estados Unidos |
 | [Mabel Collins](../Autores/Mabel%20Collins.md) | 1851 – 1927 | Inglaterra |
+| [William Quan Judge](../Autores/William%20Quan%20Judge.md) | 1851 – 1896 | Irlanda / Estados Unidos |
 | [Charles W. Leadbeater](../Autores/Charles%20W.%20Leadbeater.md) | 1854 – 1934 | Inglaterra |
 | [Mario Roso de Luna](../Autores/Mario%20Roso%20de%20Luna.md) | 1872 – 1931 | España |
 | [C. Jinarajadasa](../Autores/C.%20Jinarajadasa.md) | 1875 – 1953 | Sri Lanka |
@@ -68,7 +67,7 @@ Ala Esotérica · Esoterismo
 - [De Sevilla al Yucatan](../Obras/Mario%20Roso%20de%20Luna%20-%20De%20Sevilla%20al%20Yucatan.md)
 - [De gentes del otro mundo](../Obras/Mario%20Roso%20de%20Luna%20-%20De%20gentes%20del%20otro%20mundo.md)
 - [El Tesoro de los Lagos de Somiedo](../Obras/Mario%20Roso%20de%20Luna%20-%20El%20Tesoro%20de%20los%20Lagos%20de%20Somiedo.md)
-- [El velo de Isis](../Obras/Mario%20Roso%20de%20Luna%20-%20El%20velo%20de%20Isis.md)
+- [El velo de Isis. Las mil y una noches ocultistas](../Obras/Mario%20Roso%20de%20Luna%20-%20El%20velo%20de%20Isis.md)
 - [La Esfinge](../Obras/Mario%20Roso%20de%20Luna%20-%20La%20Esfinge.md)
 - [Libro que mata la muerte](../Obras/Mario%20Roso%20de%20Luna%20-%20Libro%20que%20mata%20la%20muerte.md)
 - [Simbologia Arcaica](../Obras/Mario%20Roso%20de%20Luna%20-%20Simbologia%20Arcaica.md)

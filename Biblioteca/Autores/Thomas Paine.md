@@ -1,7 +1,6 @@
 ---
 tipo: autor
 nombre: "Thomas Paine"
-ala: "exoterica"
 tradiciones: ["[[Filosofía Política]]"]
 nacimiento: 1737
 muerte: 1809
@@ -17,9 +16,8 @@ datos_verificados: false
 
 | | |
 |---|---|
-| Ala | Exotérica |
 | Tradiciones | [Filosofía Política](../Tradiciones/Filosof%C3%ADa%20Pol%C3%ADtica.md) |
-| Cruces con la otra ala | — |
+| Cruces | — |
 | Etiquetas | — |
 
 ## Obras en la biblioteca

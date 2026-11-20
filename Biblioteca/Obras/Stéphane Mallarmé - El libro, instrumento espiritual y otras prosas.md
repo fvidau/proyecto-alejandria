@@ -2,7 +2,6 @@
 tipo: obra
 titulo: "El libro, instrumento espiritual y otras prosas"
 autor: "[[Stéphane Mallarmé]]"
-ala: "exoterica"
 tradiciones: ["[[Poesía]]"]
 dominio_publico: "sin-verificar"
 lectura: "sin-leer"
@@ -14,9 +13,8 @@ lectura: "sin-leer"
 
 | | |
 |---|---|
-| Ala | Exotérica |
 | Tradiciones | [Poesía](../Tradiciones/Poes%C3%ADa.md) |
-| Cruces con la otra ala | — |
+| Cruces | — |
 | Etiquetas | — |
 | Estado | Sin destilar |
 

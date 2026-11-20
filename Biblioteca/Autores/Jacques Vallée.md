@@ -1,7 +1,6 @@
 ---
 tipo: autor
 nombre: "Jacques Vallée"
-ala: "exoterica"
 tradiciones: ["[[Ciencias (otras)]]"]
 nacimiento: 1939
 origen: "Francia / Estados Unidos"
@@ -16,9 +15,8 @@ datos_verificados: false
 
 | | |
 |---|---|
-| Ala | Exotérica |
 | Tradiciones | [Ciencias (otras)](../Tradiciones/Ciencias%20%28otras%29.md) |
-| Cruces con la otra ala | — |
+| Cruces | — |
 | Etiquetas | — |
 
 ## Obras en la biblioteca

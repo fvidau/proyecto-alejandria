@@ -2,7 +2,6 @@
 tipo: obra
 titulo: "La bruja"
 autor: "[[Jules Michelet]]"
-ala: "exoterica"
 tradiciones: ["[[Historia Medieval y Moderna]]"]
 puente_con: ["[[Magia Ceremonial]]"]
 dominio_publico: "sin-verificar"
@@ -15,9 +14,8 @@ lectura: "sin-leer"
 
 | | |
 |---|---|
-| Ala | Exotérica |
 | Tradiciones | [Historia Medieval y Moderna](../Tradiciones/Historia%20Medieval%20y%20Moderna.md) |
-| Cruces con la otra ala | [Magia Ceremonial](../Tradiciones/Magia%20Ceremonial.md) |
+| Cruces | [Magia Ceremonial](../Tradiciones/Magia%20Ceremonial.md) |
 | Etiquetas | — |
 | Estado | Sin destilar |
 

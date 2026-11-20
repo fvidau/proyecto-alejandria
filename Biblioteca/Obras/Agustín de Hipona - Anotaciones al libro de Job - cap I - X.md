@@ -2,7 +2,6 @@
 tipo: obra
 titulo: "Anotaciones al libro de Job - cap I - X"
 autor: "[[Agustín de Hipona]]"
-ala: "exoterica"
 tradiciones: ["[[Filosofía Medieval y Renacentista]]"]
 dominio_publico: "sin-verificar"
 lectura: "sin-leer"
@@ -14,9 +13,8 @@ lectura: "sin-leer"
 
 | | |
 |---|---|
-| Ala | Exotérica |
 | Tradiciones | [Filosofía Medieval y Renacentista](../Tradiciones/Filosof%C3%ADa%20Medieval%20y%20Renacentista.md) |
-| Cruces con la otra ala | — |
+| Cruces | — |
 | Etiquetas | — |
 | Estado | Sin destilar |
 

@@ -1,7 +1,6 @@
 ---
 tipo: autor
 nombre: "Arturo Reghini"
-ala: "esoterica"
 tradiciones: ["[[Masonería]]"]
 nacimiento: 1878
 muerte: 1946
@@ -17,9 +16,8 @@ datos_verificados: false
 
 | | |
 |---|---|
-| Ala | Esotérica |
 | Tradiciones | [Masonería](../Tradiciones/Masoner%C3%ADa.md) |
-| Cruces con la otra ala | — |
+| Cruces | — |
 | Etiquetas | — |
 
 ## Obras en la biblioteca

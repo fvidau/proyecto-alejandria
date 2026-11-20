@@ -1,11 +1,10 @@
 ---
 tipo: tradicion
-ala: "exoterica"
 ---
 
 # Filosofía Contemporánea
 
-Ala Exotérica · Filosofía
+Área: Filosofía
 
 ## Autores
 

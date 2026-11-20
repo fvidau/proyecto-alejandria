@@ -1,7 +1,6 @@
 ---
 tipo: autor
 nombre: "Louis-Claude de Saint-Martin"
-ala: "esoterica"
 tradiciones: ["[[Martinismo]]"]
 nacimiento: 1743
 muerte: 1803
@@ -17,9 +16,8 @@ datos_verificados: false
 
 | | |
 |---|---|
-| Ala | Esotérica |
 | Tradiciones | [Martinismo](../Tradiciones/Martinismo.md) |
-| Cruces con la otra ala | — |
+| Cruces | — |
 | Etiquetas | — |
 
 ## Obras en la biblioteca

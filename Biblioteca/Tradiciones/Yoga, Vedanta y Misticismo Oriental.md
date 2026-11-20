@@ -1,11 +1,10 @@
 ---
 tipo: tradicion
-ala: "esoterica"
 ---
 
 # Yoga, Vedanta y Misticismo Oriental
 
-Ala Esotérica · Esoterismo
+Área: Esoterismo
 
 ## Autores
 

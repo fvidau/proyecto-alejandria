@@ -1,7 +1,6 @@
 ---
 tipo: autor
 nombre: "Fernando Pessoa"
-ala: "exoterica"
 tradiciones: ["[[Literatura del Siglo XX]]"]
 puente_con: ["[[Rosacrucismo]]"]
 etiquetas: ["literatura-ocultista"]
@@ -19,9 +18,8 @@ datos_verificados: false
 
 | | |
 |---|---|
-| Ala | Exotérica |
 | Tradiciones | [Literatura del Siglo XX](../Tradiciones/Literatura%20del%20Siglo%20XX.md) |
-| Cruces con la otra ala | [Rosacrucismo](../Tradiciones/Rosacrucismo.md) |
+| Cruces | [Rosacrucismo](../Tradiciones/Rosacrucismo.md) |
 | Etiquetas | literatura-ocultista |
 
 ## Obras en la biblioteca

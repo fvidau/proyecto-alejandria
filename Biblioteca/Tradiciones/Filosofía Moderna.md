@@ -1,11 +1,10 @@
 ---
 tipo: tradicion
-ala: "exoterica"
 ---
 
 # Filosofía Moderna
 
-Ala Exotérica · Filosofía
+Área: Filosofía
 
 ## Autores
 
@@ -14,8 +13,8 @@ Ala Exotérica · Filosofía
 | [Michel de Montaigne](../Autores/Michel%20de%20Montaigne.md) | 1533 – 1592 | Francia |
 | [Francis Bacon](../Autores/Francis%20Bacon.md) | 1561 – 1626 | Inglaterra |
 | [René Descartes](../Autores/Ren%C3%A9%20Descartes.md) | 1596 – 1650 | Francia |
-| [John Locke](../Autores/John%20Locke.md) | 1632 – 1704 | Inglaterra |
 | [Baruch Spinoza](../Autores/Baruch%20Spinoza.md) | 1632 – 1677 | Países Bajos |
+| [John Locke](../Autores/John%20Locke.md) | 1632 – 1704 | Inglaterra |
 | [Gottfried Wilhelm Leibniz](../Autores/Gottfried%20Wilhelm%20Leibniz.md) | 1646 – 1716 | Alemania |
 | [George Berkeley](../Autores/George%20Berkeley.md) | 1685 – 1753 | Irlanda |
 | [Voltaire](../Autores/Voltaire.md) | 1694 – 1778 | Francia |

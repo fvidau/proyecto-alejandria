@@ -1,7 +1,6 @@
 ---
 tipo: autor
 nombre: "Plutarco"
-ala: "exoterica"
 tradiciones: ["[[Historia Antigua]]", "[[Mitología y Simbolismo]]"]
 nacimiento: 46
 muerte: 120
@@ -17,9 +16,8 @@ datos_verificados: false
 
 | | |
 |---|---|
-| Ala | Exotérica |
 | Tradiciones | [Historia Antigua](../Tradiciones/Historia%20Antigua.md), [Mitología y Simbolismo](../Tradiciones/Mitolog%C3%ADa%20y%20Simbolismo.md) |
-| Cruces con la otra ala | — |
+| Cruces | — |
 | Etiquetas | — |
 
 ## Obras en la biblioteca

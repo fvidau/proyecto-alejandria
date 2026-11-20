@@ -1,19 +1,18 @@
 ---
 tipo: tradicion
-ala: "esoterica"
 ---
 
 # Chamanismo y Nagualismo
 
-Ala Esotérica · Esoterismo
+Área: Esoterismo
 
 ## Autores
 
 | Autor | Vida | Origen |
 |---|---|---|
 | [Carlos Castaneda](../Autores/Carlos%20Castaneda.md) | 1925 – 1998 | Perú / Estados Unidos |
-| [Florinda Donner](../Autores/Florinda%20Donner.md) | — | Venezuela / Estados Unidos |
 | [Armando Torres](../Autores/Armando%20Torres.md) | — | México |
+| [Florinda Donner](../Autores/Florinda%20Donner.md) | — | Venezuela / Estados Unidos |
 
 ## Obras
 

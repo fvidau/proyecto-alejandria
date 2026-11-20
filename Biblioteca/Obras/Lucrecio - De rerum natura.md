@@ -2,7 +2,6 @@
 tipo: obra
 titulo: "De rerum natura"
 autor: "[[Lucrecio]]"
-ala: "exoterica"
 tradiciones: ["[[Filosofía Antigua]]"]
 dominio_publico: "sin-verificar"
 lectura: "sin-leer"
@@ -14,9 +13,8 @@ lectura: "sin-leer"
 
 | | |
 |---|---|
-| Ala | Exotérica |
 | Tradiciones | [Filosofía Antigua](../Tradiciones/Filosof%C3%ADa%20Antigua.md) |
-| Cruces con la otra ala | — |
+| Cruces | — |
 | Etiquetas | — |
 | Estado | Sin destilar |
 

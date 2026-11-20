@@ -1,11 +1,10 @@
 ---
 tipo: tradicion
-ala: "esoterica"
 ---
 
 # Cuarto Camino
 
-Ala Esotérica · Esoterismo
+Área: Esoterismo
 
 ## Autores
 

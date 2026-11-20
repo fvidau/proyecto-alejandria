@@ -1,7 +1,6 @@
 ---
 tipo: autor
 nombre: "Giordano Bruno"
-ala: "esoterica"
 tradiciones: ["[[Hermetismo y Alquimia]]"]
 puente_con: ["[[Filosofía Medieval y Renacentista]]"]
 nacimiento: 1548
@@ -18,9 +17,8 @@ datos_verificados: false
 
 | | |
 |---|---|
-| Ala | Esotérica |
 | Tradiciones | [Hermetismo y Alquimia](../Tradiciones/Hermetismo%20y%20Alquimia.md) |
-| Cruces con la otra ala | [Filosofía Medieval y Renacentista](../Tradiciones/Filosof%C3%ADa%20Medieval%20y%20Renacentista.md) |
+| Cruces | [Filosofía Medieval y Renacentista](../Tradiciones/Filosof%C3%ADa%20Medieval%20y%20Renacentista.md) |
 | Etiquetas | — |
 
 ## Obras en la biblioteca

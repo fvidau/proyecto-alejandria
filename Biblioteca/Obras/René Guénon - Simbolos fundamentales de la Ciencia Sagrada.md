@@ -2,7 +2,6 @@
 tipo: obra
 titulo: "Simbolos fundamentales de la Ciencia Sagrada"
 autor: "[[René Guénon]]"
-ala: "esoterica"
 tradiciones: ["[[Hermetismo y Alquimia]]"]
 etiquetas: ["perennialismo"]
 dominio_publico: "sin-verificar"
@@ -15,9 +14,8 @@ lectura: "sin-leer"
 
 | | |
 |---|---|
-| Ala | Esotérica |
 | Tradiciones | [Hermetismo y Alquimia](../Tradiciones/Hermetismo%20y%20Alquimia.md) |
-| Cruces con la otra ala | — |
+| Cruces | — |
 | Etiquetas | perennialismo |
 | Estado | Sin destilar |
 

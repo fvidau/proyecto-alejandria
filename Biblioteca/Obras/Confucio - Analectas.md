@@ -2,7 +2,6 @@
 tipo: obra
 titulo: "Analectas"
 autor: "[[Confucio]]"
-ala: "exoterica"
 tradiciones: ["[[Pensamiento Oriental]]"]
 dominio_publico: "sin-verificar"
 lectura: "sin-leer"
@@ -14,9 +13,8 @@ lectura: "sin-leer"
 
 | | |
 |---|---|
-| Ala | Exotérica |
 | Tradiciones | [Pensamiento Oriental](../Tradiciones/Pensamiento%20Oriental.md) |
-| Cruces con la otra ala | — |
+| Cruces | — |
 | Etiquetas | — |
 | Estado | Sin destilar |
 

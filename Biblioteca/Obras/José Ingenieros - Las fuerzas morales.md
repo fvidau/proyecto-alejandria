@@ -2,7 +2,6 @@
 tipo: obra
 titulo: "Las fuerzas morales"
 autor: "[[José Ingenieros]]"
-ala: "exoterica"
 tradiciones: ["[[Filosofía Argentina]]"]
 dominio_publico: "sin-verificar"
 lectura: "sin-leer"
@@ -14,9 +13,8 @@ lectura: "sin-leer"
 
 | | |
 |---|---|
-| Ala | Exotérica |
 | Tradiciones | [Filosofía Argentina](../Tradiciones/Filosof%C3%ADa%20Argentina.md) |
-| Cruces con la otra ala | — |
+| Cruces | — |
 | Etiquetas | — |
 | Estado | Sin destilar |
 

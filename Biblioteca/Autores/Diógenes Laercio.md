@@ -1,7 +1,6 @@
 ---
 tipo: autor
 nombre: "Diógenes Laercio"
-ala: "exoterica"
 tradiciones: ["[[Historia Antigua]]", "[[Filosofía Antigua]]"]
 origen: "Grecia"
 datos_verificados: false
@@ -15,9 +14,8 @@ datos_verificados: false
 
 | | |
 |---|---|
-| Ala | Exotérica |
 | Tradiciones | [Historia Antigua](../Tradiciones/Historia%20Antigua.md), [Filosofía Antigua](../Tradiciones/Filosof%C3%ADa%20Antigua.md) |
-| Cruces con la otra ala | — |
+| Cruces | — |
 | Etiquetas | — |
 
 ## Obras en la biblioteca

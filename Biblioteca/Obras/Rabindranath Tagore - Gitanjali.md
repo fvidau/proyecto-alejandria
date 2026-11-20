@@ -2,7 +2,6 @@
 tipo: obra
 titulo: "Gitanjali"
 autor: "[[Rabindranath Tagore]]"
-ala: "exoterica"
 tradiciones: ["[[Literatura Oriental]]"]
 dominio_publico: "sin-verificar"
 lectura: "sin-leer"
@@ -14,9 +13,8 @@ lectura: "sin-leer"
 
 | | |
 |---|---|
-| Ala | Exotérica |
 | Tradiciones | [Literatura Oriental](../Tradiciones/Literatura%20Oriental.md) |
-| Cruces con la otra ala | — |
+| Cruces | — |
 | Etiquetas | — |
 | Estado | Sin destilar |
 

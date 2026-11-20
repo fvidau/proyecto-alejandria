@@ -1,7 +1,6 @@
 ---
 tipo: autor
 nombre: "Aurelio de Santos Otero"
-ala: "esoterica"
 tradiciones: ["[[Gnosticismo y Mística Cristiana]]"]
 origen: "España"
 datos_verificados: false
@@ -15,9 +14,8 @@ datos_verificados: false
 
 | | |
 |---|---|
-| Ala | Esotérica |
 | Tradiciones | [Gnosticismo y Mística Cristiana](../Tradiciones/Gnosticismo%20y%20M%C3%ADstica%20Cristiana.md) |
-| Cruces con la otra ala | — |
+| Cruces | — |
 | Etiquetas | — |
 
 ## Obras en la biblioteca

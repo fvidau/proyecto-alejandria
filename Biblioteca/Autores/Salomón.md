@@ -1,7 +1,6 @@
 ---
 tipo: autor
 nombre: "Salomón"
-ala: "puente"
 tradiciones: ["[[Textos Sagrados]]"]
 origen: "Israel"
 datos_verificados: false
@@ -15,9 +14,8 @@ datos_verificados: false
 
 | | |
 |---|---|
-| Ala | Puente |
 | Tradiciones | [Textos Sagrados](../Tradiciones/Textos%20Sagrados.md) |
-| Cruces con la otra ala | — |
+| Cruces | — |
 | Etiquetas | — |
 
 ## Obras en la biblioteca

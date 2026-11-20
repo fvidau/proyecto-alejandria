@@ -1,18 +1,17 @@
 ---
 tipo: tradicion
-ala: "puente"
 ---
 
 # Textos Sagrados
 
-Ala Puente · Puente
+Área: Textos Sagrados y Mitología
 
 ## Autores
 
 | Autor | Vida | Origen |
 |---|---|---|
-| [Valmiki](../Autores/Valmiki.md) | — | India |
 | [Salomón](../Autores/Salom%C3%B3n.md) | — | Israel |
+| [Valmiki](../Autores/Valmiki.md) | — | India |
 
 ## Obras
 

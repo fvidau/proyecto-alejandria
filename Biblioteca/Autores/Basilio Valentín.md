@@ -1,7 +1,6 @@
 ---
 tipo: autor
 nombre: "Basilio Valentín"
-ala: "esoterica"
 tradiciones: ["[[Hermetismo y Alquimia]]"]
 origen: "Alemania"
 datos_verificados: false
@@ -15,9 +14,8 @@ datos_verificados: false
 
 | | |
 |---|---|
-| Ala | Esotérica |
 | Tradiciones | [Hermetismo y Alquimia](../Tradiciones/Hermetismo%20y%20Alquimia.md) |
-| Cruces con la otra ala | — |
+| Cruces | — |
 | Etiquetas | — |
 
 ## Obras en la biblioteca

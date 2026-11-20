@@ -2,7 +2,6 @@
 tipo: obra
 titulo: "Relatos de Belcebù a su nieto"
 autor: "[[G. I. Gurdjieff]]"
-ala: "esoterica"
 tradiciones: ["[[Cuarto Camino]]"]
 dominio_publico: "sin-verificar"
 lectura: "sin-leer"
@@ -14,9 +13,8 @@ lectura: "sin-leer"
 
 | | |
 |---|---|
-| Ala | Esotérica |
 | Tradiciones | [Cuarto Camino](../Tradiciones/Cuarto%20Camino.md) |
-| Cruces con la otra ala | — |
+| Cruces | — |
 | Etiquetas | — |
 | Estado | Sin destilar |
 

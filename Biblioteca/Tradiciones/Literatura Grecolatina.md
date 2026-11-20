@@ -1,11 +1,10 @@
 ---
 tipo: tradicion
-ala: "exoterica"
 ---
 
 # Literatura Grecolatina
 
-Ala Exotérica · Literatura
+Área: Literatura
 
 ## Autores
 
@@ -20,8 +19,8 @@ Ala Exotérica · Literatura
 | [Horacio](../Autores/Horacio.md) | 65 a. C. – 8 a. C. | Roma |
 | [Ovidio](../Autores/Ovidio.md) | 43 a. C. – 17 | Roma |
 | [Lucano](../Autores/Lucano.md) | 39 – 65 | Roma |
-| [Homero](../Autores/Homero.md) | — | Grecia |
 | [Hesíodo](../Autores/Hes%C3%ADodo.md) | — | Grecia |
+| [Homero](../Autores/Homero.md) | — | Grecia |
 
 ## Obras
 

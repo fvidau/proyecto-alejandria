@@ -1,11 +1,10 @@
 ---
 tipo: tradicion
-ala: "exoterica"
 ---
 
 # Literatura Latinoamericana
 
-Ala Exotérica · Literatura
+Área: Literatura
 
 ## Autores
 

@@ -1,7 +1,6 @@
 ---
 tipo: autor
 nombre: "Arturo Jauretche"
-ala: "exoterica"
 tradiciones: ["[[Historia Argentina]]"]
 nacimiento: 1901
 muerte: 1974
@@ -17,9 +16,8 @@ datos_verificados: false
 
 | | |
 |---|---|
-| Ala | Exotérica |
 | Tradiciones | [Historia Argentina](../Tradiciones/Historia%20Argentina.md) |
-| Cruces con la otra ala | — |
+| Cruces | — |
 | Etiquetas | — |
 
 ## Obras en la biblioteca

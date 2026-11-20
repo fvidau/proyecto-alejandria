@@ -1,7 +1,6 @@
 ---
 tipo: autor
 nombre: "Günter Grass"
-ala: "exoterica"
 tradiciones: ["[[Literatura del Siglo XX]]"]
 nacimiento: 1927
 muerte: 2015
@@ -17,9 +16,8 @@ datos_verificados: false
 
 | | |
 |---|---|
-| Ala | Exotérica |
 | Tradiciones | [Literatura del Siglo XX](../Tradiciones/Literatura%20del%20Siglo%20XX.md) |
-| Cruces con la otra ala | — |
+| Cruces | — |
 | Etiquetas | — |
 
 ## Obras en la biblioteca
