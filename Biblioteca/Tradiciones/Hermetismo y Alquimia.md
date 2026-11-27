@@ -58,7 +58,6 @@ tipo: tradicion
 - [Filosofia Oculta](../Obras/Heinrich%20Cornelius%20Agrippa%20-%20Filosofia%20Oculta.md)
 - [Corpus Hermeticum](../Obras/Hermes%20Trismegisto%20-%20Corpus%20Hermeticum.md)
 - [La Tabla de Esmeralda (Hortulano, Fulcanelli)](../Obras/Hermes%20Trismegisto%20-%20La%20Tabla%20de%20Esmeralda%20%28Hortulano%2C%20Fulcanelli%29.md)
-- [Tabla Esmeralda](../Obras/Hermes%20Trismegisto%20-%20Tabla%20Esmeralda.md)
 - [Vida Pitagorica - Protreptico (Gredos)](../Obras/J%C3%A1mblico%20-%20Vida%20Pitagorica%20-%20Protreptico%20%28Gredos%29.md)
 - [Sobre el amor (comentarios al Banquete de Platon)](../Obras/Marsilio%20Ficino%20-%20Sobre%20el%20amor%20%28comentarios%20al%20Banquete%20de%20Platon%29.md)
 - [El libro dorado de abraham](../Obras/Nicol%C3%A1s%20Flamel%20-%20El%20libro%20dorado%20de%20abraham.md)

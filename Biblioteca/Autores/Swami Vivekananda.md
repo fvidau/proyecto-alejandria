@@ -24,4 +24,3 @@ datos_verificados: false
 
 - [Aforismos del Yoga de Patanjali](../Obras/Swami%20Vivekananda%20-%20Aforismos%20del%20Yoga%20de%20Patanjali.md)
 - [Raja Yoga](../Obras/Swami%20Vivekananda%20-%20Raja%20Yoga.md)
-- [Yoga Sutras de patanjali](../Obras/Swami%20Vivekananda%20-%20Yoga%20Sutras%20de%20patanjali.md)

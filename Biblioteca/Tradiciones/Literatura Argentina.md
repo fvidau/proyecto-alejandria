@@ -49,7 +49,6 @@ tipo: tradicion
 - [Poesia completa](../Obras/Hugo%20Mujica%20-%20Poesia%20completa.md)
 - [Todo esta al otro lado de la noche](../Obras/Hugo%20Mujica%20-%20Todo%20esta%20al%20otro%20lado%20de%20la%20noche.md)
 - [poesia](../Obras/Hugo%20Mujica%20-%20poesia.md)
-- [poesia(i)](../Obras/Hugo%20Mujica%20-%20poesia%28i%29.md)
 - [El informe de Brodie](../Obras/Jorge%20Luis%20Borges%20-%20El%20informe%20de%20Brodie.md)
 - [El jardin de los senderos que se bifurcan](../Obras/Jorge%20Luis%20Borges%20-%20El%20jardin%20de%20los%20senderos%20que%20se%20bifurcan.md)
 - [El libro de arena](../Obras/Jorge%20Luis%20Borges%20-%20El%20libro%20de%20arena.md)

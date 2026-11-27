@@ -52,7 +52,7 @@ Cuando el creador pida destilar una obra:
 1. Partir de una nota de `Ideas/` o de una serie de `Series/`.
 2. Redactar desde las fichas, con la plantilla del formato (`00 Sistema/Plantillas/`).
 3. Respetar [[Voz y estilo]] (tono, estándares de redes y nivel de profundidad según el destino) y [[Público]].
-4. Material del servicio (tradiciones y recorridos): [[Plantilla - Documento de estudio]], en `30 Academia/`.
+4. Material del servicio (tradiciones y recorridos): [[Plantilla - Documento de estudio]], en `30 Academia/`. La materia prima sale de [[NotebookLM - Documento de estudio]] (varias obras en un notebook) más las fichas de cada obra.
 5. Dejar la pieza en `20 Contenido/Piezas/` con `estado: revision`. El creador revisa y publica.
 6. Imágenes y plantillas de cada pieza: `20 Contenido/Piezas/Recursos/<obra>/`.
 7. Al publicar: `estado: publicada`, y agregar la pieza a `usada_en` de cada obra fuente.

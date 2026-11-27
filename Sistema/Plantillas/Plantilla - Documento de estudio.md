@@ -10,7 +10,7 @@ citas_verificadas: false
 
 # {{title}}
 
-<!-- Material del servicio (nivel «Formar» en [[Voz y estilo]]): el desarrollo largo de una tradición o de un recorrido. Se arma desde fichas destiladas; nada que no esté en una ficha o en una fuente citada. -->
+<!-- Material del servicio (nivel «Formar» en [[Voz y estilo]]): el desarrollo largo de una tradición o de un recorrido. Se arma desde fichas destiladas y la salida de [[NotebookLM - Documento de estudio]]; nada que no esté en una ficha o en una fuente citada. -->
 
 ## Presentación
 <!-- Qué se estudia, para quién es y qué va a poder hacer el lector al terminar -->

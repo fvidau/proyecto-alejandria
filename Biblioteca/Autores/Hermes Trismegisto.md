@@ -22,4 +22,3 @@ datos_verificados: false
 
 - [Corpus Hermeticum](../Obras/Hermes%20Trismegisto%20-%20Corpus%20Hermeticum.md)
 - [La Tabla de Esmeralda (Hortulano, Fulcanelli)](../Obras/Hermes%20Trismegisto%20-%20La%20Tabla%20de%20Esmeralda%20%28Hortulano%2C%20Fulcanelli%29.md)
-- [Tabla Esmeralda](../Obras/Hermes%20Trismegisto%20-%20Tabla%20Esmeralda.md)

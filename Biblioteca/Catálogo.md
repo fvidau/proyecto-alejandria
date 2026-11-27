@@ -1,6 +1,6 @@
 # Catálogo de la Biblioteca
 
-848 obras · 381 autores · 55 tradiciones
+839 obras · 381 autores · 55 tradiciones
 
 Las fechas y el origen de los autores están en revisión.
 
@@ -32,8 +32,8 @@ Las fechas y el origen de los autores están en revisión.
 | [Chamanismo y Nagualismo](Tradiciones/Chamanismo%20y%20Nagualismo.md) | 3 | 15 |
 | [Cuarto Camino](Tradiciones/Cuarto%20Camino.md) | 2 | 5 |
 | [Cábala](Tradiciones/C%C3%A1bala.md) | 4 | 9 |
-| [Gnosticismo y Mística Cristiana](Tradiciones/Gnosticismo%20y%20M%C3%ADstica%20Cristiana.md) | 10 | 27 |
-| [Hermetismo y Alquimia](Tradiciones/Hermetismo%20y%20Alquimia.md) | 18 | 48 |
+| [Gnosticismo y Mística Cristiana](Tradiciones/Gnosticismo%20y%20M%C3%ADstica%20Cristiana.md) | 10 | 25 |
+| [Hermetismo y Alquimia](Tradiciones/Hermetismo%20y%20Alquimia.md) | 18 | 47 |
 | [Islam Esotérico](Tradiciones/Islam%20Esot%C3%A9rico.md) | 5 | 5 |
 | [Magia Ceremonial](Tradiciones/Magia%20Ceremonial.md) | 6 | 21 |
 | [Martinismo](Tradiciones/Martinismo.md) | 2 | 4 |
@@ -44,7 +44,7 @@ Las fechas y el origen de los autores están en revisión.
 | [Tarot](Tradiciones/Tarot.md) | 2 | 2 |
 | [Teosofía](Tradiciones/Teosof%C3%ADa.md) | 12 | 55 |
 | [Tradicionalismo](Tradiciones/Tradicionalismo.md) | 4 | 18 |
-| [Yoga, Vedanta y Misticismo Oriental](Tradiciones/Yoga%2C%20Vedanta%20y%20Misticismo%20Oriental.md) | 12 | 24 |
+| [Yoga, Vedanta y Misticismo Oriental](Tradiciones/Yoga%2C%20Vedanta%20y%20Misticismo%20Oriental.md) | 12 | 22 |
 
 ### Filosofía
 
@@ -58,7 +58,7 @@ Las fechas y el origen de los autores están en revisión.
 | [Filosofía Medieval y Renacentista](Tradiciones/Filosof%C3%ADa%20Medieval%20y%20Renacentista.md) | 7 | 17 |
 | [Filosofía Moderna](Tradiciones/Filosof%C3%ADa%20Moderna.md) | 11 | 20 |
 | [Filosofía Política](Tradiciones/Filosof%C3%ADa%20Pol%C3%ADtica.md) | 32 | 55 |
-| [Filosofía del Siglo XIX](Tradiciones/Filosof%C3%ADa%20del%20Siglo%20XIX.md) | 7 | 38 |
+| [Filosofía del Siglo XIX](Tradiciones/Filosof%C3%ADa%20del%20Siglo%20XIX.md) | 7 | 37 |
 | [Pensamiento Oriental](Tradiciones/Pensamiento%20Oriental.md) | 2 | 2 |
 
 ### Historia
@@ -71,19 +71,19 @@ Las fechas y el origen de los autores están en revisión.
 | [Historia Medieval y Moderna](Tradiciones/Historia%20Medieval%20y%20Moderna.md) | 3 | 3 |
 | [Historia de las Ideas](Tradiciones/Historia%20de%20las%20Ideas.md) | 7 | 7 |
 | [Historia de las Religiones](Tradiciones/Historia%20de%20las%20Religiones.md) | 2 | 3 |
-| [Religión y Teología](Tradiciones/Religi%C3%B3n%20y%20Teolog%C3%ADa.md) | 6 | 8 |
+| [Religión y Teología](Tradiciones/Religi%C3%B3n%20y%20Teolog%C3%ADa.md) | 6 | 7 |
 
 ### Literatura
 
 | Tradición | Autores | Obras |
 |---|---|---|
 | [Biografía y Memorias](Tradiciones/Biograf%C3%ADa%20y%20Memorias.md) | 1 | 1 |
-| [Literatura Argentina](Tradiciones/Literatura%20Argentina.md) | 23 | 59 |
+| [Literatura Argentina](Tradiciones/Literatura%20Argentina.md) | 23 | 58 |
 | [Literatura Grecolatina](Tradiciones/Literatura%20Grecolatina.md) | 11 | 21 |
 | [Literatura Latinoamericana](Tradiciones/Literatura%20Latinoamericana.md) | 8 | 11 |
 | [Literatura Medieval y Renacentista](Tradiciones/Literatura%20Medieval%20y%20Renacentista.md) | 11 | 24 |
 | [Literatura Oriental](Tradiciones/Literatura%20Oriental.md) | 7 | 9 |
-| [Literatura de los Siglos XVII–XVIII](Tradiciones/Literatura%20de%20los%20Siglos%20XVII%E2%80%93XVIII.md) | 14 | 23 |
+| [Literatura de los Siglos XVII–XVIII](Tradiciones/Literatura%20de%20los%20Siglos%20XVII%E2%80%93XVIII.md) | 14 | 22 |
 | [Literatura del Antiguo Oriente](Tradiciones/Literatura%20del%20Antiguo%20Oriente.md) | 0 | 2 |
 | [Literatura del Siglo XIX](Tradiciones/Literatura%20del%20Siglo%20XIX.md) | 22 | 54 |
 | [Literatura del Siglo XX](Tradiciones/Literatura%20del%20Siglo%20XX.md) | 29 | 53 |
@@ -94,7 +94,7 @@ Las fechas y el origen de los autores están en revisión.
 | Tradición | Autores | Obras |
 |---|---|---|
 | [Mitología y Simbolismo](Tradiciones/Mitolog%C3%ADa%20y%20Simbolismo.md) | 6 | 20 |
-| [Textos Sagrados](Tradiciones/Textos%20Sagrados.md) | 2 | 13 |
+| [Textos Sagrados](Tradiciones/Textos%20Sagrados.md) | 2 | 12 |
 
 ## Autores
 
@@ -203,7 +203,7 @@ Las fechas y el origen de los autores están en revisión.
 | [Flavio Josefo](Autores/Flavio%20Josefo.md) | 37 – 100 | Judea / Roma | 2 |
 | [Florinda Donner](Autores/Florinda%20Donner.md) | — | Venezuela / Estados Unidos | 1 |
 | [Francis Bacon](Autores/Francis%20Bacon.md) | 1561 – 1626 | Inglaterra | 3 |
-| [Francisco de Quevedo](Autores/Francisco%20de%20Quevedo.md) | 1580 – 1645 | España | 4 |
+| [Francisco de Quevedo](Autores/Francisco%20de%20Quevedo.md) | 1580 – 1645 | España | 3 |
 | [Franz Hartmann](Autores/Franz%20Hartmann.md) | 1838 – 1912 | Alemania | 2 |
 | [Franz Kafka](Autores/Franz%20Kafka.md) | 1883 – 1924 | Bohemia | 5 |
 | [François Rabelais](Autores/Fran%C3%A7ois%20Rabelais.md) | 1494 – 1553 | Francia | 1 |
@@ -219,7 +219,7 @@ Las fechas y el origen de los autores están en revisión.
 | [Félix Guattari](Autores/F%C3%A9lix%20Guattari.md) | 1930 – 1992 | Francia | 2 |
 | [G. I. Gurdjieff](Autores/G.%20I.%20Gurdjieff.md) | 1866 – 1949 | Armenia / Rusia | 3 |
 | [G. K. Chesterton](Autores/G.%20K.%20Chesterton.md) | 1874 – 1936 | Inglaterra | 4 |
-| [G. W. F. Hegel](Autores/G.%20W.%20F.%20Hegel.md) | 1770 – 1831 | Alemania | 4 |
+| [G. W. F. Hegel](Autores/G.%20W.%20F.%20Hegel.md) | 1770 – 1831 | Alemania | 3 |
 | [Gabriel García Márquez](Autores/Gabriel%20Garc%C3%ADa%20M%C3%A1rquez.md) | 1927 – 2014 | Colombia | 1 |
 | [Geoffrey Chaucer](Autores/Geoffrey%20Chaucer.md) | 1343 – 1400 | Inglaterra | 1 |
 | [Georg Lukács](Autores/Georg%20Luk%C3%A1cs.md) | 1885 – 1971 | Hungría | 1 |
@@ -261,14 +261,14 @@ Las fechas y el origen de los autores están en revisión.
 | [Herbert Spencer](Autores/Herbert%20Spencer.md) | 1820 – 1903 | Inglaterra | 2 |
 | [Herman Melville](Autores/Herman%20Melville.md) | 1819 – 1891 | Estados Unidos | 1 |
 | [Hermann Broch](Autores/Hermann%20Broch.md) | 1886 – 1951 | Austria | 2 |
-| [Hermes Trismegisto](Autores/Hermes%20Trismegisto.md) | — | Egipto helenístico | 3 |
+| [Hermes Trismegisto](Autores/Hermes%20Trismegisto.md) | — | Egipto helenístico | 2 |
 | [Heródoto](Autores/Her%C3%B3doto.md) | 484 a. C. – 425 a. C. | Grecia | 1 |
 | [Hesíodo](Autores/Hes%C3%ADodo.md) | — | Grecia | 2 |
 | [Homero](Autores/Homero.md) | — | Grecia | 3 |
 | [Honoré de Balzac](Autores/Honor%C3%A9%20de%20Balzac.md) | 1799 – 1850 | Francia | 3 |
 | [Horacio](Autores/Horacio.md) | 65 a. C. – 8 a. C. | Roma | 1 |
 | [Horacio Quiroga](Autores/Horacio%20Quiroga.md) | 1878 – 1937 | Uruguay / Argentina | 2 |
-| [Hugo Mujica](Autores/Hugo%20Mujica.md) | 1942 – ? | Argentina | 5 |
+| [Hugo Mujica](Autores/Hugo%20Mujica.md) | 1942 – ? | Argentina | 4 |
 | [Ignacio de Loyola](Autores/Ignacio%20de%20Loyola.md) | 1491 – 1556 | España | 1 |
 | [Ignacio Lewkowicz](Autores/Ignacio%20Lewkowicz.md) | 1961 – 2004 | Argentina | 2 |
 | [Immanuel Kant](Autores/Immanuel%20Kant.md) | 1724 – 1804 | Prusia | 2 |
@@ -293,7 +293,7 @@ Las fechas y el origen de los autores están en revisión.
 | [John Keats](Autores/John%20Keats.md) | 1795 – 1821 | Inglaterra | 2 |
 | [John Kennedy Toole](Autores/John%20Kennedy%20Toole.md) | 1937 – 1969 | Estados Unidos | 1 |
 | [John Locke](Autores/John%20Locke.md) | 1632 – 1704 | Inglaterra | 1 |
-| [John Milton](Autores/John%20Milton.md) | 1608 – 1674 | Inglaterra | 2 |
+| [John Milton](Autores/John%20Milton.md) | 1608 – 1674 | Inglaterra | 1 |
 | [John Stuart Mill](Autores/John%20Stuart%20Mill.md) | 1806 – 1873 | Inglaterra | 4 |
 | [Jonathan Swift](Autores/Jonathan%20Swift.md) | 1667 – 1745 | Irlanda | 1 |
 | [Jordan Peterson](Autores/Jordan%20Peterson.md) | 1962 – ? | Canadá | 1 |
@@ -384,7 +384,7 @@ Las fechas y el origen de los autores están en revisión.
 | [Pablo Neruda](Autores/Pablo%20Neruda.md) | 1904 – 1973 | Chile | 1 |
 | [Papus](Autores/Papus.md) | 1865 – 1916 | Francia | 3 |
 | [Paracelso](Autores/Paracelso.md) | 1493 – 1541 | Suiza | 5 |
-| [Paramahansa Yogananda](Autores/Paramahansa%20Yogananda.md) | 1893 – 1952 | India | 3 |
+| [Paramahansa Yogananda](Autores/Paramahansa%20Yogananda.md) | 1893 – 1952 | India | 2 |
 | [Parise](Autores/Parise.md) | — | — | 1 |
 | [Parménides](Autores/Parm%C3%A9nides.md) | 515 a. C. – 450 a. C. | Grecia | 1 |
 | [Paul Brunton](Autores/Paul%20Brunton.md) | 1898 – 1981 | Inglaterra | 5 |
@@ -445,7 +445,7 @@ Las fechas y el origen de los autores están en revisión.
 | [Stéphane Mallarmé](Autores/St%C3%A9phane%20Mallarm%C3%A9.md) | 1842 – 1898 | Francia | 3 |
 | [Sun Tzu](Autores/Sun%20Tzu.md) | 544 a. C. – 496 a. C. | China | 1 |
 | [Susan Sontag](Autores/Susan%20Sontag.md) | 1933 – 2004 | Estados Unidos | 4 |
-| [Swami Vivekananda](Autores/Swami%20Vivekananda.md) | 1863 – 1902 | India | 3 |
+| [Swami Vivekananda](Autores/Swami%20Vivekananda.md) | 1863 – 1902 | India | 2 |
 | [Séneca](Autores/S%C3%A9neca.md) | 4 a. C. – 65 | Hispania / Roma | 2 |
 | [Søren Kierkegaard](Autores/S%C3%B8ren%20Kierkegaard.md) | 1813 – 1855 | Dinamarca | 3 |
 | [Theodor W. Adorno](Autores/Theodor%20W.%20Adorno.md) | 1903 – 1969 | Alemania | 1 |

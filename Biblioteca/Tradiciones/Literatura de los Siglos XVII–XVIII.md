@@ -36,7 +36,6 @@ tipo: tradicion
 - [Fabula](../Obras/Jean%20de%20La%20Fontaine%20-%20Fabula.md)
 - [Las penas del joven Werther](../Obras/Johann%20Wolfgang%20von%20Goethe%20-%20Las%20penas%20del%20joven%20Werther.md)
 - [El Paraiso perdido](../Obras/John%20Milton%20-%20El%20Paraiso%20perdido.md)
-- [Paraiso perdido](../Obras/John%20Milton%20-%20Paraiso%20perdido.md)
 - [Los viajes de Gulliver](../Obras/Jonathan%20Swift%20-%20Los%20viajes%20de%20Gulliver.md)
 - [Fabula de Polifemo y Galatea](../Obras/Luis%20de%20G%C3%B3ngora%20-%20Fabula%20de%20Polifemo%20y%20Galatea.md)
 - [Soledades](../Obras/Luis%20de%20G%C3%B3ngora%20-%20Soledades.md)

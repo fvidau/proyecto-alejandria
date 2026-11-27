@@ -27,4 +27,3 @@ datos_verificados: false
 - [Poesia completa](../Obras/Hugo%20Mujica%20-%20Poesia%20completa.md)
 - [Todo esta al otro lado de la noche](../Obras/Hugo%20Mujica%20-%20Todo%20esta%20al%20otro%20lado%20de%20la%20noche.md)
 - [poesia](../Obras/Hugo%20Mujica%20-%20poesia.md)
-- [poesia(i)](../Obras/Hugo%20Mujica%20-%20poesia%28i%29.md)

@@ -23,4 +23,3 @@ datos_verificados: false
 ## Obras en la biblioteca
 
 - [El Paraiso perdido](../Obras/John%20Milton%20-%20El%20Paraiso%20perdido.md)
-- [Paraiso perdido](../Obras/John%20Milton%20-%20Paraiso%20perdido.md)

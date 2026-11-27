@@ -11,7 +11,7 @@ views:
       - muerte
       - origen
     sort:
-      - property: nacimiento
+      - property: file.basename
         direction: ASC
   - type: table
     name: Datos sin verificar

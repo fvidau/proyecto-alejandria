@@ -31,7 +31,6 @@ tipo: tradicion
 - [La sabiduria de la no dualidad](../Obras/M%C3%B3nica%20Cavall%C3%A9%20-%20La%20sabiduria%20de%20la%20no%20dualidad.md)
 - [Yo Soy Eso](../Obras/Nisargadatta%20Maharaj%20-%20Yo%20Soy%20Eso.md)
 - [Autobiografía de un Yogui](../Obras/Paramahansa%20Yogananda%20-%20Autobiograf%C3%ADa%20de%20un%20Yogui.md)
-- [Autobiografía de un yogi](../Obras/Paramahansa%20Yogananda%20-%20Autobiograf%C3%ADa%20de%20un%20yogi.md)
 - [Manual de Kriya Yoga](../Obras/Paramahansa%20Yogananda%20-%20Manual%20de%20Kriya%20Yoga.md)
 - [El Sendero secreto](../Obras/Paul%20Brunton%20-%20El%20Sendero%20secreto.md)
 - [La Enseñanza Oculta más allá del Yoga](../Obras/Paul%20Brunton%20-%20La%20Ense%C3%B1anza%20Oculta%20m%C3%A1s%20all%C3%A1%20del%20Yoga.md)
@@ -48,4 +47,3 @@ tipo: tradicion
 - [el enigma de este mundo](../Obras/Sri%20Aurobindo%20-%20el%20enigma%20de%20este%20mundo.md)
 - [Aforismos del Yoga de Patanjali](../Obras/Swami%20Vivekananda%20-%20Aforismos%20del%20Yoga%20de%20Patanjali.md)
 - [Raja Yoga](../Obras/Swami%20Vivekananda%20-%20Raja%20Yoga.md)
-- [Yoga Sutras de patanjali](../Obras/Swami%20Vivekananda%20-%20Yoga%20Sutras%20de%20patanjali.md)

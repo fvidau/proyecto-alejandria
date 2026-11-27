@@ -126,6 +126,16 @@ ESPECIALES = {
     "Pericles - Discurso funebre (Tucidides)": ("Tucidides", "Discurso fúnebre de Pericles"),
     "Cantar de los Nivelungos": (None, "Cantar de los Nibelungos"),
     "Aristóteles - Ética a Nicómano": ("Aristóteles", "Ética a Nicómaco"),
+    # Fichas unificadas el 2026-11-27: el archivo se agrupa con la obra que se conservó
+    "El libro de los Muertos": (None, "El libro Egipcio de los muertos"),  # unificada 'El libro de los Muertos'
+    "Evangelios - Apocrifos": ("Santos Otero", "Evangelios Apocrifos"),  # unificada 'Evangelios - Apocrifos'
+    "Quevedo - Providencia de Dios - 118": ("Quevedo", "Providencia de Dios"),  # unificada 'Francisco de Quevedo - Providencia de Dios - 118'
+    "Hegel - Ciencia de la Logica - Libro I": ("Hegel", "La ciencia de la logica (vol1)"),  # unificada 'G. W. F. Hegel - Ciencia de la Logica - Libro I'
+    "Trismegisto - Tabla Esmeralda": ("Trismegisto", "La Tabla de Esmeralda (Hortulano, Fulcanelli)"),  # unificada 'Hermes Trismegisto - Tabla Esmeralda'
+    "Mujica - poesia(i)": ("Mujica", "poesia"),  # unificada 'Hugo Mujica - poesia(i)'
+    "Milton - Paraiso perdido": ("Milton", "El Paraiso perdido"),  # unificada 'John Milton - Paraiso perdido'
+    "Yogananda - Autobiografía de un yogi": ("Paramahansa Yogananda", "Autobiografía de un Yogui"),  # unificada 'Paramahansa Yogananda - Autobiografía de un yogi'
+    "Vivekananda - Yoga Sutras de patanjali": ("Vivekananda", "Aforismos del Yoga de Patanjali"),  # unificada 'Swami Vivekananda - Yoga Sutras de patanjali'
 }
 
 # Tradición por defecto para obras sueltas en la raíz de "Ocultismo y Esoterismo"

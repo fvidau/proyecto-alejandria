@@ -21,7 +21,6 @@ tipo: tradicion
 
 - [Vida de Jesus](../Obras/Ernest%20Renan%20-%20Vida%20de%20Jesus.md)
 - [Providencia de Dios](../Obras/Francisco%20de%20Quevedo%20-%20Providencia%20de%20Dios.md)
-- [Providencia de Dios - 118](../Obras/Francisco%20de%20Quevedo%20-%20Providencia%20de%20Dios%20-%20118.md)
 - [Ejercicios espirituales](../Obras/Ignacio%20de%20Loyola%20-%20Ejercicios%20espirituales.md)
 - [Confesion de fe Westminster](../Obras/Juan%20Calvino%20-%20Confesion%20de%20fe%20Westminster.md)
 - [Institucion de la religion cristiana - Libro I](../Obras/Juan%20Calvino%20-%20Institucion%20de%20la%20religion%20cristiana%20-%20Libro%20I.md)

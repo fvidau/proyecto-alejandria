@@ -46,7 +46,6 @@ tipo: tradicion
 - [Socrates y la tragedia](../Obras/Friedrich%20Nietzsche%20-%20Socrates%20y%20la%20tragedia.md)
 - [Tercera consideracion intempestiva - De schopenhauer como educador](../Obras/Friedrich%20Nietzsche%20-%20Tercera%20consideracion%20intempestiva%20-%20De%20schopenhauer%20como%20educador.md)
 - [contra Wagner](../Obras/Friedrich%20Nietzsche%20-%20contra%20Wagner.md)
-- [Ciencia de la Logica - Libro I](../Obras/G.%20W.%20F.%20Hegel%20-%20Ciencia%20de%20la%20Logica%20-%20Libro%20I.md)
 - [Enciclopedia de las ciencias filosoficas](../Obras/G.%20W.%20F.%20Hegel%20-%20Enciclopedia%20de%20las%20ciencias%20filosoficas.md)
 - [Fenomenologia del Espiritu](../Obras/G.%20W.%20F.%20Hegel%20-%20Fenomenologia%20del%20Espiritu.md)
 - [La ciencia de la logica (vol1)](../Obras/G.%20W.%20F.%20Hegel%20-%20La%20ciencia%20de%20la%20logica%20%28vol1%29.md)

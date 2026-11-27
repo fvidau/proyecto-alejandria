@@ -8,7 +8,7 @@ proyecto de divulgación y educación.
 
 | | |
 |---|---|
-| Obras | 848 |
+| Obras | 839 |
 | Autores | 381 |
 | Tradiciones | 55 |
 

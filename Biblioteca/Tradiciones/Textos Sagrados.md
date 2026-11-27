@@ -17,7 +17,6 @@ tipo: tradicion
 
 - [Bhagavad Gita](../Obras/Bhagavad%20Gita.md)
 - [El libro Egipcio de los muertos](../Obras/El%20libro%20Egipcio%20de%20los%20muertos.md)
-- [El libro de los Muertos](../Obras/El%20libro%20de%20los%20Muertos.md)
 - [Korán](../Obras/Kor%C3%A1n.md)
 - [Leyes de Manu](../Obras/Leyes%20de%20Manu.md)
 - [Mahabharata](../Obras/Mahabharata.md)

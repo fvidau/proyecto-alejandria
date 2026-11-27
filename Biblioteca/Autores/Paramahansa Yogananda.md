@@ -23,5 +23,4 @@ datos_verificados: false
 ## Obras en la biblioteca
 
 - [Autobiografía de un Yogui](../Obras/Paramahansa%20Yogananda%20-%20Autobiograf%C3%ADa%20de%20un%20Yogui.md)
-- [Autobiografía de un yogi](../Obras/Paramahansa%20Yogananda%20-%20Autobiograf%C3%ADa%20de%20un%20yogi.md)
 - [Manual de Kriya Yoga](../Obras/Paramahansa%20Yogananda%20-%20Manual%20de%20Kriya%20Yoga.md)
